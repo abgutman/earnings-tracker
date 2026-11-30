@@ -6368,3 +6368,13 @@
 [2026-11-28 04:19:46] === CHECK-10Q: scanning for pending 10-Q filings ===
 [2026-11-28 04:19:47]   XHLD: pending_10q_since=2026-11-20 is 8d old — clearing stale flag
 [2026-11-28 04:19:47] === CHECK-10Q complete. Checked 2, found 0, cleared 1 stale. ===
+[2026-11-30 23:59:53] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-11-30 23:59:53]   firehose: 8-K feed — 100 entries parsed
+[2026-11-30 23:59:53]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-11-30 23:59:58]   firehose: 8-K page 2 — 100 entries
+[2026-11-30 23:59:58]   firehose: 10-Q feed — 17 entries parsed
+[2026-11-30 23:59:58]   firehose: 100 watched CIKs, 217 total feed entries
+[2026-11-30 23:59:59]   ★ NEW 8k_202 for PASG (Passage BIO, Inc.) filed 2026-11-30
+[2026-11-30 23:59:59]     https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677d8k.htm
+[2026-11-30 23:59:59]     ✉ alert sent (8k_202)
+[2026-11-30 23:59:59] === EDGAR FIREHOSE complete. 1 new detections. ===
