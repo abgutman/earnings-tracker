@@ -1,6 +1,110 @@
 {
- "generated_at": "2026-11-28T07:37:08",
+ "generated_at": "2026-12-01T00:02:36",
  "items": [
+  {
+   "uuid": "0ad9db31-5602-346a-84c2-33b1d8ba1e4c",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "Illinois American Water Encourages Customers to Learn About New Rates and Available Bill Assistance Programs",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/economy/policy/articles/illinois-american-water-encourages-customers-211500108.html",
+   "published_unix": 1796073300,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T00:02:27"
+  },
+  {
+   "uuid": "6e642d5f-388a-309d-a742-6aa05f296421",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "Indiana American Water Completes $60 Million Seymour Water Treatment Plant",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/energy/articles/indiana-american-water-completes-60-201700497.html",
+   "published_unix": 1796069820,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T00:02:27"
+  },
+  {
+   "uuid": "835f6a6c-fc90-3eca-8685-266ba545ee8c",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Named on Forbes America's Best Companies List for 2027",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/american-water-named-forbes-americas-155200124.html",
+   "published_unix": 1796053920,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T00:02:27"
+  },
+  {
+   "uuid": "5d1c669c-8490-3081-93bf-e9eaf2536d9b",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Five Retail Reports Land in 48 Hours as Holiday Shopping Kicks Off",
+   "publisher": "CNW Group",
+   "link": "https://finance.yahoo.com/news/five-retail-reports-land-48-155100691.html",
+   "published_unix": 1796053860,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T00:02:25"
+  },
+  {
+   "uuid": "0bee7efa-2d49-3f93-922f-7ba25b431777",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Fiscal 2027 Earnings Likely to Miss Estimates Amid Lower Home Deliveries, Margin Pressure, Oppenheimer Says",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-fiscal-2027-earnings-155035431.html",
+   "published_unix": 1796053835,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T00:02:35"
+  },
+  {
+   "uuid": "205951f9-b936-3a35-876b-c49657a2ca9f",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast Breaks Ground to Connect More Than 1,600 Connecticut Homes and Businesses",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/articles/comcast-breaks-ground-connect-more-150000359.html",
+   "published_unix": 1796050800,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T00:02:23"
+  },
+  {
+   "uuid": "a2f562f5-ea16-3667-973f-f07731e21dc5",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "How Long Should You Wait For Comcast To Recover?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/long-wait-comcast-recover-143315197.html",
+   "published_unix": 1796049195,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T00:02:23"
+  },
+  {
+   "uuid": "b4e3b0e0-eb1c-3095-b2b6-2ff0a0f18f48",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "David Einhorn and 9 Other Big Funds Bought Comcast Last Quarter, While 8 Sold. Who\u2019s Right?",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/david-einhorn-9-other-big-133833760.html",
+   "published_unix": 1796045913,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T00:02:23"
+  },
   {
    "uuid": "2511aba8-0244-3366-a179-626dd0701ad2",
    "tickers": [
@@ -2009,110 +2113,6 @@
    "published_unix": 1793622639,
    "source_type": "yahoo",
    "captured_at": "2026-11-02T20:44:51"
-  },
-  {
-   "uuid": "16a47e7e-a31e-3640-a723-881e7fbb7920",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers Announces New Luxury Home Collection Coming Soon to Toll Brothers at Mapleton near Provo, Utah",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-luxury-home-154600544.html",
-   "published_unix": 1793375160,
-   "source_type": "yahoo",
-   "captured_at": "2026-10-30T17:00:30"
-  },
-  {
-   "uuid": "e511618e-8b1f-3df3-80c0-b156f0552a17",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "California American Water Invests $1.68 Million in Isleton Water System",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/energy/articles/california-american-water-invests-1-140000927.html",
-   "published_unix": 1793368800,
-   "source_type": "yahoo",
-   "captured_at": "2026-10-30T17:00:21"
-  },
-  {
-   "uuid": "b108986b-eb58-305e-ac6f-820b96baf720",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "FMC Corporation Q3 2026 Earnings Call Summary",
-   "publisher": "Moby",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fmc-corporation-q3-2026-earnings-123000368.html",
-   "published_unix": 1793363400,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-02T20:44:51"
-  },
-  {
-   "uuid": "81fe2071-23dc-3269-b347-075e849631a6",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "FMC: Q3 Earnings Snapshot",
-   "publisher": "Associated Press",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fmc-q3-earnings-snapshot-210259326.html",
-   "published_unix": 1793307779,
-   "source_type": "yahoo",
-   "captured_at": "2026-10-29T22:43:02"
-  },
-  {
-   "uuid": "8c8320c7-7126-3dbb-9e15-057a3869c165",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "FMC Corporation Reports Third-Quarter 2026 Results and Revised Fourth-Quarter Outlook",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fmc-corporation-reports-third-quarter-203000797.html",
-   "published_unix": 1793305800,
-   "source_type": "yahoo",
-   "captured_at": "2026-10-29T22:43:02"
-  },
-  {
-   "uuid": "345b55dc-92e2-3b42-ab06-a6f8ed322ce7",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast Breaks Ground to Bring Xfinity Reliable, Fiber-Powered Internet and Comcast Business Advanced Solutions to Barrington, New Hampshire",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/technology/articles/comcast-breaks-ground-bring-xfinity-140000343.html",
-   "published_unix": 1793282400,
-   "source_type": "yahoo",
-   "captured_at": "2026-10-29T17:24:35"
-  },
-  {
-   "uuid": "17d656e3-b00e-34d9-a958-6170b5d9519a",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "American Water Works Company, Inc. Q3 2026 Earnings Call Summary",
-   "publisher": "Moby",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/american-water-works-company-inc-123000258.html",
-   "published_unix": 1793277000,
-   "source_type": "yahoo",
-   "captured_at": "2026-10-29T22:43:04"
-  },
-  {
-   "uuid": "4499c799-13ac-3f5d-81a6-f1543b4f13a0",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "What Mattered Most In Comcast's Latest Quarter?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mattered-most-comcasts-latest-quarter-114410552.html",
-   "published_unix": 1793274250,
-   "source_type": "yahoo",
-   "captured_at": "2026-10-29T17:24:35"
   }
  ]
 }
