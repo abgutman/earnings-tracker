@@ -1,6 +1,71 @@
 {
- "generated_at": "2026-12-01T00:02:36",
+ "generated_at": "2026-12-01T15:54:50",
  "items": [
+  {
+   "uuid": "61b8f8c6-a0b9-3d34-bc38-955735daf4a3",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "West Virginia American Water Begins Emergency Wastewater Repairs in Cannelton Hollow",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/healthcare/articles/west-virginia-american-water-begins-151900043.html",
+   "published_unix": 1796138340,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T15:54:43"
+  },
+  {
+   "uuid": "1aee9b22-9b54-31cc-8051-12c79c558842",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast Business Small Business Readiness Report: As Small Retailers Enter Their Busiest Season, the Risks They Plan for Least Could Cost Them the Most",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/small-business/articles/comcast-business-small-business-readiness-150000914.html",
+   "published_unix": 1796137200,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T15:54:39"
+  },
+  {
+   "uuid": "e7ea5500-411f-3f2e-845f-cbf50f4234d2",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Reliable, High-Speed Internet from Xfinity Coming to Strafford, New Hampshire",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/articles/reliable-high-speed-internet-xfinity-150000218.html",
+   "published_unix": 1796137200,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T15:54:39"
+  },
+  {
+   "uuid": "bdcf6f48-819e-3ff8-a57d-9b0d4a6af867",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "Missouri American Water Urges Customers to Prepare for Cold Weather",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/missouri-american-water-urges-customers-143800311.html",
+   "published_unix": 1796135880,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T15:54:43"
+  },
+  {
+   "uuid": "38c8aaf5-fed9-37f9-9cba-e74949929e3d",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "What Will Decide Comcast Stock Over The Next Six Months?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/decide-comcast-stock-over-next-132239005.html",
+   "published_unix": 1796131359,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T15:54:39"
+  },
   {
    "uuid": "0ad9db31-5602-346a-84c2-33b1d8ba1e4c",
    "tickers": [
@@ -91,6 +156,19 @@
    "published_unix": 1796049195,
    "source_type": "yahoo",
    "captured_at": "2026-12-01T00:02:23"
+  },
+  {
+   "uuid": "67993483-677d-3a19-b044-80c724cb979d",
+   "tickers": [
+    "WTRG"
+   ],
+   "company": "Essential Utilities",
+   "title": "Duke Energy or Essential Utilities: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-essential-utilities-one-142837373.html",
+   "published_unix": 1796048917,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-01T15:54:43"
   },
   {
    "uuid": "b4e3b0e0-eb1c-3095-b2b6-2ff0a0f18f48",
