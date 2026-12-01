@@ -1768,8 +1768,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226053681/form8-k.htm",
   "last_detected_at": "2026-11-23T22:32:23.182279+00:00",
   "last_8k_detected_at": "2026-11-23T22:32:23.182279+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-11-23"
+  "last_10q_url": null
  },
  "QNTO": {
   "ticker": "QNTO",
