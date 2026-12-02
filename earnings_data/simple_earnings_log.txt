@@ -6404,3 +6404,5 @@
 [2026-12-02 08:44:56]     https://www.sec.gov/Archives/edgar/data/1534120/000153412026000059/avtx-20261201.htm
 [2026-12-02 08:44:57]     ✉ alert sent (8k_701)
 [2026-12-02 08:44:57] === EDGAR FIREHOSE complete. 3 new detections. ===
+[2026-12-02 11:51:43] === EDGAR POLL: scanning for new earnings filings (live=True) ===
+[2026-12-02 11:52:02] === EDGAR POLL complete. Fetched 100 companies, 0 new filings. ===
