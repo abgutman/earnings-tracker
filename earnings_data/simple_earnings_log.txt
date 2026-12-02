@@ -6388,3 +6388,19 @@
 [2026-12-01 11:16:24] === CHECK-10Q: scanning for pending 10-Q filings ===
 [2026-12-01 11:16:25]   BTCS: pending_10q_since=2026-11-23 is 8d old — clearing stale flag
 [2026-12-01 11:16:25] === CHECK-10Q complete. Checked 2, found 0, cleared 1 stale. ===
+[2026-12-02 08:44:53] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-02 08:44:54]   firehose: 8-K feed — 100 entries parsed
+[2026-12-02 08:44:54]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-02 08:44:54]   firehose: 8-K page 2 — 100 entries
+[2026-12-02 08:44:54]   firehose: 10-Q feed — 17 entries parsed
+[2026-12-02 08:44:54]   firehose: 100 watched CIKs, 217 total feed entries
+[2026-12-02 08:44:54]   ★ NEW 8k_701 for JNJ (JOHNSON & JOHNSON) filed 2026-12-01
+[2026-12-02 08:44:54]     https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/jnj-20261201.htm
+[2026-12-02 08:44:55]     ✉ alert sent (8k_701)
+[2026-12-02 08:44:55]   ★ NEW 8k_701 for IPSC (Century Therapeutics, Inc.) filed 2026-12-01
+[2026-12-02 08:44:55]     https://www.sec.gov/Archives/edgar/data/1850119/000110465926133096/tm2630904d1_8k.htm
+[2026-12-02 08:44:56]     ✉ alert sent (8k_701)
+[2026-12-02 08:44:56]   ★ NEW 8k_701 for AVTX (Avalo Therapeutics, Inc.) filed 2026-12-01
+[2026-12-02 08:44:56]     https://www.sec.gov/Archives/edgar/data/1534120/000153412026000059/avtx-20261201.htm
+[2026-12-02 08:44:57]     ✉ alert sent (8k_701)
+[2026-12-02 08:44:57] === EDGAR FIREHOSE complete. 3 new detections. ===
