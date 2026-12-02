@@ -1,6 +1,71 @@
 {
- "generated_at": "2026-12-02T08:58:08",
+ "generated_at": "2026-12-02T21:25:38",
  "items": [
+  {
+   "uuid": "f784b3da-d92e-35bf-8634-98fc9b188b2b",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Five Below: Fiscal Q3 Earnings Snapshot",
+   "publisher": "Associated Press",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-fiscal-q3-earnings-211018899.html",
+   "published_unix": 1796245818,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-02T21:25:26"
+  },
+  {
+   "uuid": "fadae9a4-4c6f-3054-a7cd-0f7a09199827",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Five Below, Inc. Announces Third Quarter Fiscal 2026 Financial Results",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-inc-announces-third-210100543.html",
+   "published_unix": 1796245260,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-02T21:25:26"
+  },
+  {
+   "uuid": "7a6ed9ce-db5f-306d-b2c3-dcdd9f7fbe00",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Five Below's Business Model Enhancements Show Potential But Tough Comp Sales, Weak Demand Pose Risks, Oppenheimer Says",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-apos-business-model-195947776.html",
+   "published_unix": 1796241587,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-02T21:25:26"
+  },
+  {
+   "uuid": "2e4c40a2-540f-33a8-a0fb-bb9c942eaa21",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast Completes Network Expansion in Colusa County, Connecting Previously Unserved and Underserved Homes and Businesses",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/articles/comcast-completes-network-expansion-colusa-170000457.html",
+   "published_unix": 1796230800,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-02T21:25:23"
+  },
+  {
+   "uuid": "ef42780c-27ec-3b5d-b983-482a4f20ec9e",
+   "tickers": [
+    "ARMK"
+   ],
+   "company": "Aramark",
+   "title": "Aramark Receives Top Honors in Extel\u2019s Institutional Investor Rankings",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-receives-top-honors-extel-123000214.html",
+   "published_unix": 1796214600,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-02T21:25:24"
+  },
   {
    "uuid": "a5411e09-47ae-38dc-9ecb-ac58a1f41bc6",
    "tickers": [
@@ -65,6 +130,17 @@
    "published_unix": 1796151600,
    "source_type": "yahoo",
    "captured_at": "2026-12-02T08:58:04"
+  },
+  {
+   "uuid": "ff93c623e62b9768a75b08c7207509234544a18f",
+   "tickers": [],
+   "company": "GEMMA Biotherapeutics",
+   "title": "GEMMABio Announces Completion of First Patient Cohort in CHARISMA Trial of GB221, Investigational Next\u2011Generation Gene Therapy for Spinal Muscular Atrophy Type 1 (SMA1)",
+   "publisher": "PR Newswire",
+   "link": "https://www.prnewswire.com/news-releases/gemmabio-announces-completion-of-first-patient-cohort-in-charisma-trial-of-gb221-investigational-nextgeneration-gene-therapy-for-spinal-muscular-atrophy-type-1-sma1-302954136.html",
+   "published_unix": 1796141100,
+   "source_type": "wire",
+   "captured_at": "2026-12-02T21:25:35"
   },
   {
    "uuid": "61b8f8c6-a0b9-3d34-bc38-955735daf4a3",
@@ -2217,58 +2293,6 @@
    "published_unix": 1793712565,
    "source_type": "yahoo",
    "captured_at": "2026-11-03T18:25:01"
-  },
-  {
-   "uuid": "3d62c541-d63e-3f46-80a3-a3733b248e5b",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "FMC Guidance Cuts Due to Patent Expiration, Debt, High Channel Inventory, Morgan Stanley Says",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fmc-guidance-cuts-due-patent-161216147.html",
-   "published_unix": 1793635936,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-02T20:44:51"
-  },
-  {
-   "uuid": "e756acb1-074b-3268-b6a8-75509b6b3a9d",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "Morgan Stanley Adjusts Price Target on FMC to $8 From $12, Maintains Equalweight Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-141105861.html",
-   "published_unix": 1793628665,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-02T20:44:51"
-  },
-  {
-   "uuid": "a2dc01ff-6c90-3632-9681-0a8f87bd511b",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "BMO Cuts Price Target on FMC to $6.50 From $7.50, Keeps Market Perform Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bmo-cuts-price-target-fmc-135426243.html",
-   "published_unix": 1793627666,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-02T20:44:51"
-  },
-  {
-   "uuid": "3bce549f-6dcf-33cf-a101-3f1bc6483370",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "RBC Cuts Price Target on FMC to $7 From $9, Keeps Sector Perform Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/rbc-cuts-price-target-fmc-123039832.html",
-   "published_unix": 1793622639,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-02T20:44:51"
   }
  ]
 }
