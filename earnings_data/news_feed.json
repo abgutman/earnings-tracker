@@ -1,6 +1,97 @@
 {
- "generated_at": "2026-12-02T21:25:38",
+ "generated_at": "2026-12-03T13:20:08",
  "items": [
+  {
+   "uuid": "185c089b-e498-3aeb-9f80-6d4056b82620",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Deutsche Bank Adjusts Five Below Price Target to $368 From $354, Maintains Buy Rating",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-adjusts-five-below-123204792.html",
+   "published_unix": 1796301124,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-03T13:20:02"
+  },
+  {
+   "uuid": "f6a5f341-672f-3b3c-9567-f51627c4d70d",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Why Is Five Below Stock Surging Today?",
+   "publisher": "InvestorsHub",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-five-below-stock-surging-111812525.html",
+   "published_unix": 1796296692,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-03T13:20:02"
+  },
+  {
+   "uuid": "3834e677-78fd-3eb8-b6dc-5d7b52ff239b",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Wells Fargo Adjusts Price Target on Comcast to $25 From $23",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-price-target-111314411.html",
+   "published_unix": 1796296394,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-03T13:20:00"
+  },
+  {
+   "uuid": "805ac5d2-15d1-3a5c-997a-b2284b3c8665",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Truist Securities Adjusts Price Target on Five Below to $284 From $302, Keeps Buy Rating",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/truist-securities-adjusts-price-target-101143053.html",
+   "published_unix": 1796292703,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-03T13:20:02"
+  },
+  {
+   "uuid": "2d6409c1-5a68-3de1-823a-8b0d18bba82b",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Five Below Fiscal Q3 Adjusted Earnings, Revenue Rise; Shares Gain After Hours",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-fiscal-q3-adjusted-213941819.html",
+   "published_unix": 1796247581,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-03T13:20:02"
+  },
+  {
+   "uuid": "8a393743-2e65-33d3-84b3-cf94cc847247",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces Quick Move-in Homes Available at Hosford Farms Community in Portland, Oregon",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-quick-move-213300663.html",
+   "published_unix": 1796247180,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-03T13:20:08"
+  },
+  {
+   "uuid": "dab06807-957f-3db0-8290-91ea93786cd4",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "A $600,000 Portfolio in Amdocs, Comcast and T. Rowe Price Pays $30,745 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/600-000-portfolio-amdocs-comcast-212028908.html",
+   "published_unix": 1796246428,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-03T13:20:00"
+  },
   {
    "uuid": "f784b3da-d92e-35bf-8634-98fc9b188b2b",
    "tickers": [
