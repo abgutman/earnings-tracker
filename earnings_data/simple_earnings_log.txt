@@ -6439,3 +6439,8 @@
 [2026-12-03 16:27:10]   firehose: 10-Q feed — 36 entries parsed
 [2026-12-03 16:27:10]   firehose: 100 watched CIKs, 136 total feed entries
 [2026-12-03 16:27:10] === EDGAR FIREHOSE complete. 0 new detections. ===
+[2026-12-03 21:52:49] === CHECK-10Q: scanning for pending 10-Q filings ===
+[2026-12-03 21:52:49]   ✓ 10-Q found for FIVE (FIVE BELOW, INC) filed 2026-12-03
+[2026-12-03 21:52:49]     https://www.sec.gov/Archives/edgar/data/1177609/000117760926000086/five-20261031.htm
+[2026-12-03 21:52:49]   IRT: pending_10q_since=2026-11-25 is 8d old — clearing stale flag
+[2026-12-03 21:52:51] === CHECK-10Q complete. Checked 7, found 1, cleared 1 stale. ===
