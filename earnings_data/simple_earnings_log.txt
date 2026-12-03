@@ -6413,3 +6413,22 @@
 [2026-12-02 12:23:22] === EDGAR FIREHOSE complete. 0 new detections. ===
 [2026-12-02 17:54:09] === CHECK-10Q: scanning for pending 10-Q filings ===
 [2026-12-02 17:54:10] === CHECK-10Q complete. Checked 5, found 0, cleared 0 stale. ===
+[2026-12-03 13:14:30] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-03 13:14:30]   firehose: 8-K feed — 100 entries parsed
+[2026-12-03 13:14:30]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-03 13:14:31]   firehose: 8-K page 2 — 100 entries
+[2026-12-03 13:14:34]   firehose: 10-Q feed — 36 entries parsed
+[2026-12-03 13:14:34]   firehose: 100 watched CIKs, 236 total feed entries
+[2026-12-03 13:14:35]   ★ NEW 8k_701 for HRMY (Harmony Biosciences Holdings, Inc.) filed 2026-12-03
+[2026-12-03 13:14:35]     https://www.sec.gov/Archives/edgar/data/1802665/000110465926134108/hrmy-20261203x8k.htm
+[2026-12-03 13:14:35]     ✉ alert sent (8k_701)
+[2026-12-03 13:14:36]   ★ NEW 8k_701 for HSY (HERSHEY CO) filed 2026-12-03
+[2026-12-03 13:14:36]     https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/hsy-20261130.htm
+[2026-12-03 13:14:36]     ✉ alert sent (8k_701)
+[2026-12-03 13:14:36]   ★ NEW 8k_202 for FIVE (FIVE BELOW, INC) filed 2026-12-02
+[2026-12-03 13:14:36]     https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/five-20261202.htm
+[2026-12-03 13:14:37]     ✉ alert sent (8k_202)
+[2026-12-03 13:14:37]   ★ NEW 10q for VLGEA (VILLAGE SUPER MARKET INC) filed 2026-12-02
+[2026-12-03 13:14:37]     https://www.sec.gov/Archives/edgar/data/103595/000010359526000022/vlgea-20261024.htm
+[2026-12-03 13:14:38]     ✉ alert sent (10q)
+[2026-12-03 13:14:38] === EDGAR FIREHOSE complete. 4 new detections. ===
