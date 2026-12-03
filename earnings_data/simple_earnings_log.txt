@@ -6432,3 +6432,5 @@
 [2026-12-03 13:14:37]     https://www.sec.gov/Archives/edgar/data/103595/000010359526000022/vlgea-20261024.htm
 [2026-12-03 13:14:38]     ✉ alert sent (10q)
 [2026-12-03 13:14:38] === EDGAR FIREHOSE complete. 4 new detections. ===
+[2026-12-03 15:56:19] === EDGAR POLL: scanning for new earnings filings (live=True) ===
+[2026-12-03 15:56:42] === EDGAR POLL complete. Fetched 100 companies, 0 new filings. ===
