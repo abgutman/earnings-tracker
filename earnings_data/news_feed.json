@@ -1,6 +1,84 @@
 {
- "generated_at": "2026-12-03T13:20:08",
+ "generated_at": "2026-12-04T00:58:32",
  "items": [
+  {
+   "uuid": "2a12b9fb-753e-3d0d-a7c5-3268869e7250",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Xfinity Gamers Downloaded GTAVI in Nearly Half the Time of Telco Fixed Wireless and Matched Fiber, Independent Research Shows",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/articles/xfinity-gamers-downloaded-gtavi-nearly-204000168.html",
+   "published_unix": 1796330400,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-04T00:58:20"
+  },
+  {
+   "uuid": "ab9720da-7c90-330a-ad13-3329b7c65530",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces Final Phase at Forest Edge Community in Huger, South Carolina",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-final-phase-180200264.html",
+   "published_unix": 1796320920,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-04T00:58:32"
+  },
+  {
+   "uuid": "1b04606c-49de-397d-b74b-349f2d0d9a9f",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "Tennessee American Water Contractors Continue Conducting Lead Service Line Assessments in the Citico Service District",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/healthcare/articles/tennessee-american-water-contractors-continue-164200767.html",
+   "published_unix": 1796316120,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-04T00:58:24"
+  },
+  {
+   "uuid": "1f7b37fd-5ade-3a96-9e40-a678847495b5",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "UBS Adjusts Price Target on Campbell's to $20 From $19, Maintains Sell Rating",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-campbell-145059653.html",
+   "published_unix": 1796309459,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-04T00:58:23"
+  },
+  {
+   "uuid": "19cf770d-9fb8-3aa2-978a-3864a0bcd5f3",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Five Below shares jump 6% pre-market after earnings beat and raised outlook",
+   "publisher": "Proactive",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-shares-jump-6-141700011.html",
+   "published_unix": 1796307420,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-04T00:58:23"
+  },
+  {
+   "uuid": "5f7b688c-b1eb-3496-bead-f47fc3e9a58a",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "Pennsylvania American Water Alerts Customers to Potential Water Testing Scam",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/healthcare/articles/pennsylvania-american-water-alerts-customers-135900746.html",
+   "published_unix": 1796306340,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-04T00:58:24"
+  },
   {
    "uuid": "185c089b-e498-3aeb-9f80-6d4056b82620",
    "tickers": [
@@ -2280,110 +2358,6 @@
    "published_unix": 1793785419,
    "source_type": "yahoo",
    "captured_at": "2026-11-04T18:37:36"
-  },
-  {
-   "uuid": "a0e9c207-4274-37f7-a1b7-6210f415eba3",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast sends wake-up call to employees as customers cut services",
-   "publisher": "TheStreet",
-   "link": "https://finance.yahoo.com/media-advertising/articles/comcast-sends-wake-call-employees-230700339.html",
-   "published_unix": 1793747220,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-03T23:57:55"
-  },
-  {
-   "uuid": "fb37ea61-3e16-3733-acaf-e8a3ac81aea2",
-   "tickers": [
-    "WTRG"
-   ],
-   "company": "Essential Utilities",
-   "title": "Essential Utilities Q3 Revenue Rises",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-q3-revenue-rises-222527306.html",
-   "published_unix": 1793744727,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-03T23:57:59"
-  },
-  {
-   "uuid": "892667a7-9828-3dcd-9fad-6cd177de2f72",
-   "tickers": [
-    "WTRG"
-   ],
-   "company": "Essential Utilities",
-   "title": "Essential Utilities: Q3 Earnings Snapshot",
-   "publisher": "Associated Press",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-q3-earnings-snapshot-221724434.html",
-   "published_unix": 1793744244,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-03T23:57:59"
-  },
-  {
-   "uuid": "a31d4e6b-40fe-3ba0-b604-f009419b2055",
-   "tickers": [
-    "WTRG"
-   ],
-   "company": "Essential Utilities",
-   "title": "Essential Utilities Reports Solid Q3 2026 Results",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/energy/articles/essential-utilities-reports-solid-q3-220400061.html",
-   "published_unix": 1793743440,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-03T23:57:59"
-  },
-  {
-   "uuid": "71a2a037-ce53-3bb0-ab12-41cfdbdf0d14",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "West Virginia American Water Announces $700,000 Infrastructure Project in Glen Jean",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/economy/policy/articles/west-virginia-american-water-announces-151600060.html",
-   "published_unix": 1793718960,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-03T18:24:54"
-  },
-  {
-   "uuid": "822e563d-cd82-3384-823b-669d28e3c6a7",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "UBS Adjusts FMC Price Target to $6.50 From $10, Maintains Neutral Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-fmc-price-target-144804511.html",
-   "published_unix": 1793717284,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-03T18:24:51"
-  },
-  {
-   "uuid": "bd525acf-0346-3ece-b2e5-0e8ff4e917bf",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers Announces Model Home Grand Opening at Kennemore in Alpharetta, Georgia",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-model-home-135200959.html",
-   "published_unix": 1793713920,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-03T18:25:01"
-  },
-  {
-   "uuid": "90b430ec-fb5b-38a2-b68e-e97d78f17ab7",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Morgan Stanley Adjusts Price Target on Toll Brothers to $170 From $159, Keeps Overweight Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-132925951.html",
-   "published_unix": 1793712565,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-03T18:25:01"
   }
  ]
 }
