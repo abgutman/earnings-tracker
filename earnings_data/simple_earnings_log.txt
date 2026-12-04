@@ -6444,3 +6444,13 @@
 [2026-12-03 21:52:49]     https://www.sec.gov/Archives/edgar/data/1177609/000117760926000086/five-20261031.htm
 [2026-12-03 21:52:49]   IRT: pending_10q_since=2026-11-25 is 8d old — clearing stale flag
 [2026-12-03 21:52:51] === CHECK-10Q complete. Checked 7, found 1, cleared 1 stale. ===
+[2026-12-04 08:17:26] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-04 08:17:28]   firehose: 8-K feed — 100 entries parsed
+[2026-12-04 08:17:28]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-04 08:17:28]   firehose: 8-K page 2 — 100 entries
+[2026-12-04 08:17:28]   firehose: 10-Q feed — 45 entries parsed
+[2026-12-04 08:17:28]   firehose: 100 watched CIKs, 245 total feed entries
+[2026-12-04 08:17:28]   ★ NEW 10q for FIVE (FIVE BELOW, INC) filed 2026-12-03
+[2026-12-04 08:17:28]     https://www.sec.gov/Archives/edgar/data/1177609/000117760926000086/five-20261031.htm
+[2026-12-04 08:17:43]     ✉ alert sent (10q)
+[2026-12-04 08:17:43] === EDGAR FIREHOSE complete. 1 new detections. ===
