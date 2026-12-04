@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-04T08:34:39",
+ "generated_at": "2026-12-04T19:42:20",
  "items": [
+  {
+   "uuid": "0dfe9578-0243-3d4c-8654-a0a06be48ea6",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Debuts New Home Designs at Toll Brothers at Heardmont Farms in Cumming, Georgia",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-debuts-home-designs-183300638.html",
+   "published_unix": 1796409180,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-04T19:42:20"
+  },
   {
    "uuid": "2a12b9fb-753e-3d0d-a7c5-3268869e7250",
    "tickers": [
@@ -78,6 +91,19 @@
    "published_unix": 1796306340,
    "source_type": "yahoo",
    "captured_at": "2026-12-04T00:58:24"
+  },
+  {
+   "uuid": "90c828a9-32e6-3e8e-a04b-222aec4e16b1",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Five Below, Inc. Q3 2026 Earnings Call Summary",
+   "publisher": "Moby",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-inc-q3-2026-133000841.html",
+   "published_unix": 1796304600,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-04T19:42:10"
   },
   {
    "uuid": "185c089b-e498-3aeb-9f80-6d4056b82620",
@@ -2254,110 +2280,6 @@
    "published_unix": 1793855810,
    "source_type": "yahoo",
    "captured_at": "2026-11-05T18:43:06"
-  },
-  {
-   "uuid": "b557fc5f-b9d7-39a9-866f-1f412152447a",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "Cencora, Inc. Q4 2026 Earnings Call Summary",
-   "publisher": "Moby",
-   "link": "https://finance.yahoo.com/healthcare/articles/cencora-inc-q4-2026-earnings-183415682.html",
-   "published_unix": 1793817255,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-05T00:21:46"
-  },
-  {
-   "uuid": "be295ac6-046e-3034-9157-9150a7055e43",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "West Virginia American Water Announces $850,000 Infrastructure Investment Project on Old Route 38",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/economy/policy/articles/west-virginia-american-water-announces-151800243.html",
-   "published_unix": 1793805480,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-04T18:37:41"
-  },
-  {
-   "uuid": "1864a18b-8368-30c2-b288-15fc9817b795",
-   "tickers": [
-    "WTRG"
-   ],
-   "company": "Essential Utilities",
-   "title": "Essential Utilities, Inc. Q3 2026 Earnings Call Summary",
-   "publisher": "Moby",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-inc-q3-2026-133000125.html",
-   "published_unix": 1793799000,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-05T00:21:50"
-  },
-  {
-   "uuid": "c65e7a0c-7e1b-39fd-a90d-159045fab648",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "Cencora's Fiscal Q4 Adjusted Earnings, Revenue Rise; 2027 Guidance Set; Quarterly Dividend Raised",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/healthcare/articles/cencora-apos-fiscal-q4-adjusted-120757584.html",
-   "published_unix": 1793794077,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-04T18:37:37"
-  },
-  {
-   "uuid": "1e4ac98a-f2e8-3620-9f9c-fa23878f7413",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "Cencora: Fiscal Q4 Earnings Snapshot",
-   "publisher": "Associated Press",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cencora-fiscal-q4-earnings-snapshot-115104691.html",
-   "published_unix": 1793793064,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-04T18:37:37"
-  },
-  {
-   "uuid": "57137e2c-800e-3e9f-8364-eb2897df1c09",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "Cencora Reports Fiscal 2026 Fourth Quarter and Fiscal Year End Results",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/healthcare/articles/cencora-reports-fiscal-2026-fourth-113500201.html",
-   "published_unix": 1793792100,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-04T18:37:37"
-  },
-  {
-   "uuid": "bb7134f2-ff16-3683-98b1-325709b50da0",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "Cencora Announces New Organizational and Reporting Structure to Enhance Visibility and Focus",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/healthcare/articles/cencora-announces-organizational-reporting-structure-113500520.html",
-   "published_unix": 1793792100,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-04T18:37:37"
-  },
-  {
-   "uuid": "5a5ec1b3-49e3-3bde-9d54-85e77e2365b1",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Should You Buy Comcast Stock For Its Cash?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/buy-comcast-stock-cash-094339601.html",
-   "published_unix": 1793785419,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-04T18:37:36"
   }
  ]
 }
