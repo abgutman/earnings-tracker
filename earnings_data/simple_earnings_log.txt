@@ -6480,3 +6480,8 @@
 [2026-12-04 21:56:25]   firehose: 10-Q feed — 60 entries parsed
 [2026-12-04 21:56:25]   firehose: 100 watched CIKs, 260 total feed entries
 [2026-12-04 21:56:25] === EDGAR FIREHOSE complete. 0 new detections. ===
+[2026-12-05 02:22:32] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-05 02:22:32]   firehose: 8-K feed — 100 entries parsed
+[2026-12-05 02:22:33]   firehose: 10-Q feed — 67 entries parsed
+[2026-12-05 02:22:33]   firehose: 100 watched CIKs, 167 total feed entries
+[2026-12-05 02:22:33] === EDGAR FIREHOSE complete. 0 new detections. ===
