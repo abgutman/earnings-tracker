@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:25:12",
+ "generated_at": "2026-12-05T07:32:31",
  "items": [
   {
    "uuid": "192fdadb-2172-3f87-ae4b-3352d866df4c",
@@ -2345,19 +2345,6 @@
    "published_unix": 1793882089,
    "source_type": "yahoo",
    "captured_at": "2026-11-05T18:43:08"
-  },
-  {
-   "uuid": "198ac64f-126d-3ddc-b03a-8fdb2d8c052e",
-   "tickers": [
-    "CPB"
-   ],
-   "company": "Campbell's",
-   "title": "Campbell\u2019s Just Gained 13% in a Week: Take Profits, or Buy More?",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-just-gained-13-week-051650190.html",
-   "published_unix": 1793855810,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-05T18:43:06"
   }
  ]
 }
