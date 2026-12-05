@@ -1,6 +1,58 @@
 {
- "generated_at": "2026-12-04T19:42:20",
+ "generated_at": "2026-12-05T02:25:12",
  "items": [
+  {
+   "uuid": "192fdadb-2172-3f87-ae4b-3352d866df4c",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Five Below just found a surprisingly powerful new way to lure shoppers",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-just-found-surprisingly-020300308.html",
+   "published_unix": 1796436180,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-05T02:25:04"
+  },
+  {
+   "uuid": "8b8da1c4-dfc8-3643-8fae-89345186ee4e",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell\u2019s Is Up 24% From Its October Low, but Its CEO Warned of Pressure on Margins \u201cParticularly in the First Half\u201d",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-24-october-low-ceo-221837598.html",
+   "published_unix": 1796422717,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-05T02:25:04"
+  },
+  {
+   "uuid": "f6d839ab-71e0-3809-b6e8-ca18463fff61",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers' Quarterly Orders Could Miss Street Views Amid Housing Demand Weakness, RBC Says",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-apos-quarterly-orders-200514737.html",
+   "published_unix": 1796414714,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-05T02:25:11"
+  },
+  {
+   "uuid": "0e601540-950a-39c9-b192-829051107cdb",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell's Fundamentals Haven't Improved Since Fiscal 2027 Outlook, UBS Says",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-apos-fundamentals-haven-apos-200407699.html",
+   "published_unix": 1796414647,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-05T02:25:04"
+  },
   {
    "uuid": "0dfe9578-0243-3d4c-8654-a0a06be48ea6",
    "tickers": [
@@ -13,6 +65,32 @@
    "published_unix": 1796409180,
    "source_type": "yahoo",
    "captured_at": "2026-12-04T19:42:20"
+  },
+  {
+   "uuid": "53b62972-a85d-3b55-aece-c04393dde818",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Charitable Foundation Awards $750,000 through Workforce Readiness and STEM Education Grant Programs",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/small-business/articles/american-water-charitable-foundation-awards-163400888.html",
+   "published_unix": 1796402040,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-05T02:25:05"
+  },
+  {
+   "uuid": "386de67c-5616-3b91-8073-274e74f034c8",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Announces Quarterly Dividend",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/american-water-announces-quarterly-dividend-153900944.html",
+   "published_unix": 1796398740,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-05T02:25:05"
   },
   {
    "uuid": "2a12b9fb-753e-3d0d-a7c5-3268869e7250",
