@@ -880,3 +880,7 @@
 [2026-12-04 11:18:39] Polling Yahoo for 106 companies
 [2026-12-04 11:19:43] === Done. Captured 0 new save-the-dates, cleaned 0 past. ===
 
+[2026-12-05 03:52:54] === Yahoo upcoming-poll start (init=False, live=True) ===
+[2026-12-05 03:52:54] Polling Yahoo for 106 companies
+[2026-12-05 03:53:58] === Done. Captured 0 new save-the-dates, cleaned 0 past. ===
+
