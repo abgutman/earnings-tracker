@@ -6507,3 +6507,16 @@
 [2026-12-08 07:55:40] === CHECK-10Q: scanning for pending 10-Q filings ===
 [2026-12-08 07:55:41]   PASG: pending_10q_since=2026-11-30 is 8d old — clearing stale flag
 [2026-12-08 07:55:42] === CHECK-10Q complete. Checked 7, found 0, cleared 1 stale. ===
+[2026-12-08 22:17:30] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-08 22:17:30]   firehose: 8-K feed — 100 entries parsed
+[2026-12-08 22:17:30]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-08 22:17:30]   firehose: 8-K page 2 — 100 entries
+[2026-12-08 22:17:32]   firehose: 10-Q feed — 52 entries parsed
+[2026-12-08 22:17:32]   firehose: 100 watched CIKs, 252 total feed entries
+[2026-12-08 22:17:32]   ★ NEW 8k_701 for JNJ (JOHNSON & JOHNSON) filed 2026-12-08
+[2026-12-08 22:17:32]     https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm
+[2026-12-08 22:17:34]     ✉ alert sent (8k_701)
+[2026-12-08 22:17:34]   ★ NEW 8k_701 for AVTR (Avantor, Inc.) filed 2026-12-08
+[2026-12-08 22:17:34]     https://www.sec.gov/Archives/edgar/data/1722482/000094787126001094/ss7143323_8k.htm
+[2026-12-08 22:17:35]     ✉ alert sent (8k_701)
+[2026-12-08 22:17:35] === EDGAR FIREHOSE complete. 2 new detections. ===
