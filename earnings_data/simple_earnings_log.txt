@@ -6487,3 +6487,13 @@
 [2026-12-05 02:22:33] === EDGAR FIREHOSE complete. 0 new detections. ===
 [2026-12-05 03:53:58] === CHECK-10Q: scanning for pending 10-Q filings ===
 [2026-12-05 03:54:00] === CHECK-10Q complete. Checked 7, found 0, cleared 0 stale. ===
+[2026-12-08 00:26:07] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-08 00:26:07]   firehose: 8-K feed — 100 entries parsed
+[2026-12-08 00:26:07]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-08 00:26:08]   firehose: 8-K page 2 — 100 entries
+[2026-12-08 00:26:09]   firehose: 10-Q feed — 54 entries parsed
+[2026-12-08 00:26:09]   firehose: 100 watched CIKs, 254 total feed entries
+[2026-12-08 00:26:09]   ★ NEW 8k_202 for TOL (Toll Brothers, Inc.) filed 2026-12-07
+[2026-12-08 00:26:09]     https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-20261207.htm
+[2026-12-08 00:26:10]     ✉ alert sent (8k_202)
+[2026-12-08 00:26:10] === EDGAR FIREHOSE complete. 1 new detections. ===
