@@ -1,6 +1,136 @@
 {
- "generated_at": "2026-12-05T07:32:31",
+ "generated_at": "2026-12-08T00:29:52",
  "items": [
+  {
+   "uuid": "4a1a09a4-cd2e-36f9-9a41-655b246c1c70",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Trump Says the Housing Market Is Dead. Toll Brothers Offers a Reality Check.",
+   "publisher": "Barrons.com",
+   "link": "https://finance.yahoo.com/m/4a1a09a4-cd2e-36f9-9a41-655b246c1c70/trump-says-the-housing-market.html",
+   "published_unix": 1796682060,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T00:29:52"
+  },
+  {
+   "uuid": "ae0172ff-49e3-367e-8c02-e72b74acff02",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers: Fiscal Q4 Earnings Snapshot",
+   "publisher": "Associated Press",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/toll-brothers-fiscal-q4-earnings-214652930.html",
+   "published_unix": 1796680012,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T00:29:52"
+  },
+  {
+   "uuid": "0b34ddf6-b8b4-3970-a20f-76fd23847b81",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Fiscal Q4 Earnings Fall, Revenue Rises",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/toll-brothers-fiscal-q4-earnings-213537025.html",
+   "published_unix": 1796679337,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T00:29:52"
+  },
+  {
+   "uuid": "02e87d04-f226-3746-9b82-f3cfb2b72a4d",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Reports FY 2026 Fourth Quarter Results",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-reports-fy-2026-213000973.html",
+   "published_unix": 1796679000,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T00:29:52"
+  },
+  {
+   "uuid": "3c26a968-9b19-388c-bbc2-6eba8983bdb9",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell's Relies on Pricing to Offset Inflation Amid Challenging Backdrop, RBC Says",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-apos-relies-pricing-offset-202112241.html",
+   "published_unix": 1796674872,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T00:29:44"
+  },
+  {
+   "uuid": "746bf27c-8161-3d51-859a-2d024927840e",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "Illinois American Water Urges Customers to Prepare for Cold Weather",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/illinois-american-water-urges-customers-165400774.html",
+   "published_unix": 1796662440,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T00:29:45"
+  },
+  {
+   "uuid": "11a6e244-e7d5-320d-adad-ba689883d691",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "6 Big Funds Bought Cencora Last Quarter, While 5 Sold. Who\u2019s Right?",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/6-big-funds-bought-cencora-152828937.html",
+   "published_unix": 1796657308,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T00:29:43"
+  },
+  {
+   "uuid": "a34fd088-6356-374f-9818-36cde86ea574",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "A 70-Year-Old With $750,000 in Hormel, Amdocs and Comcast Collects $3,398 a Month in Dividends. How Safe Is Each Check?",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/70-old-750-000-hormel-200538148.html",
+   "published_unix": 1796587538,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T00:29:42"
+  },
+  {
+   "uuid": "0e571dc3-4ef0-373a-bc48-cb115d67ccae",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
+   "publisher": "Barrons.com",
+   "link": "https://finance.yahoo.com/m/0e571dc3-4ef0-373a-bc48-cb115d67ccae/fed-interest-rates%2C-home.html",
+   "published_unix": 1796583600,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T00:29:52"
+  },
+  {
+   "uuid": "19d4f269-952b-3634-80a2-776bdb75c089",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast finally reveals which customers will face price increases",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/media-advertising/articles/comcast-reveals-customers-pay-more-151700833.html",
+   "published_unix": 1796483820,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T00:29:42"
+  },
   {
    "uuid": "192fdadb-2172-3f87-ae4b-3352d866df4c",
    "tickers": [
@@ -2139,212 +2269,6 @@
    "published_unix": 1794234720,
    "source_type": "yahoo",
    "captured_at": "2026-11-09T21:25:30"
-  },
-  {
-   "uuid": "9a26b354-7daa-3023-a86e-8fc676f9712d",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Better Dividend Stock: Verizon vs. Comcast",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-verizon-vs-215608237.html",
-   "published_unix": 1794002168,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T18:53:05"
-  },
-  {
-   "uuid": "95c6af71-eeb0-36a9-90d0-c218d929a9b6",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "American Water Works, Essential Utilities Merger Wins Illinois Approval",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/american-water-works-essential-utilities-214756766.html",
-   "published_unix": 1794001676,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-06T23:05:41"
-  },
-  {
-   "uuid": "d5c1fa43-0b92-3d93-be87-d755557f177c",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the Illinois Commerce Commission",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/american-water-essential-utilities-proposed-211500892.html",
-   "published_unix": 1793999700,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-06T23:05:41"
-  },
-  {
-   "uuid": "2ad22455-05d9-36f1-84b0-ccd6dec34f40",
-   "tickers": [
-    "WTRG"
-   ],
-   "company": "Essential Utilities",
-   "title": "Essential Utilities Shares Fall After UBS Downgrade",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-shares-fall-ubs-200256416.html",
-   "published_unix": 1793995376,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-06T23:05:41"
-  },
-  {
-   "uuid": "3932e97e-7008-3c1c-8597-8cef2424120b",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "West Virginia American Water Advances Central Grove Project as Part of Broader Water System Upgrades",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/west-virginia-american-water-advances-163100003.html",
-   "published_unix": 1793982660,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-06T17:56:42"
-  },
-  {
-   "uuid": "b85f3cc9-db4f-33c5-99f6-02737a9c47a1",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast Co-Founding Partner and Cable Television Pioneer Julian A. Brodsky Dies at 93",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/media-advertising/articles/comcast-co-founding-partner-cable-154600097.html",
-   "published_unix": 1793979960,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-06T17:56:37"
-  },
-  {
-   "uuid": "3fb9c02e-0bcf-3b6f-ae8f-c3dd09e97c71",
-   "tickers": [
-    "WTRG"
-   ],
-   "company": "Essential Utilities",
-   "title": "UBS Downgrades Essential Utilities to Neutral From Buy, Price Target is $49",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ubs-downgrades-essential-utilities-neutral-122646161.html",
-   "published_unix": 1793968006,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-06T17:56:42"
-  },
-  {
-   "uuid": "358680fd-5025-31e0-8d47-9fcb4df2b354",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "UBS Downgrades American Water Works to Neutral From Buy, Price Target is $162",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ubs-downgrades-american-water-works-122626804.html",
-   "published_unix": 1793967986,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-06T17:56:42"
-  },
-  {
-   "uuid": "39bab551-b399-386d-954d-d11686486e18",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers Georgia Division Earns Top Honors at the 2026 OBIE Awards",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-georgia-division-earns-213800264.html",
-   "published_unix": 1793914680,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-06T00:13:33"
-  },
-  {
-   "uuid": "0d35f8bc-3010-3235-a5ba-1436b3545fa2",
-   "tickers": [
-    "FIVE"
-   ],
-   "company": "Five Below",
-   "title": "Five Below Investors Concerned About Losing 'Squish' Toy Momentum, Truist Says",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-investors-concerned-losing-201333794.html",
-   "published_unix": 1793909613,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-06T00:13:24"
-  },
-  {
-   "uuid": "ff09fe5e96e8ec3bc04146e1fbff56c0e33afac7",
-   "tickers": [],
-   "company": "PJM Interconnection",
-   "title": "PJM Winter Outlook: Power Supplies Available to Serve Expected Cold Weather Conditions",
-   "publisher": "PR Newswire",
-   "link": "https://www.prnewswire.com/news-releases/pjm-winter-outlook-power-supplies-available-to-serve-expected-cold-weather-conditions-302931123.html",
-   "published_unix": 1793899620,
-   "source_type": "wire",
-   "captured_at": "2026-11-06T06:29:32"
-  },
-  {
-   "uuid": "b5c9c150-40db-3080-8981-c89240d741fe",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Reliable, Fiber Internet from Xfinity and Comcast Business Now Available to Previously Unserved and Underserved Homes and Businesses in Monongalia County, WV",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/technology/articles/reliable-fiber-internet-xfinity-comcast-140500134.html",
-   "published_unix": 1793887500,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-06T00:13:21"
-  },
-  {
-   "uuid": "d66273d0-d6b0-3926-829d-9fcd7e18e54e",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "Baird Adjusts Cencora Price Target to $405 From $375",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/baird-adjusts-cencora-price-target-135842958.html",
-   "published_unix": 1793887122,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-05T18:43:04"
-  },
-  {
-   "uuid": "adb31f5b-b75e-3a9d-b1d4-4263c2c75024",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "BofA Adjusts Price Target on Cencora to $360 From $345",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-adjusts-price-target-cencora-135008124.html",
-   "published_unix": 1793886608,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-05T18:43:04"
-  },
-  {
-   "uuid": "f0829167-2a89-342b-a634-9e2f54cf664f",
-   "tickers": [
-    "FIVE"
-   ],
-   "company": "Five Below",
-   "title": "Truist Raises Price Target on Five Below to $302 From $297, Keeps Buy Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/truist-raises-price-target-five-123945087.html",
-   "published_unix": 1793882385,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-05T18:43:06"
-  },
-  {
-   "uuid": "bc08046a-a58d-3dcd-8d55-570c5c2cdc11",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Huntington Capital Downgrades American Water Works to Market Perform, Price Target is $150",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/huntington-capital-downgrades-american-water-123449121.html",
-   "published_unix": 1793882089,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-05T18:43:08"
   }
  ]
 }
