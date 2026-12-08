@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-08T00:29:52",
+ "generated_at": "2026-12-08T10:50:11",
  "items": [
+  {
+   "uuid": "260fe261-4adf-324a-9722-208d8bad8731",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Stocks to Watch: Nvidia, SpaceX, Toll Brothers",
+   "publisher": "The Wall Street Journal",
+   "link": "https://finance.yahoo.com/m/260fe261-4adf-324a-9722-208d8bad8731/stocks-to-watch%3A-nvidia%2C.html",
+   "published_unix": 1796726101,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T10:50:10"
+  },
+  {
+   "uuid": "5d6f123d-d2c5-382a-aee1-6735dc6cedd7",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Update: Toll Brothers Shares Slump Pre-Bell After Fiscal Q4 Earnings Miss Forecast Amid Higher Revenue",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/toll-brothers-shares-slump-pre-095802663.html",
+   "published_unix": 1796723882,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T10:50:10"
+  },
   {
    "uuid": "4a1a09a4-cd2e-36f9-9a41-655b246c1c70",
    "tickers": [
