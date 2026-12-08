@@ -1,6 +1,188 @@
 {
- "generated_at": "2026-12-08T10:50:11",
+ "generated_at": "2026-12-08T22:22:08",
  "items": [
+  {
+   "uuid": "8be8ea4d-c415-3353-8ca7-6d75bab3f168",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Charitable Foundation Awards Over $430,000 to Charities Nationwide During Giving Tuesday",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/small-business/articles/american-water-charitable-foundation-awards-204900976.html",
+   "published_unix": 1796762940,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:22:00"
+  },
+  {
+   "uuid": "f68ff2c8-d0f0-3b66-82af-0ea5d4f0a6ff",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Cable vs. Fiber: Why Charter, Comcast Are Suddenly Winning Over Wall Street",
+   "publisher": "Barrons.com",
+   "link": "https://finance.yahoo.com/m/f68ff2c8-d0f0-3b66-82af-0ea5d4f0a6ff/cable-vs.-fiber%3A-why-charter%2C.html",
+   "published_unix": 1796762340,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:21:56"
+  },
+  {
+   "uuid": "456e11be-1709-31fe-9903-c50b220b578e",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Results Don't Ease Fears of Cracks in High-End Housing, Truist Says",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-results-don-apos-195002814.html",
+   "published_unix": 1796759402,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:22:07"
+  },
+  {
+   "uuid": "3733cf32-0364-31c7-b3da-400d9ba734eb",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Direct-to-Patient Healthcare Logistics Market Forecast to Grow from $3.5 Billion (2025) to $10.87 Billion by 2035, Profiling DHL Group, UPS Healthcare, FedEx, Cencora & 5 Other Key Players",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/healthcare/articles/direct-patient-healthcare-logistics-market-181600747.html",
+   "published_unix": 1796753760,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:21:57"
+  },
+  {
+   "uuid": "861eca20-8c1b-3c2a-93b1-deebbe358f0e",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Charter Soars 13%, Comcast Up 7% as AT&T CEO Calls Q4 \u201cTypically Just Not a Great Broadband Quarter\u201d",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/charter-soars-13-comcast-7-170511878.html",
+   "published_unix": 1796749511,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:21:56"
+  },
+  {
+   "uuid": "2b9f979b-2bbc-3ec9-944e-cd154def57f5",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today\u2019s Market",
+   "publisher": "Barrons.com",
+   "link": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-micron%2C-spacex%2C.html",
+   "published_unix": 1796749440,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:22:07"
+  },
+  {
+   "uuid": "32dfdab2-3433-3de8-afba-c3008856367a",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "AT&T Chief Executive Stankey Predicts Industry M&A. Could Comcast Be In Play?",
+   "publisher": "Investor's Business Daily",
+   "link": "https://finance.yahoo.com/m/32dfdab2-3433-3de8-afba-c3008856367a/at%26t-chief-executive-stankey.html",
+   "published_unix": 1796746937,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:21:56"
+  },
+  {
+   "uuid": "33cb2b06-35c5-4335-97d2-d4dccde79aea",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Even wealthier buyers are pausing their homebuying plans, Toll Brothers says",
+   "publisher": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/article/even-wealthier-buyers-are-pausing-their-homebuying-plans-toll-brothers-says-151231970.html",
+   "published_unix": 1796742751,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:22:07"
+  },
+  {
+   "uuid": "1880832f-4851-3dd1-b5ce-5f7e919a405e",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast Business Named Cisco\u2019s Global Service Provider Partner of the Year as Analysts Recognize Its Leadership in Managed Services and Secure Networking",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/articles/comcast-business-named-cisco-global-150000398.html",
+   "published_unix": 1796742000,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:21:56"
+  },
+  {
+   "uuid": "33acc112-dc23-339c-8713-5a7b2cb82fb0",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast Connects More Than 5,000 Previously Unserved Homes and Businesses Across West Virginia to Reliable, High-Speed Internet",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/articles/comcast-connects-more-5-000-142900504.html",
+   "published_unix": 1796740140,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:21:56"
+  },
+  {
+   "uuid": "3abbb4e9-a7f8-35e3-b998-8b5ff8a23997",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Is Cencora Stock Increasing Your Market Risk?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cencora-stock-increasing-market-risk-142340247.html",
+   "published_unix": 1796739820,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:21:57"
+  },
+  {
+   "uuid": "e869e9d6-658b-33cf-a46f-fb55f1cfe962",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers, Inc. Q4 2026 Earnings Call Summary",
+   "publisher": "Moby",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-inc-q4-2026-133000482.html",
+   "published_unix": 1796736600,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:22:07"
+  },
+  {
+   "uuid": "36e16d56-41a1-3e87-bc58-7de7f5af3682",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Why Is Comcast Stock So Cheap For Its Cash?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-comcast-stock-cheap-cash-132016378.html",
+   "published_unix": 1796736016,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:21:56"
+  },
+  {
+   "uuid": "287e04ff-77f4-3e84-a7de-2de575b10553",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Valuation Multiple Could Come Under Pressure Amid Weak Delivery Outlook, Truist Says",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-valuation-multiple-could-115842107.html",
+   "published_unix": 1796731122,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:22:07"
+  },
   {
    "uuid": "260fe261-4adf-324a-9722-208d8bad8731",
    "tickers": [
@@ -13,6 +195,19 @@
    "published_unix": 1796726101,
    "source_type": "yahoo",
    "captured_at": "2026-12-08T10:50:10"
+  },
+  {
+   "uuid": "c5ee017e-d9c6-3249-8ac2-39a34624b53c",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Wolfe Research Upgrades Comcast to Outperform From Peer Perform",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wolfe-research-upgrades-comcast-outperform-102033164.html",
+   "published_unix": 1796725233,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:21:56"
   },
   {
    "uuid": "5d6f123d-d2c5-382a-aee1-6735dc6cedd7",
@@ -117,6 +312,19 @@
    "published_unix": 1796657308,
    "source_type": "yahoo",
    "captured_at": "2026-12-08T00:29:43"
+  },
+  {
+   "uuid": "433b17c0-39fb-3ccd-8b72-9b261b508beb",
+   "tickers": [
+    "WTRG"
+   ],
+   "company": "Essential Utilities",
+   "title": "Essential Utilities or UGI: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-ugi-only-pick-152230491.html",
+   "published_unix": 1796656950,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-08T22:22:01"
   },
   {
    "uuid": "a34fd088-6356-374f-9818-36cde86ea574",
