@@ -6520,3 +6520,9 @@
 [2026-12-08 22:17:34]     https://www.sec.gov/Archives/edgar/data/1722482/000094787126001094/ss7143323_8k.htm
 [2026-12-08 22:17:35]     ✉ alert sent (8k_701)
 [2026-12-08 22:17:35] === EDGAR FIREHOSE complete. 2 new detections. ===
+[2026-12-09 00:10:19] === EDGAR POLL: scanning for new earnings filings (live=True) ===
+[2026-12-09 00:10:27]   ★ NEW 8k_701 for EPAM (EPAM Systems, Inc.) filed 2026-12-08
+[2026-12-09 00:10:27]     https://www.sec.gov/Archives/edgar/data/1352010/000135201026000060/epam-20261202.htm
+[2026-12-09 00:10:28]     ✉ alert sent (8k_701)
+[2026-12-09 00:10:28]   cache write err: [Errno 2] No such file or directory: '/home/runner/work/earnings-tracker/earnings-tracker/earnings_data/submissions_cache/CIK0001352010.json'
+[2026-12-09 00:10:44] === EDGAR POLL complete. Fetched 100 companies, 1 new filings. ===
