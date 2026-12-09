@@ -1266,8 +1266,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000059/avtx-20261201.htm",
   "last_detected_at": "2026-12-02T08:44:53.706680+00:00",
   "last_8k_detected_at": "2026-12-02T08:44:53.706680+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-01"
+  "last_10q_url": null
  },
  "CERT": {
   "ticker": "CERT",
@@ -1426,8 +1425,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1850119/000110465926133096/tm2630904d1_8k.htm",
   "last_detected_at": "2026-12-02T08:44:53.706680+00:00",
   "last_8k_detected_at": "2026-12-02T08:44:53.706680+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-01"
+  "last_10q_url": null
  },
  "PKBK": {
   "ticker": "PKBK",
