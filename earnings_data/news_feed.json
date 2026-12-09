@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-09T07:39:35",
+ "generated_at": "2026-12-09T11:06:33",
  "items": [
+  {
+   "uuid": "14ee5984-4e4a-39cc-a3c2-52e1ebd6c415",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Truist Adjusts Price Target on Toll Brothers to $160 From $170, Maintains Buy Rating",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/truist-adjusts-price-target-toll-101346597.html",
+   "published_unix": 1796811226,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-09T11:06:33"
+  },
   {
    "uuid": "8be8ea4d-c415-3353-8ca7-6d75bab3f168",
    "tickers": [
