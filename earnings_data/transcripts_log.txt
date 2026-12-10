@@ -8609,3 +8609,25 @@
 [2026-12-09 01:26:56] Saved transcripts.json (60 tickers with entries)
 [2026-12-09 01:26:56] === Done. 1 new transcript links found. ===
 
+[2026-12-10 05:56:06] === Fool transcript harvest start (dry_run=False) ===
+[2026-12-10 05:56:06] Loaded 122 tickers from expanded_companies.json
+[2026-12-10 05:56:06] Recent tickers (last filing within 14d): ['APRE', 'AVTR', 'AVTX', 'CPB', 'EPAM', 'FIVE', 'HRMY', 'HSY', 'IPSC', 'JNJ', 'PASG', 'TOL', 'VLGEA']
+[2026-12-10 05:56:06] Seed backfill: all seeds already in state
+[2026-12-10 05:56:06] Fetching Fool transcript index: https://www.fool.com/earnings-call-transcripts/
+[2026-12-10 05:56:07]   Found 20 transcript links on index page
+[2026-12-10 05:56:07]   Fool index matched tickers: []
+[2026-12-10 05:56:07] Yahoo secondary search for 11 tickers: ['APRE', 'AVTR', 'AVTX', 'CPB', 'EPAM', 'HRMY', 'HSY', 'IPSC', 'JNJ', 'PASG', 'VLGEA']
+[2026-12-10 05:56:07]   MISS [Yahoo] APRE: no transcript items in feed
+[2026-12-10 05:56:08]   MISS [Yahoo] AVTR: no transcript items in feed
+[2026-12-10 05:56:09]   MISS [Yahoo] AVTX: no transcript items in feed
+[2026-12-10 05:56:09]   NEW [Yahoo] CPB: https://finance.yahoo.com/markets/stocks/articles/campbells-cpb-q1-2027-earnings-214252479.html (Motley Fool)
+[2026-12-10 05:56:10]   MISS [Yahoo] EPAM: no transcript items in feed
+[2026-12-10 05:56:11]   MISS [Yahoo] HRMY: no transcript items in feed
+[2026-12-10 05:56:12]   MISS [Yahoo] HSY: no transcript items in feed
+[2026-12-10 05:56:12]   MISS [Yahoo] IPSC: no transcript items in feed
+[2026-12-10 05:56:13]   MISS [Yahoo] JNJ: no transcript items in feed
+[2026-12-10 05:56:13]   MISS [Yahoo] PASG: no transcript items in feed
+[2026-12-10 05:56:14]   MISS [Yahoo] VLGEA: no transcript items in feed
+[2026-12-10 05:56:14] Saved transcripts.json (60 tickers with entries)
+[2026-12-10 05:56:14] === Done. 1 new transcript links found. ===
+
