@@ -6535,3 +6535,19 @@
 [2026-12-09 07:14:00]   AVTX: pending_10q_since=2026-12-01 is 8d old — clearing stale flag
 [2026-12-09 07:14:00]   IPSC: pending_10q_since=2026-12-01 is 8d old — clearing stale flag
 [2026-12-09 07:14:01] === CHECK-10Q complete. Checked 7, found 0, cleared 2 stale. ===
+[2026-12-10 01:24:01] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-10 01:24:01]   firehose: 8-K feed — 100 entries parsed
+[2026-12-10 01:24:01]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-10 01:24:01]   firehose: 8-K page 2 — 100 entries
+[2026-12-10 01:24:01]   firehose: 10-Q feed — 57 entries parsed
+[2026-12-10 01:24:01]   firehose: 100 watched CIKs, 257 total feed entries
+[2026-12-10 01:24:02]   ★ NEW 8k_701 for CPB (CAMPBELL'S Co) filed 2026-12-09
+[2026-12-10 01:24:02]     https://www.sec.gov/Archives/edgar/data/16732/000001673226000044/cpb-20261209.htm
+[2026-12-10 01:24:03]     ✉ alert sent (8k_701)
+[2026-12-10 01:24:03]   ★ NEW 8k_202 for CPB (CAMPBELL'S Co) filed 2026-12-09
+[2026-12-10 01:24:03]     https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/cpb-20261209.htm
+[2026-12-10 01:24:04]     ✉ alert sent (8k_202)
+[2026-12-10 01:24:05]   ★ NEW 10q for CPB (CAMPBELL'S Co) filed 2026-12-09
+[2026-12-10 01:24:05]     https://www.sec.gov/Archives/edgar/data/16732/000001673226000042/cpb-20261101.htm
+[2026-12-10 01:24:06]     ✉ alert sent (10q)
+[2026-12-10 01:24:06] === EDGAR FIREHOSE complete. 3 new detections. ===
