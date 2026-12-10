@@ -1,6 +1,264 @@
 {
- "generated_at": "2026-12-09T11:06:33",
+ "generated_at": "2026-12-10T01:28:36",
  "items": [
+  {
+   "uuid": "81b6f561-4131-3e0e-b382-6436923916b0",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell\u2019s Still Digesting Federal Ultraprocessed Food Definition, CEO Says",
+   "publisher": "The Wall Street Journal",
+   "link": "https://finance.yahoo.com/m/81b6f561-4131-3e0e-b382-6436923916b0/campbell%E2%80%99s-still-digesting.html",
+   "published_unix": 1796860565,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:28"
+  },
+  {
+   "uuid": "e6522c02-d085-300f-b1f7-43fbcdd36a47",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell Soup Company Q1 2027 Earnings Call Summary",
+   "publisher": "Moby",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-soup-company-q1-2027-214444007.html",
+   "published_unix": 1796852684,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:28"
+  },
+  {
+   "uuid": "b0eedba9-95fa-3b72-8b0a-fe87f1c861d9",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Craig Moffett: One View Says \u201cBack Up the Truck and Buy Cable Stocks.\u201d Comcast Needs Fiber Builds to Slow",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/craig-moffett-one-view-says-171857177.html",
+   "published_unix": 1796836737,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:24"
+  },
+  {
+   "uuid": "5d2df526-8c00-3ade-a485-20604cbadffb",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces Model Home Grand Opening at Greens at Royce Brook in Hillsborough Township, New Jersey",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-model-home-171700987.html",
+   "published_unix": 1796836620,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:35"
+  },
+  {
+   "uuid": "65a20bed-5a25-33ef-8c8b-f3f1b6b18179",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Overlook by Toll Brothers - Summit Collection Now Open in Carmel, New York",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/overlook-toll-brothers-summit-collection-171700265.html",
+   "published_unix": 1796836620,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:35"
+  },
+  {
+   "uuid": "03d4dc79-d6f3-3243-8802-b25a0f1c4a10",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell's Fiscal First-Quarter Results Decline; Reiterates Full-Year Outlook",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-apos-fiscal-first-quarter-154918664.html",
+   "published_unix": 1796831358,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:28"
+  },
+  {
+   "uuid": "1c6a1e90-b24b-3455-968c-a9c32d59d1d3",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell's tops revenue and earnings forecasts as snacks sales slump",
+   "publisher": "Proactive",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-beats-first-quarter-forecasts-150500131.html",
+   "published_unix": 1796828700,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:28"
+  },
+  {
+   "uuid": "cbf32717-ec4d-3982-a85d-7e2b0fc78467",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Fiber Overbuilders \u201cTake 20% Market Share\u201d in Year One, Then 10%, 6%, 4%, per Craig Moffett. Bad News for Comcast",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fiber-overbuilders-20-market-share-145627687.html",
+   "published_unix": 1796828187,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:24"
+  },
+  {
+   "uuid": "f62d50218874a08d8ecd30e6366e822ec0781e0b",
+   "tickers": [],
+   "company": "Franklin Biolabs",
+   "title": "Genezen and Franklin Biolabs Enter Strategic Non-Exclusive Collaboration to Accelerate Development of Next-Generation Genetic Medicines",
+   "publisher": "Franklin Biolabs",
+   "link": "https://franklinbio.com/wp-content/uploads/2026/12/Franklin-x-Genezen_PR_FINAL-Dec-2026.pdf#new_tab",
+   "published_unix": 1796828072,
+   "source_type": "rss",
+   "captured_at": "2026-12-10T01:28:32"
+  },
+  {
+   "uuid": "f71f0903-4f3e-3585-a765-0c23c15555b2",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "UBS Adjusts Price Target on Toll Brothers to $175 From $195, Keeps Buy Rating",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-toll-143734978.html",
+   "published_unix": 1796827054,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:35"
+  },
+  {
+   "uuid": "0b665c78-74a4-3cd8-8d9b-b084149151be",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "What Triggered The Move In Comcast Stock?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/triggered-move-comcast-stock-142100366.html",
+   "published_unix": 1796826060,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:24"
+  },
+  {
+   "uuid": "58f51e42-535d-34cf-9151-07fec5bc6dfe",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell\u2019s Earnings Show Its Snack Problem Goes Beyond Falling Goldfish Sales",
+   "publisher": "Barrons.com",
+   "link": "https://finance.yahoo.com/m/58f51e42-535d-34cf-9151-07fec5bc6dfe/campbell%E2%80%99s-earnings-show-its.html",
+   "published_unix": 1796826000,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:28"
+  },
+  {
+   "uuid": "c7416164-4069-385f-9de1-ae1347d3f93b",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Xfinity and Comcast Business Fiber Internet Now Available in Five New Missouri Communities",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/articles/xfinity-comcast-business-fiber-internet-141500011.html",
+   "published_unix": 1796825700,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:24"
+  },
+  {
+   "uuid": "d8eabf50-b86d-3a63-ae9a-3a51411dbc9e",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell\u2019s Rallied 23% Into a Quarter Its CEO Warned Would Squeeze Margins",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-rallied-23-quarter-ceo-135255398.html",
+   "published_unix": 1796824375,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:28"
+  },
+  {
+   "uuid": "ceb042b6-462c-378b-8f3d-59636466e439",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Oppenheimer Adjusts Price Target on Toll Brothers to $160 From $180, Maintains Outperform Rating",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-adjusts-price-target-toll-134935257.html",
+   "published_unix": 1796824175,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:35"
+  },
+  {
+   "uuid": "fe62cb9f-f1e6-3605-8dbf-b8710d347f8a",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell\u2019s Says Its Turnaround Is Starting to Take Hold",
+   "publisher": "The Wall Street Journal",
+   "link": "https://finance.yahoo.com/m/fe62cb9f-f1e6-3605-8dbf-b8710d347f8a/campbell%E2%80%99s-says-its.html",
+   "published_unix": 1796823900,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:28"
+  },
+  {
+   "uuid": "4cc3d8fd-3f58-3215-8cf4-a2ec9fb38f08",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "What Has Comcast Stopped Telling Shareholders?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/news/comcast-stopped-telling-shareholders-125259288.html",
+   "published_unix": 1796820779,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:24"
+  },
+  {
+   "uuid": "d4815a66-66f2-38ce-9e39-53c0faa6150b",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell's Fiscal Q1 Adjusted Earnings, Sales Fall; Shares Up Pre-Bell",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-apos-fiscal-q1-adjusted-123848267.html",
+   "published_unix": 1796819928,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:28"
+  },
+  {
+   "uuid": "abef9825-eb96-3ba5-96ab-3f742c2c03e1",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell's Reports First Quarter Fiscal 2027 Results; Reaffirms Full-Year Fiscal 2027 Guidance",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbells-reports-first-quarter-fiscal-121500449.html",
+   "published_unix": 1796818500,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:28"
+  },
+  {
+   "uuid": "ede9e36c-056c-35d9-a2ce-2c548f3c8df5",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "RBC Trims Price Target on Toll Brothers to $141 From $148, Keeps Outperform Rating",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/rbc-trims-price-target-toll-113806813.html",
+   "published_unix": 1796816286,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:35"
+  },
   {
    "uuid": "14ee5984-4e4a-39cc-a3c2-52e1ebd6c415",
    "tickers": [
@@ -325,6 +583,19 @@
    "published_unix": 1796657308,
    "source_type": "yahoo",
    "captured_at": "2026-12-08T00:29:43"
+  },
+  {
+   "uuid": "842572ea-0229-31c9-8f29-9a8927128a27",
+   "tickers": [
+    "WTRG"
+   ],
+   "company": "Essential Utilities",
+   "title": "Essential Utilities or TXNM Energy: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-txnm-energy-only-152256519.html",
+   "published_unix": 1796656976,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T01:28:29"
   },
   {
    "uuid": "433b17c0-39fb-3ccd-8b72-9b261b508beb",
@@ -2438,84 +2709,6 @@
    "published_unix": 1794309140,
    "source_type": "yahoo",
    "captured_at": "2026-11-10T18:39:42"
-  },
-  {
-   "uuid": "6793b70d-6073-365a-a323-e0d81e4a88bf",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Xfinity Gives Gamers a Free 15-Day WiFi Speed Boost for the Highly Anticipated Grand Theft Auto VI Launch",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/technology/articles/xfinity-gives-gamers-free-15-214100815.html",
-   "published_unix": 1794260460,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-10T04:05:34"
-  },
-  {
-   "uuid": "a5d92725-7977-3415-ac12-e47e593992eb",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "American Water Charitable Foundation Awards $25,000 to Four New Jersey Nonprofits",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/small-business/articles/american-water-charitable-foundation-awards-200500187.html",
-   "published_unix": 1794254700,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-09T21:25:35"
-  },
-  {
-   "uuid": "6739bfeb-4777-35a8-b06a-d3225c93eddd",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers Announces Model Homes Grand Open at Hidden Vista in Palm Desert, California",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-model-homes-195800741.html",
-   "published_unix": 1794254280,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-09T21:25:44"
-  },
-  {
-   "uuid": "837351df-ed6f-3f47-8b23-1d88fb0dbb5b",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "American Water Executives Share Industry Expertise at 2026 NARUC Annual Meeting",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/american-water-executives-share-industry-192500083.html",
-   "published_unix": 1794252300,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-09T21:25:35"
-  },
-  {
-   "uuid": "196c1cc0-d8ca-3d57-8b77-3ea5045b4d85",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "West Virginia American Water Continues Infrastructure Upgrades in Ranson",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/west-virginia-american-water-continues-154200029.html",
-   "published_unix": 1794238920,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-09T21:25:35"
-  },
-  {
-   "uuid": "f7776bb7-4395-3099-b191-6757014da3df",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Xfinity Wants You to Pause Your WiFi This Holiday Season",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/media-advertising/articles/xfinity-wants-pause-wifi-holiday-143200439.html",
-   "published_unix": 1794234720,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-09T21:25:30"
   }
  ]
 }
