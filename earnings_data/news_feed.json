@@ -1,6 +1,58 @@
 {
- "generated_at": "2026-12-10T01:28:36",
+ "generated_at": "2026-12-10T14:18:20",
  "items": [
+  {
+   "uuid": "9e2390f1-4ec6-3eb1-aa1a-8cd78f998373",
+   "tickers": [
+    "ARMK"
+   ],
+   "company": "Aramark",
+   "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+   "publisher": "Investor's Business Daily",
+   "link": "https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html",
+   "published_unix": 1796905061,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T14:18:08"
+  },
+  {
+   "uuid": "18e71f67-2a96-38bf-bd82-87f9b0d9ee2a",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Cencora Blocked by FTC From Buying EyeSouth Retina Practices in Miami, Houston",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/healthcare/articles/cencora-blocked-ftc-buying-eyesouth-115034434.html",
+   "published_unix": 1796903434,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T14:18:08"
+  },
+  {
+   "uuid": "f8fdce2e-d0d4-31da-92db-93810f2734bc",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell\u2019s Reports 41.6% Decline in Adjusted Quarterly EPS as Snacks Sales Weaken and FY2027 Guidance Is Maintained",
+   "publisher": "InvestorsHub",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-reports-41-6-decline-104542460.html",
+   "published_unix": 1796899542,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T14:18:10"
+  },
+  {
+   "uuid": "67f40efb-4ae1-3762-94b7-db409b545fb8",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Loop Capital Upgrades Five Below to Buy From Hold, Price Target is $260",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/loop-capital-upgrades-five-below-102432176.html",
+   "published_unix": 1796898272,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T14:18:10"
+  },
   {
    "uuid": "81b6f561-4131-3e0e-b382-6436923916b0",
    "tickers": [
@@ -583,6 +635,19 @@
    "published_unix": 1796657308,
    "source_type": "yahoo",
    "captured_at": "2026-12-08T00:29:43"
+  },
+  {
+   "uuid": "47ef038f-42b5-3701-85b8-f23d007a6b96",
+   "tickers": [
+    "WTRG"
+   ],
+   "company": "Essential Utilities",
+   "title": "Essential Utilities or New Jersey Resources: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-jersey-resources-one-152328358.html",
+   "published_unix": 1796657008,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-10T14:18:12"
   },
   {
    "uuid": "842572ea-0229-31c9-8f29-9a8927128a27",
@@ -2696,19 +2761,6 @@
    "published_unix": 1794323880,
    "source_type": "yahoo",
    "captured_at": "2026-11-10T18:39:45"
-  },
-  {
-   "uuid": "297730b1-a0fa-3da3-b71a-23565ce25a86",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "JPMorgan Adjusts Price Target on Cencora to $413 From $390",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-adjusts-price-target-cencora-111220246.html",
-   "published_unix": 1794309140,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-10T18:39:42"
   }
  ]
 }
