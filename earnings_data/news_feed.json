@@ -1,6 +1,45 @@
 {
- "generated_at": "2026-12-11T04:22:35",
+ "generated_at": "2026-12-11T14:55:11",
  "items": [
+  {
+   "uuid": "04ac67db-8185-39f8-b021-c1b53f15842c",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Healthcare Third-Party Logistics (3PL) Market Forecast to Grow from $285.09 Billion (2026) to $438.60 Billion by 2032, Profiling UPS, FedEx, Kuehne + Nagel, DSV, Cencora & 22 Other Key Players",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/healthcare/articles/healthcare-third-party-logistics-3pl-141800548.html",
+   "published_unix": 1796998680,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T14:55:01"
+  },
+  {
+   "uuid": "4ab83578-02b4-3309-9f0a-300ff4871222",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Morgan Stanley Adjusts Price Target on Cencora to $410 From $377",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-133425066.html",
+   "published_unix": 1796996065,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T14:55:01"
+  },
+  {
+   "uuid": "80ab9e4a-a01c-3fd0-bae8-fcbfbb6ffe21",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "Pennsylvania American Water Expands Debt Forgiveness Program to Help Customers Reduce Past-Due Balances",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/healthcare/articles/pennsylvania-american-water-expands-debt-130500721.html",
+   "published_unix": 1796994300,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T14:55:04"
+  },
   {
    "uuid": "30eac89d-6db3-3e01-b75a-2cf8127918be",
    "tickers": [
@@ -2787,19 +2826,6 @@
    "published_unix": 1794411420,
    "source_type": "yahoo",
    "captured_at": "2026-11-11T18:40:44"
-  },
-  {
-   "uuid": "54cb9dd4-01e5-33ad-8baa-e5ae28dedbe2",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Argus Adjusts Price Target on American Water Works to $165 From $155",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/argus-adjusts-price-target-american-132731794.html",
-   "published_unix": 1794403651,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-11T18:40:46"
   }
  ]
 }
