@@ -1,6 +1,123 @@
 {
- "generated_at": "2026-12-10T14:18:20",
+ "generated_at": "2026-12-11T04:22:35",
  "items": [
+  {
+   "uuid": "30eac89d-6db3-3e01-b75a-2cf8127918be",
+   "tickers": [
+    "WTRG"
+   ],
+   "company": "Essential Utilities",
+   "title": "Essential Utilities' Peoples Natural Gas Completes Sale of Home Protection Units to Oncourse",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/energy/articles/essential-utilities-apos-peoples-natural-004734398.html",
+   "published_unix": 1796950054,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T04:22:27"
+  },
+  {
+   "uuid": "0d6be002-3575-3bfb-a04d-177d6800520a",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Charitable Foundation Awards $25,000 to Expand Workforce Training Opportunities in Salem",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/small-business/articles/american-water-charitable-foundation-awards-212800842.html",
+   "published_unix": 1796938080,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T04:22:27"
+  },
+  {
+   "uuid": "bb033026-4411-323e-a8b4-021ebe188127",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell's Posts Better-Than-Expected Q1, But Fundamental Concerns Remain, UBS Says",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-apos-posts-better-expected-203443055.html",
+   "published_unix": 1796934883,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T04:22:25"
+  },
+  {
+   "uuid": "44016600-9fca-3990-822b-a95f99fa8718",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces New Luxury Home Community Coming Soon to Cypress, Texas",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-luxury-home-194600512.html",
+   "published_unix": 1796931960,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T04:22:35"
+  },
+  {
+   "uuid": "8cd2ecd5-d934-301b-ac6c-62ae5facb1a8",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces New Luxury Home Community Coming Soon to Wolf Ranch in Colorado Springs, Colorado",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-luxury-home-184600072.html",
+   "published_unix": 1796928360,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T04:22:35"
+  },
+  {
+   "uuid": "217a77f7-e844-33f3-a5ee-2af521f68ea3",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast's broadband retention improves as BofA sees value in NBCU separation",
+   "publisher": "Proactive",
+   "link": "https://finance.yahoo.com/media-advertising/articles/comcasts-broadband-retention-improves-bofa-183000939.html",
+   "published_unix": 1796927400,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T04:22:22"
+  },
+  {
+   "uuid": "a95ecba5-092b-3ff3-9887-e66bf9228085",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "FTC to allow Cencora-EyeSouth merger, with carve-out",
+   "publisher": "Healthcare Dive",
+   "link": "https://finance.yahoo.com/healthcare/articles/ftc-allow-cencora-eyesouth-merger-163712557.html",
+   "published_unix": 1796920632,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T04:22:23"
+  },
+  {
+   "uuid": "137361db-38b6-32b4-90fb-59fd8db7c51a",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "Kentucky American Water Urges Customers to Prepare for Cold Weather",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/healthcare/articles/kentucky-american-water-urges-customers-145100362.html",
+   "published_unix": 1796914260,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T04:22:27"
+  },
+  {
+   "uuid": "dec3359a-949c-386a-b0b8-3447baa49513",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Target downgraded, Five Below upgraded: Wall Street's top analyst calls",
+   "publisher": "The Fly",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/micron-downgraded-five-below-upgraded-133947861.html",
+   "published_unix": 1796913672,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-11T04:22:25"
+  },
   {
    "uuid": "9e2390f1-4ec6-3eb1-aa1a-8cd78f998373",
    "tickers": [
@@ -2683,84 +2800,6 @@
    "published_unix": 1794403651,
    "source_type": "yahoo",
    "captured_at": "2026-11-11T18:40:46"
-  },
-  {
-   "uuid": "b9a9e9c5-ba33-319a-b398-c7d2c9130866",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers to Webcast Its Fourth Quarter 2026 Earnings Conference Call Live on December 8, 2026 at 8:30 a.m. (ET)",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-webcast-fourth-quarter-213000654.html",
-   "published_unix": 1794346200,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-11T06:00:00"
-  },
-  {
-   "uuid": "b9697134-96d5-3ae5-a7bb-001ca02b17b4",
-   "tickers": [
-    "BURL"
-   ],
-   "company": "Burlington Stores",
-   "title": "Burlington Stores, Inc. Announces Third Quarter Fiscal Year 2026 Earnings Release Date, Conference Call and Webcast",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/burlington-stores-inc-announces-third-211500188.html",
-   "published_unix": 1794345300,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-11T00:01:33"
-  },
-  {
-   "uuid": "93a1a6bf-af85-376d-933b-eb000d4135c3",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Better High-Yield Dividend Stock: General Mills vs. Comcast",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/better-high-yield-dividend-stock-175959659.html",
-   "published_unix": 1794333599,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-11T00:01:29"
-  },
-  {
-   "uuid": "28eabdf5-f5cb-35e1-96be-fd6a1100bc00",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "American Water Launches Enhanced Digital Experience Focused on Simplicity, Service and Customer Support",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/technology/articles/american-water-launches-enhanced-digital-161700328.html",
-   "published_unix": 1794327420,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-10T18:39:45"
-  },
-  {
-   "uuid": "eb7bf91a-b0bf-34a3-9eae-57b8fd21d80c",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "American Water Charitable Foundation Awards $10,000 Grant to Expand STEM Learning at Putnam Museum",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/small-business/articles/american-water-charitable-foundation-awards-160000612.html",
-   "published_unix": 1794326400,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-10T18:39:45"
-  },
-  {
-   "uuid": "43b7e030-5b0a-3096-89da-1cd3f97d0874",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "West Virginia American Water Announces $165,000 Infrastructure Upgrades on Sanford Street",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/economy/policy/articles/west-virginia-american-water-announces-151800908.html",
-   "published_unix": 1794323880,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-10T18:39:45"
   }
  ]
 }
