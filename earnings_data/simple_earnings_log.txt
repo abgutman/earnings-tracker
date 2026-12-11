@@ -6566,3 +6566,16 @@
 [2026-12-10 10:53:24]   ✓ 10-Q found for CPB (CAMPBELL'S Co) filed 2026-12-09
 [2026-12-10 10:53:24]     https://www.sec.gov/Archives/edgar/data/16732/000001673226000042/cpb-20261101.htm
 [2026-12-10 10:53:25] === CHECK-10Q complete. Checked 8, found 1, cleared 0 stale. ===
+[2026-12-11 04:17:30] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-11 04:17:31]   firehose: 8-K feed — 100 entries parsed
+[2026-12-11 04:17:31]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-11 04:17:32]   firehose: 8-K page 2 — 100 entries
+[2026-12-11 04:17:32]   firehose: 10-Q feed — 49 entries parsed
+[2026-12-11 04:17:32]   firehose: 100 watched CIKs, 249 total feed entries
+[2026-12-11 04:17:33]   ★ NEW 8k_701 for PVLA (PALVELLA THERAPEUTICS, INC.) filed 2026-12-10
+[2026-12-11 04:17:33]     https://www.sec.gov/Archives/edgar/data/1583648/000119312526492652/pvla-20261210.htm
+[2026-12-11 04:17:34]     ✉ alert sent (8k_701)
+[2026-12-11 04:17:34]   ★ NEW 10q for URBN (URBAN OUTFITTERS INC) filed 2026-12-10
+[2026-12-11 04:17:34]     https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm
+[2026-12-11 04:17:35]     ✉ alert sent (10q)
+[2026-12-11 04:17:35] === EDGAR FIREHOSE complete. 2 new detections. ===
