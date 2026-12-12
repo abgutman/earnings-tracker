@@ -6606,3 +6606,9 @@
 [2026-12-12 04:03:50]     https://www.sec.gov/Archives/edgar/data/6207/000110465926136570/axr-20261031x10q.htm
 [2026-12-12 04:03:51]     ✉ alert sent (10q)
 [2026-12-12 04:03:51] === EDGAR FIREHOSE complete. 3 new detections. ===
+[2026-12-12 06:36:35] === EDGAR POLL: scanning for new earnings filings (live=True) ===
+[2026-12-12 06:36:52]   ★ NEW 8k_202 for AXR (AMREP CORP.) filed 2026-12-11
+[2026-12-12 06:36:52]     https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_8k.htm
+[2026-12-12 06:36:53]     ✉ alert sent (8k_202)
+[2026-12-12 06:36:53]   cache write err: [Errno 2] No such file or directory: '/home/runner/work/earnings-tracker/earnings-tracker/earnings_data/submissions_cache/CIK0000006207.json'
+[2026-12-12 06:37:01] === EDGAR POLL complete. Fetched 100 companies, 1 new filings. ===
