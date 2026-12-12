@@ -6590,3 +6590,19 @@
 [2026-12-11 11:49:53]   HRMY: pending_10q_since=2026-12-03 is 8d old — clearing stale flag
 [2026-12-11 11:49:55]   HSY: pending_10q_since=2026-12-03 is 8d old — clearing stale flag
 [2026-12-11 11:49:55] === CHECK-10Q complete. Checked 6, found 0, cleared 2 stale. ===
+[2026-12-12 04:03:47] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-12 04:03:47]   firehose: 8-K feed — 100 entries parsed
+[2026-12-12 04:03:47]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-12 04:03:48]   firehose: 8-K page 2 — 100 entries
+[2026-12-12 04:03:48]   firehose: 10-Q feed — 44 entries parsed
+[2026-12-12 04:03:48]   firehose: 100 watched CIKs, 244 total feed entries
+[2026-12-12 04:03:48]   ★ NEW 8k_202 for AXR (AMREP CORP.) filed 2026-12-11
+[2026-12-12 04:03:48]     https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_8k.htm
+[2026-12-12 04:03:49]     ✉ alert sent (8k_202)
+[2026-12-12 04:03:49]   ★ NEW 8k_701 for MRBK (Meridian Corp) filed 2026-12-11
+[2026-12-12 04:03:49]     https://www.sec.gov/Archives/edgar/data/1750735/000175073526000078/mrbk-20261211.htm
+[2026-12-12 04:03:50]     ✉ alert sent (8k_701)
+[2026-12-12 04:03:50]   ★ NEW 10q for AXR (AMREP CORP.) filed 2026-12-11
+[2026-12-12 04:03:50]     https://www.sec.gov/Archives/edgar/data/6207/000110465926136570/axr-20261031x10q.htm
+[2026-12-12 04:03:51]     ✉ alert sent (10q)
+[2026-12-12 04:03:51] === EDGAR FIREHOSE complete. 3 new detections. ===
