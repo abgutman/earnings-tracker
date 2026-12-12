@@ -6617,3 +6617,8 @@
 [2026-12-12 07:01:04]   firehose: 10-Q feed — 44 entries parsed
 [2026-12-12 07:01:04]   firehose: 100 watched CIKs, 144 total feed entries
 [2026-12-12 07:01:04] === EDGAR FIREHOSE complete. 0 new detections. ===
+[2026-12-12 12:01:03] === CHECK-10Q: scanning for pending 10-Q filings ===
+[2026-12-12 12:01:05]   ✓ 10-Q found for AXR (AMREP CORP.) filed 2026-12-11
+[2026-12-12 12:01:05]     https://www.sec.gov/Archives/edgar/data/6207/000110465926136570/axr-20261031x10q.htm
+[2026-12-12 12:01:05]   APRE: pending_10q_since=2026-12-04 is 8d old — clearing stale flag
+[2026-12-12 12:01:05] === CHECK-10Q complete. Checked 7, found 1, cleared 1 stale. ===
