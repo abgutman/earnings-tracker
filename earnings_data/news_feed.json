@@ -1,6 +1,45 @@
 {
- "generated_at": "2026-12-11T14:55:11",
+ "generated_at": "2026-12-12T04:10:02",
  "items": [
+  {
+   "uuid": "6e18bb4e-908c-3e92-ab82-45d01948543b",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "How Many Shares of Essential Utilities, American Water Works or American States Water Pay $1,000 a Month in Dividends?",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-essential-utilities-american-213625659.html",
+   "published_unix": 1797024985,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-12T04:09:55"
+  },
+  {
+   "uuid": "54dd2882-033b-3ed4-a6f3-291be0774665",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "California American Water Responds to Regional Water Board's Approval of Monterey Peninsula Water Supply Project Outfall Plans",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/energy/articles/california-american-water-responds-regional-210500997.html",
+   "published_unix": 1797023100,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-12T04:09:55"
+  },
+  {
+   "uuid": "51febc08-59f8-38ef-885f-cc607c8fe0f0",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Struggling Snack Sales Mask Campbell's Slow-Simmering Comeback",
+   "publisher": "MediaPost",
+   "link": "https://finance.yahoo.com/media-advertising/articles/struggling-snack-sales-mask-campbells-172959920.html",
+   "published_unix": 1797010199,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-12T04:09:54"
+  },
   {
    "uuid": "04ac67db-8185-39f8-b021-c1b53f15842c",
    "tickers": [
@@ -2735,97 +2774,6 @@
    "published_unix": 1794495600,
    "source_type": "yahoo",
    "captured_at": "2026-11-12T18:53:10"
-  },
-  {
-   "uuid": "615f2d42-7b4d-3065-9b51-8a68508e5f34",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "How Many Shares of AT&T, Comcast or Verizon Pay $1,000 a Month in Dividends?",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-t-comcast-verizon-224232804.html",
-   "published_unix": 1794436952,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T01:30:41"
-  },
-  {
-   "uuid": "425bddb7-f3fc-3e5c-b4ba-0460bbace5b1",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Maryland American Water Shares Important Tips About Water Services",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/maryland-american-water-shares-important-215100961.html",
-   "published_unix": 1794433860,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T01:30:44"
-  },
-  {
-   "uuid": "1a881df5-00b0-368d-a799-ab3fa24a06fc",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Virginia American Water Shares Important Tips About Water Services",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/virginia-american-water-shares-important-214900700.html",
-   "published_unix": 1794433740,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T01:30:44"
-  },
-  {
-   "uuid": "786628ad-2f44-3949-93cc-4cca9bab1372",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Tennessee American Water Delivers Additional PFAS Settlement Credit to Customers",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/tennessee-american-water-delivers-additional-214200218.html",
-   "published_unix": 1794433320,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T01:30:44"
-  },
-  {
-   "uuid": "597b4ee6-f2af-39f7-99e4-7c5a567138f7",
-   "tickers": [
-    "ARMK"
-   ],
-   "company": "Aramark",
-   "title": "Aramark Faces 'Trickier' Setup Ahead of Fiscal 2027 Guidance, UBS Says",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-faces-apos-trickier-apos-172904143.html",
-   "published_unix": 1794418144,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-11T18:40:42"
-  },
-  {
-   "uuid": "024e821b-89c2-361c-9c2e-a53cfa3dd0ee",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers Announces New Luxury Homes Coming Soon to Jacksonville, Florida",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-luxury-homes-155100614.html",
-   "published_unix": 1794412260,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-11T18:40:53"
-  },
-  {
-   "uuid": "73801c65-8452-31a1-8cf9-070ad59c95ee",
-   "tickers": [
-    "FIVE"
-   ],
-   "company": "Five Below",
-   "title": "Five Below and Dollar General challenge Kroger, Publix",
-   "publisher": "TheStreet",
-   "link": "https://finance.yahoo.com/small-business/articles/five-below-dollar-general-challenge-153700798.html",
-   "published_unix": 1794411420,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-11T18:40:44"
   }
  ]
 }
