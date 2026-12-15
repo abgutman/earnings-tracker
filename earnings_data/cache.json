@@ -408,8 +408,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-20261207.htm",
   "last_detected_at": "2026-12-08T00:26:07.077069+00:00",
   "last_8k_detected_at": "2026-12-08T00:26:07.077069+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-07"
+  "last_10q_url": null
  },
  "WTRG": {
   "ticker": "WTRG",
