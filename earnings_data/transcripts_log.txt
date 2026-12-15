@@ -8679,3 +8679,30 @@
 [2026-12-12 07:50:06] No new transcripts found; transcripts.json unchanged
 [2026-12-12 07:50:06] === Done. 0 new transcript links found. ===
 
+[2026-12-15 12:11:49] === Fool transcript harvest start (dry_run=False) ===
+[2026-12-15 12:11:49] Loaded 122 tickers from expanded_companies.json
+[2026-12-15 12:11:49] Recent tickers (last filing within 14d): ['APRE', 'AVTR', 'AVTX', 'AXR', 'CABA', 'COR', 'CPB', 'EPAM', 'FIVE', 'HRMY', 'HSY', 'IPSC', 'JNJ', 'LNC', 'MRBK', 'PVLA', 'TOL', 'URBN', 'VLGEA']
+[2026-12-15 12:11:49] Seed backfill: all seeds already in state
+[2026-12-15 12:11:49] Fetching Fool transcript index: https://www.fool.com/earnings-call-transcripts/
+[2026-12-15 12:11:50]   Found 20 transcript links on index page
+[2026-12-15 12:11:50]   Fool index matched tickers: []
+[2026-12-15 12:11:50] Yahoo secondary search for 16 tickers: ['APRE', 'AVTR', 'AVTX', 'AXR', 'CABA', 'COR', 'EPAM', 'HRMY', 'HSY', 'IPSC', 'JNJ', 'LNC', 'MRBK', 'PVLA', 'URBN', 'VLGEA']
+[2026-12-15 12:11:50]   MISS [Yahoo] APRE: no transcript items in feed
+[2026-12-15 12:11:51]   MISS [Yahoo] AVTR: no transcript items in feed
+[2026-12-15 12:11:51]   MISS [Yahoo] AVTX: no transcript items in feed
+[2026-12-15 12:11:52]   MISS [Yahoo] AXR: no transcript items in feed
+[2026-12-15 12:11:53]   MISS [Yahoo] CABA: no transcript items in feed
+[2026-12-15 12:11:53]   MISS [Yahoo] COR: no transcript items in feed
+[2026-12-15 12:11:54]   MISS [Yahoo] EPAM: no transcript items in feed
+[2026-12-15 12:11:55]   MISS [Yahoo] HRMY: no transcript items in feed
+[2026-12-15 12:11:55]   MISS [Yahoo] HSY: no transcript items in feed
+[2026-12-15 12:11:56]   MISS [Yahoo] IPSC: no transcript items in feed
+[2026-12-15 12:11:56]   MISS [Yahoo] JNJ: no transcript items in feed
+[2026-12-15 12:11:57]   MISS [Yahoo] LNC: no transcript items in feed
+[2026-12-15 12:11:58]   MISS [Yahoo] MRBK: no transcript items in feed
+[2026-12-15 12:11:58]   MISS [Yahoo] PVLA: no transcript items in feed
+[2026-12-15 12:11:59]   MISS [Yahoo] URBN: no transcript items in feed
+[2026-12-15 12:12:00]   MISS [Yahoo] VLGEA: no transcript items in feed
+[2026-12-15 12:12:00] No new transcripts found; transcripts.json unchanged
+[2026-12-15 12:12:00] === Done. 0 new transcript links found. ===
+
