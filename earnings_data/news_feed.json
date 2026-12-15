@@ -1,6 +1,162 @@
 {
- "generated_at": "2026-12-12T14:41:38",
+ "generated_at": "2026-12-15T08:37:34",
  "items": [
+  {
+   "uuid": "308e42ba-1797-3ce2-b025-d186c91d12a0",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "NFLX Vs DIS Vs CMCSA: Which Streaming Service Is Poised To Win In 2026?",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/media-advertising/articles/nflx-vs-dis-vs-cmcsa-055403256.html",
+   "published_unix": 1797314043,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:20"
+  },
+  {
+   "uuid": "685aa5e9-538e-386b-ae86-0976319aab1e",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Cencora Completes EyeSouth Partners Deal; Fiscal 2027 Guidance Reaffirmed",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/healthcare/articles/cencora-completes-eyesouth-partners-deal-224949614.html",
+   "published_unix": 1797288589,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:22"
+  },
+  {
+   "uuid": "0dc2a433-5e11-3c68-9679-349a07f634f4",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Cencora Completes EyeSouth Partners Transaction",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/healthcare/articles/cencora-completes-eyesouth-partners-transaction-213000588.html",
+   "published_unix": 1797283800,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:22"
+  },
+  {
+   "uuid": "fd35a746-1c14-3451-8f2e-3d464fbfde83",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces New Luxury Home Collection Coming Soon to Monterey at Lakewood Ranch Community in Lakewood Ranch, Florida",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-luxury-home-201600667.html",
+   "published_unix": 1797279360,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:33"
+  },
+  {
+   "uuid": "8262c5a4-4d49-3dbd-9da7-a885eef46f6f",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Selects American Corporate Partners for the New York Stock Exchange's 2026 Global Giving Campaign",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/american-water-selects-american-corporate-164900543.html",
+   "published_unix": 1797266940,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:25"
+  },
+  {
+   "uuid": "1be4cbd7-f3b5-369f-a09f-b2d16621a5b7",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "MoffettNathanson Adjusts Comcast Price Target to $41 From $43",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/moffettnathanson-adjusts-comcast-price-target-162339119.html",
+   "published_unix": 1797265419,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:20"
+  },
+  {
+   "uuid": "b1b78dae-f074-3cef-982d-e16c75a64717",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Barclays Adjusts Cencora Price Target to $425 From $415",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/barclays-adjusts-cencora-price-target-161907887.html",
+   "published_unix": 1797265147,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:22"
+  },
+  {
+   "uuid": "f420fe93-2d90-38c1-b9a7-bdac54feebbf",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Xfinity and Comcast Business High-Speed Internet Now Available to More Than 1,100 Homes and Businesses in Bay County, Florida",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/articles/xfinity-comcast-business-high-speed-150000727.html",
+   "published_unix": 1797260400,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:20"
+  },
+  {
+   "uuid": "dba59709-f965-3508-aad0-6ff09beb7646",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Morgan Stanley Adjusts Price Target on Toll Brothers to $160 From $170, Keeps Overweight Rating",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-131559422.html",
+   "published_unix": 1797254159,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:33"
+  },
+  {
+   "uuid": "c19b6f60-7083-30f7-80d6-7c89e39ad341",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "How Many Shares of American Water Works or American States Water Pay $1,000 a Month in Dividends?",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-american-water-works-230612593.html",
+   "published_unix": 1797116772,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:25"
+  },
+  {
+   "uuid": "8370e2ed-9d53-33da-abf3-62bb9e5070bf",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast cuts 2 low-cost TV and internet plans as prices rise",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/media-advertising/articles/comcast-cuts-2-low-cost-153700375.html",
+   "published_unix": 1797089820,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:20"
+  },
+  {
+   "uuid": "803b9beb-4451-32a6-878e-8361caeecc97",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Giant luxury homebuilder Toll Brothers is preparing to buy land from housing market distressed builders",
+   "publisher": "FastCompany",
+   "link": "https://finance.yahoo.com/real-estate/articles/giant-luxury-homebuilder-toll-brothers-110000407.html",
+   "published_unix": 1797073200,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T08:37:33"
+  },
   {
    "uuid": "6e18bb4e-908c-3e92-ab82-45d01948543b",
    "tickers": [
@@ -2490,290 +2646,6 @@
    "published_unix": 1794828600,
    "source_type": "yahoo",
    "captured_at": "2026-11-16T21:00:00"
-  },
-  {
-   "uuid": "d99d659c-8aca-30a4-b3b1-85b9d02c443d",
-   "tickers": [
-    "FIVE"
-   ],
-   "company": "Five Below",
-   "title": "Apple Leads Five Stocks Standing Tall Near Buy Points Despite Nvidia, Other Headwinds",
-   "publisher": "Investor's Business Daily",
-   "link": "https://finance.yahoo.com/m/d99d659c-8aca-30a4-b3b1-85b9d02c443d/apple-leads-five-stocks.html",
-   "published_unix": 1794661258,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T21:00:02"
-  },
-  {
-   "uuid": "a92cbde0-d88d-3990-9745-91f0c2fbbfa4",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "Update: FTC Sues to Block Covetrus' $3.5 Billion Acquisition of Cencora's MWI Veterinary Supply",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/healthcare/articles/ftc-sues-block-covetrus-apos-221439804.html",
-   "published_unix": 1794608079,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-14T00:19:03"
-  },
-  {
-   "uuid": "11cd7f46-83a7-32fb-afdd-fff5c06f919d",
-   "tickers": [
-    "BURL"
-   ],
-   "company": "Burlington Stores",
-   "title": "Burlington Stores Shares Fall After Gordon Haskett Downgrade",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/burlington-stores-shares-fall-gordon-203614589.html",
-   "published_unix": 1794602174,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-14T00:19:06"
-  },
-  {
-   "uuid": "d9a12562-3be5-3ecc-9982-882eda5a93a9",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "FTC Sues to Block Covetrus' $3.5 Billion Acquisition of Cencora's MWI Veterinary Supply",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/healthcare/articles/ftc-sues-block-covetrus-apos-203514161.html",
-   "published_unix": 1794602114,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-14T00:19:03"
-  },
-  {
-   "uuid": "3ff4d15fad2dd2e004d88353f92953d2714ef434",
-   "tickers": [],
-   "company": "Franklin Biolabs",
-   "title": "Proud Member of the Dyno Frontiers Network",
-   "publisher": "Franklin Biolabs",
-   "link": "https://www.dynotx.com/frontiers-network#new_tab",
-   "published_unix": 1794594093,
-   "source_type": "rss",
-   "captured_at": "2026-11-13T18:30:03"
-  },
-  {
-   "uuid": "1bf5d985-173a-3c52-905e-c3c72dd86e10",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Better Dividend Stock for Retirees: Altria vs. Comcast",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-altria-174049344.html",
-   "published_unix": 1794591649,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T20:59:59"
-  },
-  {
-   "uuid": "451e9235-3d19-3334-bc40-d083fa74a7ef",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast or Pfizer: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-pfizer-one-dividend-stock-174027415.html",
-   "published_unix": 1794591627,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T20:59:59"
-  },
-  {
-   "uuid": "978c15e8-f038-3872-8293-19b2b46df178",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers Announces Opening of New Luxury Home Community in Rancho Murieta, California",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-opening-luxury-165400520.html",
-   "published_unix": 1794588840,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-13T18:30:07"
-  },
-  {
-   "uuid": "759ff1da-c91b-30d8-a92c-3411623865f6",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "US FTC sues to block Cencora's $3.5 billion sale of veterinary unit to Covetrus",
-   "publisher": "Reuters",
-   "link": "https://finance.yahoo.com/news/us-ftc-sues-block-cencoras-165038950.html",
-   "published_unix": 1794588638,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-13T18:29:55"
-  },
-  {
-   "uuid": "3d83187e-3142-3f9a-8726-fa98da432016",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "American Water Shares Tips on How to Manage Customer Accounts and Stay Informed About Water and Wastewater Services",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/small-business/articles/american-water-shares-tips-manage-160700998.html",
-   "published_unix": 1794586020,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-13T18:29:58"
-  },
-  {
-   "uuid": "f52eff36-66f0-3209-8d8e-b8e6975f1a04",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers Announces Ridge at Granite Highlands Now Open in Washougal, Washington",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-ridge-granite-155300244.html",
-   "published_unix": 1794585180,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-13T18:30:07"
-  },
-  {
-   "uuid": "570e1a0b-481a-3610-a12b-b4e686ac16cd",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "UPS or Comcast: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ups-comcast-only-pick-one-144809253.html",
-   "published_unix": 1794581289,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-13T18:29:54"
-  },
-  {
-   "uuid": "69d9fbd4-fbbf-38e4-bd49-797d207170d8",
-   "tickers": [
-    "BURL"
-   ],
-   "company": "Burlington Stores",
-   "title": "Gordon Haskett Downgrades Burlington Stores to Reduce From Hold, Price Target is $240",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/gordon-haskett-downgrades-burlington-stores-135613712.html",
-   "published_unix": 1794578173,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-13T18:29:58"
-  },
-  {
-   "uuid": "47b0fba9-9a9b-31ee-b16d-0fcbf934141a",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "New Jersey American Water Opens 2027 Volunteer Fire and EMS Grant Program",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/jersey-american-water-opens-2027-201100914.html",
-   "published_unix": 1794514260,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-13T00:19:09"
-  },
-  {
-   "uuid": "ae29178e-a781-4eef-a8bc-74349c8d8b1c",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "'Yellowstone' creator Taylor Sheridan on why he signed a big deal with NBCUniversal after years with Paramount",
-   "publisher": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/markets/article/yellowstone-creator-taylor-sheridan-on-why-he-signed-a-big-deal-with-nbcuniversal-after-years-with-paramount-200930676.html",
-   "published_unix": 1794514170,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-13T00:19:05"
-  },
-  {
-   "uuid": "91ddfac3-c6ae-3a3f-92b2-c862d6632b5f",
-   "tickers": [
-    "FIVE"
-   ],
-   "company": "Five Below",
-   "title": "Five Below, Stock Of The Day, Eyes Buy Point After Earnings Boom",
-   "publisher": "Investor's Business Daily",
-   "link": "https://finance.yahoo.com/m/91ddfac3-c6ae-3a3f-92b2-c862d6632b5f/five-below%2C-stock-of-the-day%2C.html",
-   "published_unix": 1794503330,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T18:53:08"
-  },
-  {
-   "uuid": "bb453aaa-1abd-3a33-8fde-f045d8e8060a",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "West Virginia American Water Announces $580,000 Infrastructure Upgrades in Oak Hill",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/economy/policy/articles/west-virginia-american-water-announces-161400586.html",
-   "published_unix": 1794500040,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T18:53:10"
-  },
-  {
-   "uuid": "206573aa-34c7-3050-b25e-a62b0b38111a",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Indiana American Water President Addresses ASCE 2026 Report Card for Indiana's Infrastructure",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/economy/policy/articles/indiana-american-water-president-addresses-160500298.html",
-   "published_unix": 1794499500,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T18:53:10"
-  },
-  {
-   "uuid": "0666c166-c53d-3f51-806a-3585e6606c16",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Voters in Stone County Approve Sale of Water System to Missouri American Water",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/voters-stone-county-approve-sale-155600766.html",
-   "published_unix": 1794498960,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T18:53:10"
-  },
-  {
-   "uuid": "516edc9e-2c83-36a5-87d7-0658fb578959",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "A $600,000 Portfolio in Comcast, Hormel and AT&T Pays $31,464 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/600-000-portfolio-comcast-hormel-151106681.html",
-   "published_unix": 1794496266,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T20:59:59"
-  },
-  {
-   "uuid": "87ce3b67-91b7-366a-8327-fadb68591e63",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Maryland American Water Wants Customers to Pause and Think Before Pouring Fats, Oils and Grease Down the Kitchen Sink",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/maryland-american-water-wants-customers-150000267.html",
-   "published_unix": 1794495600,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T18:53:10"
-  },
-  {
-   "uuid": "9f7f8b2a-96a7-3b5a-9f12-7d0decc6c779",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Virginia American Water Wants Customers to Pause and Think Before Pouring Fats, Oils and Grease Down the Kitchen Sink",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/virginia-american-water-wants-customers-150000057.html",
-   "published_unix": 1794495600,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-12T18:53:10"
   }
  ]
 }
