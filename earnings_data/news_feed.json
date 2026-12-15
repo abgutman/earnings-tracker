@@ -1,6 +1,97 @@
 {
- "generated_at": "2026-12-15T08:37:34",
+ "generated_at": "2026-12-15T19:27:02",
  "items": [
+  {
+   "uuid": "d35e4e16-929c-3e63-ad34-f853b4fa7ae7",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "Get Ahead of Winter Weather: American Water Shares Tips to Winterize Your Home and Sign Up for Emergency Notifications",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/ahead-winter-weather-american-water-180700367.html",
+   "published_unix": 1797358020,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T19:26:54"
+  },
+  {
+   "uuid": "b8e6197e-e82a-3bec-882c-08ff91e36d37",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Cencora completes acquisition of EyeSouth for $900M",
+   "publisher": "Healthcare Dive",
+   "link": "https://finance.yahoo.com/healthcare/articles/cencora-completes-acquisition-eyesouth-900m-154328423.html",
+   "published_unix": 1797349408,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T19:26:51"
+  },
+  {
+   "uuid": "9bdc2da2-a49d-3e2a-a5c6-b9cce34d408d",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Europe Healthcare Cold Chain Logistics Market Forecast to Grow from $12 Billion (2025) to $28.42 Billion by 2035, Profiling Kuehne + Nagel, DHL Group, Cencora & Other Key Players",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/healthcare/articles/europe-healthcare-cold-chain-logistics-145200493.html",
+   "published_unix": 1797346320,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T19:26:51"
+  },
+  {
+   "uuid": "310c952b-87ec-35e3-9e51-c18a087257b3",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Hercules Pharmaceuticals Sues Cencora, McKesson, and Cardinal Health, Alleging the \"Big Three\" Block Competition in Drug Distribution and Drive Up Healthcare Costs",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/healthcare/articles/hercules-pharmaceuticals-sues-cencora-mckesson-140000947.html",
+   "published_unix": 1797343200,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T19:26:51"
+  },
+  {
+   "uuid": "39cbec36-178e-3c49-92e9-334674dbeb87",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Why Campbell\u2019s bets frozen food is a key to heating up sales",
+   "publisher": "Food Dive",
+   "link": "https://finance.yahoo.com/small-business/articles/why-campbell-bets-frozen-food-140000783.html",
+   "published_unix": 1797343200,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T19:26:53"
+  },
+  {
+   "uuid": "d355955f-6c22-3161-be94-fe0878a8216e",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell\u2019s Sinks 11% in a Week as Snacks Profit Plunges: \u201cMuch Work Remains,\u201d Says Its CEO",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-sinks-11-week-snacks-131834814.html",
+   "published_unix": 1797340714,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T19:26:53"
+  },
+  {
+   "uuid": "af4185e7-406a-362a-a638-a5a63c3cb00e",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "The Campbell\u2019s Company Celebrates Five Years of Full Futures Impact in Camden, Releases Five-Year Report",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/healthcare/articles/campbell-company-celebrates-five-years-130000958.html",
+   "published_unix": 1797339600,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-15T19:26:53"
+  },
   {
    "uuid": "308e42ba-1797-3ce2-b025-d186c91d12a0",
    "tickers": [
