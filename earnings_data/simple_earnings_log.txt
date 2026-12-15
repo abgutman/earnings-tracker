@@ -6622,3 +6622,16 @@
 [2026-12-12 12:01:05]     https://www.sec.gov/Archives/edgar/data/6207/000110465926136570/axr-20261031x10q.htm
 [2026-12-12 12:01:05]   APRE: pending_10q_since=2026-12-04 is 8d old — clearing stale flag
 [2026-12-12 12:01:05] === CHECK-10Q complete. Checked 7, found 1, cleared 1 stale. ===
+[2026-12-15 08:29:08] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-15 08:29:09]   firehose: 8-K feed — 100 entries parsed
+[2026-12-15 08:29:09]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-15 08:29:09]   firehose: 8-K page 2 — 100 entries
+[2026-12-15 08:29:09]   firehose: 10-Q feed — 38 entries parsed
+[2026-12-15 08:29:09]   firehose: 100 watched CIKs, 238 total feed entries
+[2026-12-15 08:29:09]   ★ NEW 8k_701 for COR (Cencora, Inc.) filed 2026-12-14
+[2026-12-15 08:29:09]     https://www.sec.gov/Archives/edgar/data/1140859/000110465926136982/tm2631610d1_8k.htm
+[2026-12-15 08:29:11]     ✉ alert sent (8k_701)
+[2026-12-15 08:29:11]   ★ NEW 8k_701 for CABA (Cabaletta Bio, Inc.) filed 2026-12-14
+[2026-12-15 08:29:11]     https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm
+[2026-12-15 08:29:12]     ✉ alert sent (8k_701)
+[2026-12-15 08:29:12] === EDGAR FIREHOSE complete. 2 new detections. ===
