@@ -853,8 +853,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1722482/000094787126001094/ss7143323_8k.htm",
   "last_detected_at": "2026-12-08T22:17:30.082409+00:00",
   "last_8k_detected_at": "2026-12-08T22:17:30.082409+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-08"
+  "last_10q_url": null
  },
  "EPAM": {
   "ticker": "EPAM",
@@ -877,8 +876,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1352010/000135201026000060/epam-20261202.htm",
   "last_detected_at": "2026-12-09T00:10:19.507117+00:00",
   "last_8k_detected_at": "2026-12-09T00:10:19.507117+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-08"
+  "last_10q_url": null
  },
  "HLNE": {
   "ticker": "HLNE",
@@ -2288,8 +2286,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm",
   "last_detected_at": "2026-12-08T22:17:30.082409+00:00",
   "last_8k_detected_at": "2026-12-08T22:17:30.082409+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-08"
+  "last_10q_url": null
  },
  "MRK": {
   "ticker": "MRK",
