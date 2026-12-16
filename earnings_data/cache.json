@@ -2015,15 +2015,15 @@
   "name": "NEXGEL, INC.",
   "cik": 1468929,
   "priority_tier": 2,
-  "last_event_date": "2026-11-14T02:20:19.000Z",
-  "last_event_title": "10q filed 2026-11-16",
+  "last_event_date": "2026-12-16T21:05:16.000Z",
+  "last_event_title": "8k_701 filed 2026-12-16",
   "last_event_source": "edgar",
-  "last_event_url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226051902/form10-q.htm",
+  "last_event_url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/form8-k.htm",
   "last_event_publisher": "GlobeNewswire",
   "edgar_accession": "0001493152-25-021742",
-  "last_8k_date": "2026-09-24",
-  "last_8k_accession": "0001493152-26-044149",
-  "last_8k_url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226044149/form8-k.htm",
+  "last_8k_date": "2026-12-16",
+  "last_8k_accession": "0001493152-26-057029",
+  "last_8k_url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/form8-k.htm",
   "history": [
    {
     "date": "2025-11-12T13:06:05.000Z",
@@ -2032,13 +2032,14 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315225021742/form8-k.htm"
    }
   ],
-  "last_detected_date": "2026-11-16",
-  "last_detected_accession": "0001493152-26-051902",
-  "last_detected_type": "10q",
-  "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226051902/form10-q.htm",
-  "last_detected_at": "2026-11-16T22:55:56.395103+00:00",
-  "last_8k_detected_at": "2026-09-24T21:36:25.836007+00:00",
-  "last_10q_url": null
+  "last_detected_date": "2026-12-16",
+  "last_detected_accession": "0001493152-26-057029",
+  "last_detected_type": "8k_701",
+  "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/form8-k.htm",
+  "last_detected_at": "2026-12-16T21:50:15.901455+00:00",
+  "last_8k_detected_at": "2026-12-16T21:50:15.901455+00:00",
+  "last_10q_url": null,
+  "pending_10q_since": "2026-12-16"
  },
  "ESMC": {
   "ticker": "ESMC",
