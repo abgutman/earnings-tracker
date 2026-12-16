@@ -6649,3 +6649,10 @@
 [2026-12-15 16:17:32] === CHECK-10Q: scanning for pending 10-Q filings ===
 [2026-12-15 16:17:32]   TOL: pending_10q_since=2026-12-07 is 8d old — clearing stale flag
 [2026-12-15 16:17:34] === CHECK-10Q complete. Checked 8, found 0, cleared 1 stale. ===
+[2026-12-16 04:59:03] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-16 04:59:03]   firehose: 8-K feed — 100 entries parsed
+[2026-12-16 04:59:03]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-16 04:59:06]   firehose: 8-K page 2 — 100 entries
+[2026-12-16 04:59:06]   firehose: 10-Q feed — 37 entries parsed
+[2026-12-16 04:59:06]   firehose: 100 watched CIKs, 237 total feed entries
+[2026-12-16 04:59:06] === EDGAR FIREHOSE complete. 0 new detections. ===
