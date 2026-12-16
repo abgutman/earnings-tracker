@@ -1,6 +1,84 @@
 {
- "generated_at": "2026-12-16T11:41:29",
+ "generated_at": "2026-12-16T20:15:56",
  "items": [
+  {
+   "uuid": "a276840d-ac61-35d9-8067-a6cc3602d3e1",
+   "tickers": [
+    "BDN"
+   ],
+   "company": "Brandywine Realty Trust",
+   "title": "Brandywine Realty Trust Announces Quarterly Common Dividend, and Confirms Fourth Quarter 2026 Earnings Release and Conference Call",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/brandywine-realty-trust-announces-quarterly-193100937.html",
+   "published_unix": 1797449460,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-16T20:15:56"
+  },
+  {
+   "uuid": "f870f916-be34-303d-b420-772921f37cae",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "New Jersey American Water President Addresses ASCE 2026 Report Card for New Jersey's Infrastructure",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/energy/articles/jersey-american-water-president-addresses-175200998.html",
+   "published_unix": 1797443520,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-16T20:15:52"
+  },
+  {
+   "uuid": "358b8257-057d-3107-aba0-83fa68df9195",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces Model Home Grand Opening at Townes at Main Street in North Brunswick, New Jersey",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-model-home-163500813.html",
+   "published_unix": 1797438900,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-16T20:15:56"
+  },
+  {
+   "uuid": "c24dceaf-1c4f-340f-8f18-e93e2418877c",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces New Luxury Townhome Community Coming Soon to Phoenixville, Pennsylvania",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-luxury-townhome-145400212.html",
+   "published_unix": 1797432840,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-16T20:15:56"
+  },
+  {
+   "uuid": "34c4416c-03d3-32d6-8d9e-573884bc52b9",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Xfinity Makes Getting Connected Easier Than Ever with Free Same-Day Delivery of Mobile Devices Nationwide",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/articles/xfinity-makes-getting-connected-easier-143500193.html",
+   "published_unix": 1797431700,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-16T20:15:47"
+  },
+  {
+   "uuid": "0da80a61-ae85-35b0-a177-6721bcfd6ad5",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Baird Adjusts Price Target on Cencora to $408 From $405",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/baird-adjusts-price-target-cencora-142728845.html",
+   "published_unix": 1797431248,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-16T20:15:49"
+  },
   {
    "uuid": "d35e4e16-929c-3e63-ad34-f853b4fa7ae7",
    "tickers": [
@@ -2646,110 +2724,6 @@
    "published_unix": 1794860769,
    "source_type": "yahoo",
    "captured_at": "2026-11-16T21:00:01"
-  },
-  {
-   "uuid": "2f19c9b5-735e-3c5b-a456-01806c1bf736",
-   "tickers": [
-    "ARMK"
-   ],
-   "company": "Aramark",
-   "title": "Aramark Q4 2026 Earnings Call Summary",
-   "publisher": "Moby",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-q4-2026-earnings-call-175004974.html",
-   "published_unix": 1794851404,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T21:00:00"
-  },
-  {
-   "uuid": "9919d262-e019-3a65-adce-cf3b85832cb2",
-   "tickers": [
-    "ARMK"
-   ],
-   "company": "Aramark",
-   "title": "Aramark Gives Soft Revenue Outlook; Caterer Optimistic on Data Center Market Growth",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-gives-soft-revenue-outlook-174603890.html",
-   "published_unix": 1794851163,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T21:00:00"
-  },
-  {
-   "uuid": "a3b1f996-db10-373f-ae62-ed2108a69437",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast Business Delivers the Most Reliable Connectivity for Small Businesses, New Signal65 Report Finds",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/small-business/articles/comcast-business-delivers-most-reliable-150000911.html",
-   "published_unix": 1794841200,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T20:59:59"
-  },
-  {
-   "uuid": "396d2b2e-0aa8-3a85-bbce-dc3ab1c4a37b",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Illinois American Water Wants Customers to Pause and Think Before Pouring Fats, Oils and Grease Down the Kitchen Sink",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/illinois-american-water-wants-customers-144900059.html",
-   "published_unix": 1794840540,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T21:00:04"
-  },
-  {
-   "uuid": "3f293b8e-c99c-34f8-8e49-4d021ec2b4cd",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "BofA Securities Adjusts Price Target on American Water Works to $157 From $142",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-131456445.html",
-   "published_unix": 1794834896,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T21:00:04"
-  },
-  {
-   "uuid": "29cbc88a-fe9f-3e25-8bfa-9517bc853f5b",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "KeyBanc Downgrades FMC to Sector Weight From Overweight",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/keybanc-downgrades-fmc-sector-weight-122452475.html",
-   "published_unix": 1794831892,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T21:00:01"
-  },
-  {
-   "uuid": "35e61e42-1569-3dfc-872a-6ed34dcdef10",
-   "tickers": [
-    "ARMK"
-   ],
-   "company": "Aramark",
-   "title": "Aramark: Fiscal Q4 Earnings Snapshot",
-   "publisher": "Associated Press",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-fiscal-q4-earnings-snapshot-115142048.html",
-   "published_unix": 1794829902,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T21:00:00"
-  },
-  {
-   "uuid": "12f1efcc-a1f4-346a-bfc6-f9bc956c5b41",
-   "tickers": [
-    "ARMK"
-   ],
-   "company": "Aramark",
-   "title": "Aramark's Fiscal Q4 Adjusted Earnings, Revenue Increase; Fiscal 2027 Outlook Issued",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-apos-fiscal-q4-adjusted-115029289.html",
-   "published_unix": 1794829829,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T21:00:00"
   }
  ]
 }
