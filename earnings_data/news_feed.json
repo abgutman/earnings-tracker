@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:01:02",
+ "generated_at": "2026-12-16T11:41:29",
  "items": [
   {
    "uuid": "d35e4e16-929c-3e63-ad34-f853b4fa7ae7",
@@ -2748,19 +2748,6 @@
    "publisher": "MT Newswires",
    "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-apos-fiscal-q4-adjusted-115029289.html",
    "published_unix": 1794829829,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T21:00:00"
-  },
-  {
-   "uuid": "4ebd81f6-f95b-374a-aad5-fb821c2193ec",
-   "tickers": [
-    "ARMK"
-   ],
-   "company": "Aramark",
-   "title": "Aramark Reports Earnings Results for Fiscal 2026",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-reports-earnings-results-fiscal-113000324.html",
-   "published_unix": 1794828600,
    "source_type": "yahoo",
    "captured_at": "2026-11-16T21:00:00"
   }
