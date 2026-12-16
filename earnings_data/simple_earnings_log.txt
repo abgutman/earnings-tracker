@@ -6684,3 +6684,10 @@
 [2026-12-16 21:50:40]     ✉ alert sent (8k_701)
 [2026-12-16 21:50:40]   cache write err: [Errno 2] No such file or directory: '/home/runner/work/earnings-tracker/earnings-tracker/earnings_data/submissions_cache/CIK0001468929.json'
 [2026-12-16 21:50:44] === EDGAR POLL complete. Fetched 100 companies, 1 new filings. ===
+[2026-12-16 22:08:38] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-16 22:08:46]   firehose: 8-K feed — 100 entries parsed
+[2026-12-16 22:08:46]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-16 22:08:46]   firehose: 8-K page 2 — 100 entries
+[2026-12-16 22:08:48]   firehose: 10-Q feed — 45 entries parsed
+[2026-12-16 22:08:48]   firehose: 100 watched CIKs, 245 total feed entries
+[2026-12-16 22:08:48] === EDGAR FIREHOSE complete. 0 new detections. ===
