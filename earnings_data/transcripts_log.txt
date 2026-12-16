@@ -8731,3 +8731,29 @@
 [2026-12-16 07:27:58] No new transcripts found; transcripts.json unchanged
 [2026-12-16 07:27:58] === Done. 0 new transcript links found. ===
 
+[2026-12-16 22:45:45] === Fool transcript harvest start (dry_run=False) ===
+[2026-12-16 22:45:45] Loaded 122 tickers from expanded_companies.json
+[2026-12-16 22:45:45] Recent tickers (last filing within 14d): ['APRE', 'AVTR', 'AXR', 'CABA', 'COR', 'CPB', 'EPAM', 'FIVE', 'HRMY', 'HSY', 'JNJ', 'LNC', 'MRBK', 'NXGL', 'PVLA', 'TOL', 'URBN', 'VLGEA']
+[2026-12-16 22:45:45] Seed backfill: all seeds already in state
+[2026-12-16 22:45:45] Fetching Fool transcript index: https://www.fool.com/earnings-call-transcripts/
+[2026-12-16 22:45:46]   Found 20 transcript links on index page
+[2026-12-16 22:45:46]   Fool index matched tickers: []
+[2026-12-16 22:45:46] Yahoo secondary search for 15 tickers: ['APRE', 'AVTR', 'AXR', 'CABA', 'COR', 'EPAM', 'HRMY', 'HSY', 'JNJ', 'LNC', 'MRBK', 'NXGL', 'PVLA', 'URBN', 'VLGEA']
+[2026-12-16 22:45:46]   MISS [Yahoo] APRE: no transcript items in feed
+[2026-12-16 22:45:47]   MISS [Yahoo] AVTR: no transcript items in feed
+[2026-12-16 22:45:47]   MISS [Yahoo] AXR: no transcript items in feed
+[2026-12-16 22:45:48]   MISS [Yahoo] CABA: no transcript items in feed
+[2026-12-16 22:45:49]   MISS [Yahoo] COR: no transcript items in feed
+[2026-12-16 22:45:49]   MISS [Yahoo] EPAM: no transcript items in feed
+[2026-12-16 22:45:50]   MISS [Yahoo] HRMY: no transcript items in feed
+[2026-12-16 22:45:51]   MISS [Yahoo] HSY: no transcript items in feed
+[2026-12-16 22:45:51]   MISS [Yahoo] JNJ: no transcript items in feed
+[2026-12-16 22:45:53]   MISS [Yahoo] LNC: no transcript items in feed
+[2026-12-16 22:45:53]   MISS [Yahoo] MRBK: no transcript items in feed
+[2026-12-16 22:45:54]   MISS [Yahoo] NXGL: no transcript items in feed
+[2026-12-16 22:45:55]   MISS [Yahoo] PVLA: no transcript items in feed
+[2026-12-16 22:45:55]   MISS [Yahoo] URBN: no transcript items in feed
+[2026-12-16 22:45:56]   MISS [Yahoo] VLGEA: no transcript items in feed
+[2026-12-16 22:45:56] No new transcripts found; transcripts.json unchanged
+[2026-12-16 22:45:56] === Done. 0 new transcript links found. ===
+
