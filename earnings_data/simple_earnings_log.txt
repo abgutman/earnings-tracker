@@ -6668,3 +6668,13 @@
 [2026-12-16 09:59:52]   EPAM: pending_10q_since=2026-12-08 is 8d old — clearing stale flag
 [2026-12-16 09:59:53]   JNJ: pending_10q_since=2026-12-08 is 8d old — clearing stale flag
 [2026-12-16 09:59:53] === CHECK-10Q complete. Checked 5, found 0, cleared 3 stale. ===
+[2026-12-16 20:13:39] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-16 20:13:52]   firehose: 8-K feed — 100 entries parsed
+[2026-12-16 20:13:52]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-16 20:13:52]   firehose: 8-K page 2 — 100 entries
+[2026-12-16 20:13:55]   firehose: 10-Q feed — 41 entries parsed
+[2026-12-16 20:13:55]   firehose: 100 watched CIKs, 241 total feed entries
+[2026-12-16 20:13:55]   ★ NEW 8k_701 for HRMY (Harmony Biosciences Holdings, Inc.) filed 2026-12-16
+[2026-12-16 20:13:55]     https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-20261215x8k.htm
+[2026-12-16 20:13:56]     ✉ alert sent (8k_701)
+[2026-12-16 20:13:56] === EDGAR FIREHOSE complete. 1 new detections. ===
