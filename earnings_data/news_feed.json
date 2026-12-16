@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:27:02",
+ "generated_at": "2026-12-16T05:01:02",
  "items": [
   {
    "uuid": "d35e4e16-929c-3e63-ad34-f853b4fa7ae7",
@@ -39,6 +39,19 @@
    "published_unix": 1797346320,
    "source_type": "yahoo",
    "captured_at": "2026-12-15T19:26:51"
+  },
+  {
+   "uuid": "d5a4dca2-057b-353e-8629-245327cac1f3",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
+   "publisher": "The Fly",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-downgraded-block-upgraded-wall-134911563.html",
+   "published_unix": 1797345352,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-16T05:00:51"
   },
   {
    "uuid": "310c952b-87ec-35e3-9e51-c18a087257b3",
@@ -91,6 +104,19 @@
    "published_unix": 1797339600,
    "source_type": "yahoo",
    "captured_at": "2026-12-15T19:26:53"
+  },
+  {
+   "uuid": "738a211b-71bd-39c4-ac27-d9fe0b69c38a",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "JPMorgan Upgrades Comcast to Overweight From Neutral, Price Target is $34",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-upgrades-comcast-overweight-neutral-112359954.html",
+   "published_unix": 1797333839,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-16T05:00:51"
   },
   {
    "uuid": "308e42ba-1797-3ce2-b025-d186c91d12a0",
