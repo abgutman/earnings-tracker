@@ -14659,3 +14659,29 @@
 [2026-12-17 05:41:08]   Toll Brothers [yahoo_search]: 12 fetched, 0 new
 [2026-12-17 05:41:09]   Brandywine Realty Trust [yahoo_search]: 4 fetched, 3 new
 [2026-12-17 05:41:09] === Done. 20 new items, 212 total in 720h window ===
+[2026-12-17 17:12:29] === Local news feed poll start ===
+[2026-12-17 17:12:29] 22 active entities
+[2026-12-17 17:12:30]   Comcast [yahoo_search]: 9 fetched, 0 new
+[2026-12-17 17:12:31]   Aramark [yahoo_search]: 6 fetched, 1 new
+[2026-12-17 17:12:31]   Cencora: ticker COR did not resolve — skipping (avoids generic bucket)
+[2026-12-17 17:12:31]   Cencora [yahoo_search]: 0 fetched, 0 new
+[2026-12-17 17:12:32]   FMC Corporation [yahoo_search]: 8 fetched, 7 new
+[2026-12-17 17:12:33]   Five Below [yahoo_search]: 3 fetched, 0 new
+[2026-12-17 17:12:33]   Campbell's [yahoo_search]: 9 fetched, 0 new
+[2026-12-17 17:12:34]   Burlington Stores [yahoo_search]: 1 fetched, 0 new
+[2026-12-17 17:12:35]   American Water [yahoo_search]: 13 fetched, 0 new
+[2026-12-17 17:12:35]   Essential Utilities [yahoo_search]: 7 fetched, 0 new
+[2026-12-17 17:12:36]   Independence Blue Cross [wire_page]: 0 fetched, 0 new
+[2026-12-17 17:12:36]   Vanguard [wire_page]: 0 fetched, 0 new
+[2026-12-17 17:12:36]   Wawa [wire_page]: 0 fetched, 0 new
+[2026-12-17 17:12:36]   Gopuff [wire_page]: 0 fetched, 0 new
+[2026-12-17 17:12:37]   PJM Interconnection [wire_page]: 0 fetched, 0 new
+[2026-12-17 17:12:37]   Franklin Biolabs [rss]: 10 fetched, 9 new
+[2026-12-17 17:12:37]   QVC Group [wire_page]: 0 fetched, 0 new
+[2026-12-17 17:12:37]   Spark Therapeutics [wire_page]: 0 fetched, 0 new
+[2026-12-17 17:12:38]   GEMMA Biotherapeutics [wire_page]: 0 fetched, 0 new
+[2026-12-17 17:12:38]   David's Bridal [wire_page]: 0 fetched, 0 new
+[2026-12-17 17:12:38]   TD Bank [wire_page]: 0 fetched, 0 new
+[2026-12-17 17:12:39]   Toll Brothers [yahoo_search]: 11 fetched, 1 new
+[2026-12-17 17:12:39]   Brandywine Realty Trust [yahoo_search]: 4 fetched, 3 new
+[2026-12-17 17:12:39] === Done. 21 new items, 205 total in 720h window ===
