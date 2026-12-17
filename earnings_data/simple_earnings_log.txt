@@ -6698,3 +6698,16 @@
 [2026-12-17 01:25:07] === EDGAR FIREHOSE complete. 0 new detections. ===
 [2026-12-17 02:53:48] === CHECK-10Q: scanning for pending 10-Q filings ===
 [2026-12-17 02:53:50] === CHECK-10Q complete. Checked 7, found 0, cleared 0 stale. ===
+[2026-12-17 17:09:48] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-17 17:09:49]   firehose: 8-K feed — 100 entries parsed
+[2026-12-17 17:09:49]   firehose: all 8-K entries newer than watermark — fetching page 2
+[2026-12-17 17:09:49]   firehose: 8-K page 2 — 100 entries
+[2026-12-17 17:09:54]   firehose: 10-Q feed — 25 entries parsed
+[2026-12-17 17:09:54]   firehose: 100 watched CIKs, 225 total feed entries
+[2026-12-17 17:09:54]   ★ NEW 8k_202 for ISSC (INNOVATIVE SOLUTIONS & SUPPORT INC) filed 2026-12-17
+[2026-12-17 17:09:54]     https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/tm2632106d1_8k.htm
+[2026-12-17 17:09:55]     ✉ alert sent (8k_202)
+[2026-12-17 17:09:56]   ★ NEW 8k_701 for IPSC (Century Therapeutics, Inc.) filed 2026-12-17
+[2026-12-17 17:09:56]     https://www.sec.gov/Archives/edgar/data/1850119/000110465926138072/tm2632085d1_8k.htm
+[2026-12-17 17:09:57]     ✉ alert sent (8k_701)
+[2026-12-17 17:09:57] === EDGAR FIREHOSE complete. 2 new detections. ===
