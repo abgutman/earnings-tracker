@@ -914,3 +914,10 @@
 [2026-12-16 09:58:45] Polling Yahoo for 106 companies
 [2026-12-16 09:59:51] === Done. Captured 0 new save-the-dates, cleaned 0 past. ===
 
+[2026-12-17 02:52:37] === Yahoo upcoming-poll start (init=False, live=True) ===
+[2026-12-17 02:52:37] Polling Yahoo for 106 companies
+[2026-12-17 02:52:42]   + BDN: release=2027-02-03 call=2027-02-04 09:00 ET
+[2026-12-17 02:52:42]     via: Brandywine Realty Trust Announces Quarterly Common Dividend, and Confirms Fourth Quarter 2026 Earnin
+[2026-12-17 02:52:43]   ✉ alert sent for BDN
+[2026-12-17 02:53:48] === Done. Captured 1 new save-the-dates, cleaned 0 past. ===
+
