@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:46:29",
+ "generated_at": "2026-12-17T05:41:09",
  "items": [
   {
    "uuid": "3a472aaa-cff0-33f7-98b3-25c6eca42ff9",
@@ -52,6 +52,19 @@
    "published_unix": 1797455760,
    "source_type": "yahoo",
    "captured_at": "2026-12-17T01:46:23"
+  },
+  {
+   "uuid": "5b744906-5e47-37f9-abc3-3cb0df75f068",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "A 65-Year-Old With $500,000 in Comcast, Regions Financial and Portland General Electric Collects $2,092 a Month in Dividends. How Safe Is Each Check?",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/65-old-500-000-comcast-211230216.html",
+   "published_unix": 1797455550,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-17T05:41:01"
   },
   {
    "uuid": "a276840d-ac61-35d9-8067-a6cc3602d3e1",
