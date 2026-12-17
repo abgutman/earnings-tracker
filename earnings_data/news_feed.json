@@ -1,6 +1,71 @@
 {
- "generated_at": "2026-12-17T17:12:39",
+ "generated_at": "2026-12-17T22:01:11",
  "items": [
+  {
+   "uuid": "b411c0d8-f684-371c-8f00-26479408465e",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Charitable Foundation and Illinois American Water Award Nearly $60,000 to Support Accessible Drinking Water",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/healthcare/articles/american-water-charitable-foundation-illinois-211400118.html",
+   "published_unix": 1797542040,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-17T22:01:04"
+  },
+  {
+   "uuid": "b1b502e0-5d13-3a04-b7b2-d949f3f9795d",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Mobilewalla Forms Telecommunications Industry Advisory Board; Former Comcast and Optimum Executive David Williams Named Founding Chair",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/ai/articles/mobilewalla-forms-telecommunications-industry-advisory-210500085.html",
+   "published_unix": 1797541500,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-17T22:00:59"
+  },
+  {
+   "uuid": "157cd1c4-3db7-3056-a704-6e04364e0661",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast to Host Fourth Quarter and Full Year 2026 Earnings Conference Call",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-host-fourth-quarter-full-210000793.html",
+   "published_unix": 1797541200,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-17T22:00:59"
+  },
+  {
+   "uuid": "c6aed3f8-02ad-3540-ae5d-8eca458191a1",
+   "tickers": [
+    "ARMK"
+   ],
+   "company": "Aramark",
+   "title": "Aramark Loses Yavapai County Arizona Correctional Food Service Contract Worth Over $2 million Per Year, Following Worker Advocacy From UNITE HERE Local 11",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/small-business/articles/aramark-loses-yavapai-county-arizona-191400513.html",
+   "published_unix": 1797534840,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-17T22:01:00"
+  },
+  {
+   "uuid": "728b35bd-ce05-3580-a574-c7091140d24d",
+   "tickers": [
+    "ARMK"
+   ],
+   "company": "Aramark",
+   "title": "Aramark's Avendra Buys Spanish Hospitality Purchasing Firm Coperama",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-apos-avendra-buys-spanish-172352949.html",
+   "published_unix": 1797528232,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-17T22:01:00"
+  },
   {
    "uuid": "1a0aef26-e780-3b58-b4cc-2b04d8c244b8",
    "tickers": [
@@ -2633,32 +2698,6 @@
    "published_unix": 1794955500,
    "source_type": "yahoo",
    "captured_at": "2026-11-18T02:24:43"
-  },
-  {
-   "uuid": "709e47be-aa94-30fd-9804-6054d072252a",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "A $1,500,000 Portfolio in Realty Income, Comcast and Hormel Pays $79,746 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/1-500-000-portfolio-realty-205025282.html",
-   "published_unix": 1794948625,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-18T02:24:40"
-  },
-  {
-   "uuid": "e96e4cac-3d96-3dd8-9dba-11848947721a",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Pennsylvania American Water President Addresses ASCE 2026 Report Card for Pennsylvania's Infrastructure",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/energy/articles/pennsylvania-american-water-president-addresses-174900194.html",
-   "published_unix": 1794937740,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-17T19:49:28"
   }
  ]
 }
