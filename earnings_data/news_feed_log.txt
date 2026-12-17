@@ -14609,3 +14609,28 @@
 [2026-12-16 20:15:56]   Toll Brothers [yahoo_search]: 13 fetched, 2 new
 [2026-12-16 20:15:56]   Brandywine Realty Trust [yahoo_search]: 4 fetched, 4 new
 [2026-12-16 20:15:56] === Done. 23 new items, 210 total in 720h window ===
+[2026-12-17 01:46:18] === Local news feed poll start ===
+[2026-12-17 01:46:18] 22 active entities
+[2026-12-17 01:46:18]   Comcast [yahoo_search]: 8 fetched, 1 new
+[2026-12-17 01:46:19]   Aramark [yahoo_search]: 7 fetched, 0 new
+[2026-12-17 01:46:20]   Cencora [yahoo_search]: 14 fetched, 0 new
+[2026-12-17 01:46:20]   FMC Corporation [yahoo_search]: 8 fetched, 6 new
+[2026-12-17 01:46:21]   Five Below [yahoo_search]: 3 fetched, 0 new
+[2026-12-17 01:46:21]   Campbell's [yahoo_search]: 9 fetched, 0 new
+[2026-12-17 01:46:22]   Burlington Stores [yahoo_search]: 1 fetched, 0 new
+[2026-12-17 01:46:23]   American Water [yahoo_search]: 13 fetched, 2 new
+[2026-12-17 01:46:23]   Essential Utilities [yahoo_search]: 7 fetched, 0 new
+[2026-12-17 01:46:23]   Independence Blue Cross [wire_page]: 25 fetched, 25 new
+[2026-12-17 01:46:24]   Vanguard [wire_page]: 6 fetched, 6 new
+[2026-12-17 01:46:24]   Wawa [wire_page]: 6 fetched, 6 new
+[2026-12-17 01:46:25]   Gopuff [wire_page]: 3 fetched, 3 new
+[2026-12-17 01:46:25]   PJM Interconnection [wire_page]: 25 fetched, 23 new
+[2026-12-17 01:46:25]   Franklin Biolabs [rss]: 10 fetched, 9 new
+[2026-12-17 01:46:26]   QVC Group [wire_page]: 25 fetched, 25 new
+[2026-12-17 01:46:27]   Spark Therapeutics [wire_page]: 22 fetched, 22 new
+[2026-12-17 01:46:27]   GEMMA Biotherapeutics [wire_page]: 10 fetched, 9 new
+[2026-12-17 01:46:27]   David's Bridal [wire_page]: 25 fetched, 25 new
+[2026-12-17 01:46:28]   TD Bank [wire_page]: 25 fetched, 25 new
+[2026-12-17 01:46:28]   Toll Brothers [yahoo_search]: 13 fetched, 1 new
+[2026-12-17 01:46:29]   Brandywine Realty Trust [yahoo_search]: 4 fetched, 3 new
+[2026-12-17 01:46:29] === Done. 191 new items, 211 total in 720h window ===

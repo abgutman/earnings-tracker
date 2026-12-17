@@ -1,6 +1,58 @@
 {
- "generated_at": "2026-12-16T20:15:56",
+ "generated_at": "2026-12-17T01:46:29",
  "items": [
+  {
+   "uuid": "3a472aaa-cff0-33f7-98b3-25c6eca42ff9",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water, Essential Utilities Get New Jersey Approval for Merger",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/economy/policy/articles/american-water-essential-utilities-jersey-214917673.html",
+   "published_unix": 1797457757,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-17T01:46:23"
+  },
+  {
+   "uuid": "c69c505e-795f-30c5-bb6b-0fffe3fe9941",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces Cash Dividend",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/toll-brothers-announces-cash-dividend-213000897.html",
+   "published_unix": 1797456600,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-17T01:46:28"
+  },
+  {
+   "uuid": "0398e134-f968-3c43-abd6-d8db0308ce2b",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast Insider Sold Shares Worth $5,416,502, According to a Recent SEC Filing",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-insider-sold-shares-worth-212310267.html",
+   "published_unix": 1797456190,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-17T01:46:18"
+  },
+  {
+   "uuid": "40352169-3855-3b71-aca8-7cf7efecf54f",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the NJ Board of Public Utilities",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/economy/policy/articles/american-water-essential-utilities-proposed-211600983.html",
+   "published_unix": 1797455760,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-17T01:46:23"
+  },
   {
    "uuid": "a276840d-ac61-35d9-8067-a6cc3602d3e1",
    "tickers": [
@@ -2685,45 +2737,6 @@
    "published_unix": 1794912339,
    "source_type": "yahoo",
    "captured_at": "2026-11-18T02:24:42"
-  },
-  {
-   "uuid": "96a9ad54-9546-3038-aaf4-48147e48600b",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers Announces New Collection Now Open for Sale at Monterey at Lakewood Ranch in Florida",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-collection-now-215700555.html",
-   "published_unix": 1794866220,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-17T03:49:51"
-  },
-  {
-   "uuid": "0998e886-4537-3851-bd93-c0239d01b2f8",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Maryland American Water Proudly Presents American Water Charitable Foundation Grant to Restore Main Street Clock in Downtown Bel Air",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/small-business/articles/maryland-american-water-proudly-presents-211300880.html",
-   "published_unix": 1794863580,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-17T07:46:43"
-  },
-  {
-   "uuid": "a2eb215c-9642-3202-92e9-5e4449da6476",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "FMC Shares Fall After KeyBanc Downgrade",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fmc-shares-fall-keybanc-downgrade-202609270.html",
-   "published_unix": 1794860769,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-16T21:00:01"
   }
  ]
 }
