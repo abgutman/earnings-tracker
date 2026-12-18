@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-17T22:01:11",
+ "generated_at": "2026-12-18T01:28:48",
  "items": [
+  {
+   "uuid": "e4e9ceee-533f-3a77-bbab-c6373f00ef78",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "A $400,000 Portfolio in Prudential, Comcast and Regions Financial Pays $20,585 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/400-000-portfolio-prudential-comcast-233654416.html",
+   "published_unix": 1797550614,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-18T01:28:36"
+  },
   {
    "uuid": "b411c0d8-f684-371c-8f00-26479408465e",
    "tickers": [
@@ -2685,19 +2698,6 @@
    "published_unix": 1795004100,
    "source_type": "yahoo",
    "captured_at": "2026-11-18T19:23:15"
-  },
-  {
-   "uuid": "ad7b2ee4-8c3a-3bfd-9fa2-424aebf23669",
-   "tickers": [
-    "CPB"
-   ],
-   "company": "Campbell's",
-   "title": "The Campbell\u2019s Company Declares Quarterly Dividend",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-company-declares-quarterly-dividend-224500377.html",
-   "published_unix": 1794955500,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-18T02:24:43"
   }
  ]
 }
