@@ -1,6 +1,71 @@
 {
- "generated_at": "2026-12-18T05:07:22",
+ "generated_at": "2026-12-18T16:45:40",
  "items": [
+  {
+   "uuid": "4d3f9467-6138-3020-87a6-d872bb663d62",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces Model Homes for Sale at Seven Shores Community in Naples, Florida",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-model-homes-155300178.html",
+   "published_unix": 1797609180,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-18T16:45:39"
+  },
+  {
+   "uuid": "16a2ebb8-73aa-3427-bc29-78d37bd10294",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "BofA Adjusts Price Target on Campbell's to $19 From $18, Keeps Underperform Rating",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-adjusts-price-target-campbell-141348076.html",
+   "published_unix": 1797603228,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-18T16:45:32"
+  },
+  {
+   "uuid": "028ebd35-38b0-3abb-bb4c-d1a815257518",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Goldman Sachs Adjusts Price Target on Comcast to $27 From $23",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-adjusts-price-target-130121432.html",
+   "published_unix": 1797598881,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-18T16:45:28"
+  },
+  {
+   "uuid": "070a5e6d-46f7-3704-9546-6313610d4b29",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell\u2019s freight costs pushed higher by truck driver shortage",
+   "publisher": "Supply Chain Dive",
+   "link": "https://finance.yahoo.com/economy/policy/articles/campbell-freight-costs-pushed-higher-123500249.html",
+   "published_unix": 1797597300,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-18T16:45:32"
+  },
+  {
+   "uuid": "81bfb777-505d-3674-8768-2debe2bddc07",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Wall Street Wrap \u2013 WEN, GM And CMCSA Stocks Win Analysts While WOOF, NBIS And STLA Face Doubts",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-wrap-wen-gm-101325951.html",
+   "published_unix": 1797588805,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-18T16:45:28"
+  },
   {
    "uuid": "e4e9ceee-533f-3a77-bbab-c6373f00ef78",
    "tickers": [
@@ -2633,71 +2698,6 @@
    "published_unix": 1795026600,
    "source_type": "yahoo",
    "captured_at": "2026-11-18T19:23:14"
-  },
-  {
-   "uuid": "b7ea0894-71ac-3fd4-b74d-01f2addf8746",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "California American Water Brings New Groundwater Treatment and Production Capacity Online on the Monterey Peninsula",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/energy/articles/california-american-water-brings-groundwater-162300502.html",
-   "published_unix": 1795018980,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-18T19:23:17"
-  },
-  {
-   "uuid": "41c89cde-32e8-3b29-a74b-220798642ecf",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast\u2019s Network Powers Gaming\u2019s Biggest Moments with Fastly, Delivering Faster Downloads and Less Lag",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/technology/articles/comcast-network-powers-gaming-biggest-141500063.html",
-   "published_unix": 1795011300,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-18T19:23:11"
-  },
-  {
-   "uuid": "987642cf-96e7-35c5-bbb0-3b7228ba41de",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "A $400,000 Portfolio in Comcast, Hormel and AT&T Pays $20,500 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/400-000-portfolio-comcast-hormel-135021998.html",
-   "published_unix": 1795009821,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-18T19:23:11"
-  },
-  {
-   "uuid": "aee78561-9b8a-3426-b3d8-df60c5b049fd",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "American Water Shares Tips on How to Protect Yourself from Utility Scams",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/small-business/articles/american-water-shares-tips-protect-132300221.html",
-   "published_unix": 1795008180,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-18T19:23:17"
-  },
-  {
-   "uuid": "5b436d5c-626d-3449-9106-219903222c50",
-   "tickers": [
-    "CPB"
-   ],
-   "company": "Campbell's",
-   "title": "The Campbell\u2019s Company to Report First Quarter Fiscal 2027 Results on December 9, 2026",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-company-report-first-quarter-121500104.html",
-   "published_unix": 1795004100,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-18T19:23:15"
   }
  ]
 }
