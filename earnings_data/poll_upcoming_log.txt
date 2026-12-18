@@ -921,3 +921,10 @@
 [2026-12-17 02:52:43]   ✉ alert sent for BDN
 [2026-12-17 02:53:48] === Done. Captured 1 new save-the-dates, cleaned 0 past. ===
 
+[2026-12-18 01:48:54] === Yahoo upcoming-poll start (init=False, live=True) ===
+[2026-12-18 01:48:54] Polling Yahoo for 106 companies
+[2026-12-18 01:48:56]   + CMCSA: release=None call=2027-01-28 08:30 ET
+[2026-12-18 01:48:56]     via: Comcast to Host Fourth Quarter and Full Year 2026 Earnings Conference Call
+[2026-12-18 01:48:57]   ✉ alert sent for CMCSA
+[2026-12-18 01:50:00] === Done. Captured 1 new save-the-dates, cleaned 0 past. ===
+

@@ -1038,8 +1038,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526492652/pvla-20261210.htm",
   "last_detected_at": "2026-12-11T04:17:30.054420+00:00",
   "last_8k_detected_at": "2026-12-11T04:17:30.054420+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-10"
+  "last_10q_url": null
  },
  "VPG": {
   "ticker": "VPG",

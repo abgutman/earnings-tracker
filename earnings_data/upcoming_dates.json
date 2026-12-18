@@ -9,5 +9,15 @@
   "source_publisher": "GlobeNewswire",
   "source_type": "yahoo_auto",
   "captured_at": "2026-12-17T02:52:42"
+ },
+ "CMCSA": {
+  "release_date": null,
+  "call_date": "2027-01-28",
+  "call_time": "08:30 ET",
+  "source_url": "https://finance.yahoo.com/markets/stocks/articles/comcast-host-fourth-quarter-full-210000793.html",
+  "source_title": "Comcast to Host Fourth Quarter and Full Year 2026 Earnings Conference Call",
+  "source_publisher": "Business Wire",
+  "source_type": "yahoo_auto",
+  "captured_at": "2026-12-18T01:48:56"
  }
 }
