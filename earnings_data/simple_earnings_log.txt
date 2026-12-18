@@ -6740,3 +6740,5 @@
 [2026-12-18 16:41:31]   firehose: 10-Q feed — 12 entries parsed
 [2026-12-18 16:41:31]   firehose: 100 watched CIKs, 112 total feed entries
 [2026-12-18 16:41:31] === EDGAR FIREHOSE complete. 0 new detections. ===
+[2026-12-18 18:12:20] === EDGAR POLL: scanning for new earnings filings (live=True) ===
+[2026-12-18 18:12:42] === EDGAR POLL complete. Fetched 100 companies, 0 new filings. ===
