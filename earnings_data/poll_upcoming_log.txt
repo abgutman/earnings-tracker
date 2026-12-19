@@ -928,3 +928,7 @@
 [2026-12-18 01:48:57]   ✉ alert sent for CMCSA
 [2026-12-18 01:50:00] === Done. Captured 1 new save-the-dates, cleaned 0 past. ===
 
+[2026-12-19 01:43:38] === Yahoo upcoming-poll start (init=False, live=True) ===
+[2026-12-19 01:43:38] Polling Yahoo for 106 companies
+[2026-12-19 01:44:50] === Done. Captured 0 new save-the-dates, cleaned 0 past. ===
+
