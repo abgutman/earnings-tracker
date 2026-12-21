@@ -1,6 +1,84 @@
 {
- "generated_at": "2026-12-19T04:58:24",
+ "generated_at": "2026-12-21T20:13:18",
  "items": [
+  {
+   "uuid": "3281e254-3dcd-3e8d-9573-090a40932152",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast Rally Could Be Cut Short as 2026 Winds Down",
+   "publisher": "Schaeffer's Investment Research",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-rally-could-cut-short-191018522.html",
+   "published_unix": 1797880218,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-21T20:13:07"
+  },
+  {
+   "uuid": "0e1d50a6-168e-3c70-88ff-26fd62ecabdf",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Why Should Comcast Stock Holders Watch This One Number?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-comcast-stock-holders-watch-185008495.html",
+   "published_unix": 1797879008,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-21T20:13:07"
+  },
+  {
+   "uuid": "3d0f685d-dfc7-35ef-a998-ad45974bde7b",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers, Prudential's PGIM Open Rental Community in Boston",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-prudential-apos-pgim-184823451.html",
+   "published_unix": 1797878903,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-21T20:13:17"
+  },
+  {
+   "uuid": "74b3fc98-06e4-3a76-8cd7-5ad14df98862",
+   "tickers": [
+    "TOL"
+   ],
+   "company": "Toll Brothers",
+   "title": "Toll Brothers Announces Opening of Lyra, a 432-unit Luxury Multifamily Rental Community in Boston",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-opening-lyra-182500418.html",
+   "published_unix": 1797877500,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-21T20:13:17"
+  },
+  {
+   "uuid": "3170d420-52c4-3478-a645-6a321cc2245c",
+   "tickers": [
+    "FMC"
+   ],
+   "company": "FMC Corporation",
+   "title": "FMC Completes Sale of India Commercial Business to Crystal Crop Protection",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fmc-completes-sale-india-commercial-155948356.html",
+   "published_unix": 1797868788,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-21T20:13:09"
+  },
+  {
+   "uuid": "0e8515f0-6cbe-306b-ba4f-6273c03caa04",
+   "tickers": [
+    "FMC"
+   ],
+   "company": "FMC Corporation",
+   "title": "FMC Corporation and Crystal Crop Protection Complete the Sale of FMC's India Commercial Business",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fmc-corporation-crystal-crop-protection-124000780.html",
+   "published_unix": 1797856800,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-21T20:13:09"
+  },
   {
    "uuid": "25c9515f-1d57-3bf6-9942-5bda11777284",
    "tickers": [
@@ -78,6 +156,17 @@
    "published_unix": 1797588805,
    "source_type": "yahoo",
    "captured_at": "2026-12-18T16:45:28"
+  },
+  {
+   "uuid": "c14ed38207dc42efe2feed7e8f8f5fcb974fd4bf",
+   "tickers": [],
+   "company": "Franklin Biolabs",
+   "title": "StrongHolt Therapeutics and Franklin Biolabs selected in FDA Expedited IND Pilot Program",
+   "publisher": "Franklin Biolabs",
+   "link": "https://www.fda.gov/industry/fda-actions-accelerate-and-modernize-early-and-late-stage-clinical-development/fda-expedited-investigational-new-drug-ind-pilot-program#new_tab",
+   "published_unix": 1797586318,
+   "source_type": "rss",
+   "captured_at": "2026-12-21T20:13:15"
   },
   {
    "uuid": "e4e9ceee-533f-3a77-bbab-c6373f00ef78",
@@ -2529,110 +2618,6 @@
    "published_unix": 1795408501,
    "source_type": "yahoo",
    "captured_at": "2026-11-23T22:37:06"
-  },
-  {
-   "uuid": "9ac88f80-d110-30ce-b2cb-6bd67a0d904b",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "'Grand Theft Auto VI' Drives Comcast, Charter to Record Traffic",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/media-advertising/articles/apos-grand-theft-auto-vi-232202435.html",
-   "published_unix": 1795216922,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-21T00:46:47"
-  },
-  {
-   "uuid": "8ccf3cad-0206-3f9c-a5ba-c0313c1e9295",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Virginia American Water Urges Customers to Prepare for Cold Weather",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/virginia-american-water-urges-customers-150000229.html",
-   "published_unix": 1795186800,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-20T19:05:08"
-  },
-  {
-   "uuid": "bfefc9a2-cde9-3331-bcfb-1b737913c10a",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Maryland American Water Urges Customers to Prepare for Cold Weather",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/energy/articles/maryland-american-water-urges-customers-150000130.html",
-   "published_unix": 1795186800,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-20T19:05:08"
-  },
-  {
-   "uuid": "d450e382-ffb8-38bc-9ad1-7786fb6bf18c",
-   "tickers": [
-    "ARMK"
-   ],
-   "company": "Aramark",
-   "title": "Educational Facility Cleaning Services Global Market Report 2026 | Capitalize on 9.7% CAGR to 2030 as Compass Group, Sodexo, ABM Industries, ISS A/S, and Aramark scale robotics",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/small-business/articles/educational-facility-cleaning-services-global-144800212.html",
-   "published_unix": 1795186080,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-20T19:05:03"
-  },
-  {
-   "uuid": "37192bef-7af1-3a42-9e75-9b5f892c2973",
-   "tickers": [
-    "CPB"
-   ],
-   "company": "Campbell's",
-   "title": "Forget Walmart: Campbell\u2019s Has More Riding on Walmart\u2019s Beat and Raise",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/forget-walmart-campbell-more-riding-230428171.html",
-   "published_unix": 1795129468,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-20T19:05:06"
-  },
-  {
-   "uuid": "60f12a56-768f-31c9-8205-2f941deb908f",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers Announces New Luxury Home Community Coming Soon to Johns Creek, Georgia",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-luxury-home-172000167.html",
-   "published_unix": 1795108800,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-19T19:28:38"
-  },
-  {
-   "uuid": "4b5d32ba-0bc7-3d17-aa86-b88e08b2451d",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast Business Helps Power Content Delivery for 1,200 Movie Theaters Nationwide",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/media-advertising/articles/comcast-business-helps-power-content-150000357.html",
-   "published_unix": 1795100400,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-19T19:28:29"
-  },
-  {
-   "uuid": "941f7020-3f8e-3639-8b89-042f41ec91a4",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "How Many Shares of AT&T, Verizon or Comcast Pay $1,000 a Month in Dividends?",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-t-verizon-comcast-140535796.html",
-   "published_unix": 1795097135,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-19T19:28:29"
   }
  ]
 }
