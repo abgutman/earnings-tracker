@@ -1,6 +1,58 @@
 {
- "generated_at": "2026-12-22T06:35:40",
+ "generated_at": "2026-12-22T17:57:40",
  "items": [
+  {
+   "uuid": "4730c095-0a22-3643-97c4-03a0af74c337",
+   "tickers": [
+    "ARMK"
+   ],
+   "company": "Aramark",
+   "title": "Hospital Linen Supply and Management Services Market Forecast to Grow from $11.1 Billion (2025) to $14.6 Billion by 2034, Profiling Cintas, Aramark, STERIS & 9 Other Key Players",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/healthcare/articles/hospital-linen-supply-management-services-171100591.html",
+   "published_unix": 1797959460,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-22T17:57:29"
+  },
+  {
+   "uuid": "94657eaf-ac30-3200-be43-2da9a779067b",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "California American Water's Monterey Peninsula Water Supply Project to Receive Support from $165 Million Tax-Exempt Bond Allocation",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/economy/policy/articles/california-american-waters-monterey-peninsula-141500963.html",
+   "published_unix": 1797948900,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-22T17:57:33"
+  },
+  {
+   "uuid": "2f8f9f7d-d352-3059-b971-edc05ab665ad",
+   "tickers": [
+    "FMC"
+   ],
+   "company": "FMC Corporation",
+   "title": "FMC Suspends Quarterly Dividend; Maintains Q4 Adjusted EBITDA Outlook",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fmc-suspends-quarterly-dividend-maintains-083529877.html",
+   "published_unix": 1797928713,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-22T17:57:30"
+  },
+  {
+   "uuid": "6d8b667b-d7af-3831-9769-a7dad4152389",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "DIS, NFLX, TKO, CMCSA, SKYD Stocks In Focus \u2014 Morgan Stanley Lists IP Power, Live Events, Streaming Consolidation As Themes To Watch In 2027",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/media-advertising/articles/dis-nflx-tko-cmcsa-skyd-063846569.html",
+   "published_unix": 1797921526,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-22T17:57:28"
+  },
   {
    "uuid": "b2b6aa7b-eecc-3754-8fd6-b473056cf5c8",
    "tickers": [
