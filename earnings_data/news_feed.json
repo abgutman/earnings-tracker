@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-21T20:13:18",
+ "generated_at": "2026-12-22T02:39:52",
  "items": [
+  {
+   "uuid": "b2b6aa7b-eecc-3754-8fd6-b473056cf5c8",
+   "tickers": [
+    "FMC"
+   ],
+   "company": "FMC Corporation",
+   "title": "FMC Corporation Suspends Quarterly Dividend to Reinforce Liquidity, Reaffirms Fourth-Quarter 2026 Adjusted EBITDA Outlook",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fmc-corporation-suspends-quarterly-dividend-230000144.html",
+   "published_unix": 1797894000,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-22T02:39:43"
+  },
   {
    "uuid": "3281e254-3dcd-3e8d-9573-090a40932152",
    "tickers": [
