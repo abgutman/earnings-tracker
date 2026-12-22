@@ -6802,3 +6802,5 @@
 [2026-12-22 17:55:22]     https://www.sec.gov/Archives/edgar/data/37785/000119312526506222/d112021d8k.htm
 [2026-12-22 17:55:23]     ✉ alert sent (8k_701)
 [2026-12-22 17:55:23] === EDGAR FIREHOSE complete. 1 new detections. ===
+[2026-12-22 19:57:16] === EDGAR POLL: scanning for new earnings filings (live=True) ===
+[2026-12-22 19:57:59] === EDGAR POLL complete. Fetched 100 companies, 0 new filings. ===
