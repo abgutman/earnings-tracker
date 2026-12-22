@@ -1,6 +1,71 @@
 {
- "generated_at": "2026-12-22T17:57:40",
+ "generated_at": "2026-12-22T23:01:29",
  "items": [
+  {
+   "uuid": "bb14a176-d168-3c4d-bf9a-67dcc4a1fa74",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Works' Kentucky Unit Gets Approval for $8 Million Annual Revenue Increase",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/economy/policy/articles/american-water-works-apos-kentucky-221348652.html",
+   "published_unix": 1797977628,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-22T23:01:21"
+  },
+  {
+   "uuid": "bfe54cfb-7897-3ca2-a8be-972b48d1d16e",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "California American Water Encourages Customers to Learn About New Rates and Available Bill Assistance Programs",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/economy/policy/articles/california-american-water-encourages-customers-211500382.html",
+   "published_unix": 1797974100,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-22T23:01:21"
+  },
+  {
+   "uuid": "19322d4d-348a-3050-98ab-eb519c29cf4a",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "Kentucky American Water Granted New Rates by Kentucky Public Service Commission",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/economy/policy/articles/kentucky-american-water-granted-rates-210500202.html",
+   "published_unix": 1797973500,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-22T23:01:21"
+  },
+  {
+   "uuid": "f7176ccc-cbaa-3990-a433-3f5ef2e4c7a3",
+   "tickers": [
+    "FIVE"
+   ],
+   "company": "Five Below",
+   "title": "Five Below, Inc. Announces Participation in the 2027 ICR Conference",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-inc-announces-participation-210100675.html",
+   "published_unix": 1797973260,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-22T23:01:19"
+  },
+  {
+   "uuid": "063ffab7-d863-3f46-b49c-247fc0a00e34",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Works' California Unit Gets $165 Million Tax-Exempt Bonds for Desalination Facilities",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/american-water-works-apos-california-181841692.html",
+   "published_unix": 1797963521,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-22T23:01:21"
+  },
   {
    "uuid": "4730c095-0a22-3643-97c4-03a0af74c337",
    "tickers": [
