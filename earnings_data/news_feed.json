@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:18:26",
+ "generated_at": "2026-12-23T05:50:52",
  "items": [
   {
    "uuid": "bb14a176-d168-3c4d-bf9a-67dcc4a1fa74",
@@ -2735,19 +2735,6 @@
    "published_unix": 1795430787,
    "source_type": "yahoo",
    "captured_at": "2026-11-23T22:37:04"
-  },
-  {
-   "uuid": "6185ce19-785b-37ab-97cf-d15cd07fb27e",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Better Dividend Stock for Retirees: Southern Company vs. American Water Works",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-southern-043501926.html",
-   "published_unix": 1795408501,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-23T22:37:06"
   }
  ]
 }
