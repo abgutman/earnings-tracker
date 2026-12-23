@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:53:24",
+ "generated_at": "2026-12-23T22:53:44",
  "items": [
   {
    "uuid": "b36e14ca-f1fa-32ab-8285-375ed4aec7e9",
@@ -2670,43 +2670,6 @@
    "published_unix": 1795520700,
    "source_type": "yahoo",
    "captured_at": "2026-11-24T21:09:21"
-  },
-  {
-   "uuid": "e3774b56-13f4-3827-bc92-76311a67072a",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Iowa American Water Delivers PFAS Settlement Credit to Customers",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/iowa-american-water-delivers-pfas-223400754.html",
-   "published_unix": 1795473240,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-23T22:37:06"
-  },
-  {
-   "uuid": "ac28b30f-ea2d-33ba-a6a5-cea3a4dc75ef",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast to Participate in UBS Investor Conference",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/media-advertising/articles/comcast-participate-ubs-investor-conference-210000167.html",
-   "published_unix": 1795467600,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-23T22:37:02"
-  },
-  {
-   "uuid": "5439a933bb136db6ad884dfcf725a30c5bed1584",
-   "tickers": [],
-   "company": "PJM Interconnection",
-   "title": "PJM Announces Governmental and Member Services Leadership Changes",
-   "publisher": "PR Newswire",
-   "link": "https://www.prnewswire.com/news-releases/pjm-announces-governmental-and-member-services-leadership-changes-302948548.html",
-   "published_unix": 1795459800,
-   "source_type": "wire",
-   "captured_at": "2026-11-24T06:56:42"
   }
  ]
 }
