@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-23T05:50:52",
+ "generated_at": "2026-12-23T17:53:24",
  "items": [
+  {
+   "uuid": "b36e14ca-f1fa-32ab-8285-375ed4aec7e9",
+   "tickers": [
+    "WTRG"
+   ],
+   "company": "Essential Utilities",
+   "title": "Essential Utilities Marks the Holiday Season by Announcing More than $1 Million in Donations Through Two Major Campaigns",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/small-business/articles/essential-utilities-marks-holiday-season-120000153.html",
+   "published_unix": 1798027200,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-23T17:53:17"
+  },
   {
    "uuid": "bb14a176-d168-3c4d-bf9a-67dcc4a1fa74",
    "tickers": [
@@ -13,6 +26,17 @@
    "published_unix": 1797977628,
    "source_type": "yahoo",
    "captured_at": "2026-12-22T23:01:21"
+  },
+  {
+   "uuid": "dcf27bc3ade958002d267123c3bfb6e30e8cb0c2",
+   "tickers": [],
+   "company": "PJM Interconnection",
+   "title": "PJM Capacity Auction Underscores Urgent Need for New Electricity Supply",
+   "publisher": "PR Newswire",
+   "link": "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html",
+   "published_unix": 1797975480,
+   "source_type": "wire",
+   "captured_at": "2026-12-23T17:53:20"
   },
   {
    "uuid": "bfe54cfb-7897-3ca2-a8be-972b48d1d16e",
@@ -2683,58 +2707,6 @@
    "published_unix": 1795459800,
    "source_type": "wire",
    "captured_at": "2026-11-24T06:56:42"
-  },
-  {
-   "uuid": "28d69086-25d0-332a-b588-d9a778adecd1",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast to Expand Internet Access to 12,000 Homes and Businesses in Westport, Connecticut",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/technology/articles/comcast-expand-internet-access-12-164121689.html",
-   "published_unix": 1795452081,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-23T22:37:02"
-  },
-  {
-   "uuid": "a87c2536-6cf4-36b9-85ee-382ce0c750bc",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Xfinity Unwraps More Savings This Holiday Season with Its Biggest Black Friday Offers Yet",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/media-advertising/articles/xfinity-unwraps-more-savings-holiday-150100756.html",
-   "published_unix": 1795446060,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-23T22:37:02"
-  },
-  {
-   "uuid": "0295fe8c-fd21-386f-86f8-c6c29de65715",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Xfinity and Comcast Business Reliable, High-Speed Internet Now Available in Westport, Connecticut",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/technology/articles/xfinity-comcast-business-reliable-high-150000557.html",
-   "published_unix": 1795446000,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-23T22:37:02"
-  },
-  {
-   "uuid": "bef638fb-a02b-3a21-9535-46d6622a41ce",
-   "tickers": [
-    "FMC"
-   ],
-   "company": "FMC Corporation",
-   "title": "Mizuho Adjusts Price Target on FMC to $9 From $10, Keeps Outperform Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-adjusts-price-target-fmc-104627934.html",
-   "published_unix": 1795430787,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-23T22:37:04"
   }
  ]
 }
