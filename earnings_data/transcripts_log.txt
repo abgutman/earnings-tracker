@@ -8993,3 +8993,30 @@
 [2026-12-23 03:38:30] No new transcripts found; transcripts.json unchanged
 [2026-12-23 03:38:30] === Done. 0 new transcript links found. ===
 
+[2026-12-23 20:53:18] === Fool transcript harvest start (dry_run=False) ===
+[2026-12-23 20:53:18] Loaded 122 tickers from expanded_companies.json
+[2026-12-23 20:53:18] Recent tickers (last filing within 14d): ['AXR', 'BTCS', 'CABA', 'COR', 'CPB', 'FMC', 'HRMY', 'IPSC', 'ISSC', 'LNC', 'MLYS', 'MRBK', 'NXGL', 'PVLA', 'TRAW', 'URBN', 'VPG']
+[2026-12-23 20:53:18] Seed backfill: all seeds already in state
+[2026-12-23 20:53:18] Fetching Fool transcript index: https://www.fool.com/earnings-call-transcripts/
+[2026-12-23 20:53:19]   Found 20 transcript links on index page
+[2026-12-23 20:53:19]   Fool index matched tickers: []
+[2026-12-23 20:53:19] Yahoo secondary search for 16 tickers: ['AXR', 'BTCS', 'CABA', 'COR', 'FMC', 'HRMY', 'IPSC', 'ISSC', 'LNC', 'MLYS', 'MRBK', 'NXGL', 'PVLA', 'TRAW', 'URBN', 'VPG']
+[2026-12-23 20:53:19]   MISS [Yahoo] AXR: no transcript items in feed
+[2026-12-23 20:53:20]   MISS [Yahoo] BTCS: no transcript items in feed
+[2026-12-23 20:53:21]   MISS [Yahoo] CABA: no transcript items in feed
+[2026-12-23 20:53:22]   MISS [Yahoo] COR: no transcript items in feed
+[2026-12-23 20:53:22]   MISS [Yahoo] FMC: no transcript items in feed
+[2026-12-23 20:53:23]   MISS [Yahoo] HRMY: no transcript items in feed
+[2026-12-23 20:53:24]   MISS [Yahoo] IPSC: no transcript items in feed
+[2026-12-23 20:53:24]   MISS [Yahoo] ISSC: no transcript items in feed
+[2026-12-23 20:53:25]   MISS [Yahoo] LNC: no transcript items in feed
+[2026-12-23 20:53:26]   MISS [Yahoo] MLYS: no transcript items in feed
+[2026-12-23 20:53:26]   MISS [Yahoo] MRBK: no transcript items in feed
+[2026-12-23 20:53:27]   MISS [Yahoo] NXGL: no transcript items in feed
+[2026-12-23 20:53:27]   MISS [Yahoo] PVLA: no transcript items in feed
+[2026-12-23 20:53:28]   MISS [Yahoo] TRAW: no transcript items in feed
+[2026-12-23 20:53:29]   MISS [Yahoo] URBN: no transcript items in feed
+[2026-12-23 20:53:29]   MISS [Yahoo] VPG: no transcript items in feed
+[2026-12-23 20:53:29] No new transcripts found; transcripts.json unchanged
+[2026-12-23 20:53:29] === Done. 0 new transcript links found. ===
+
