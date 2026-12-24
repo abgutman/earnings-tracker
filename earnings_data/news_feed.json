@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:42:19",
+ "generated_at": "2026-12-24T22:50:24",
  "items": [
   {
    "uuid": "e35e8aff-6f16-3f50-95a9-8e7fd1f60735",
@@ -2475,97 +2475,6 @@
    "published_unix": 1795603740,
    "source_type": "yahoo",
    "captured_at": "2026-11-25T20:27:36"
-  },
-  {
-   "uuid": "5b2103e5-ec8f-3d4a-8341-e34264c67e05",
-   "tickers": [
-    "BURL"
-   ],
-   "company": "Burlington Stores",
-   "title": "Burlington Stores, Inc. Q3 2026 Earnings Call Summary",
-   "publisher": "Moby",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/burlington-stores-inc-q3-2026-214907933.html",
-   "published_unix": 1795556947,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-25T04:13:12"
-  },
-  {
-   "uuid": "e21702fb-0299-3d67-89a8-b1a5a5732c7a",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Iowa American Water Urges Customers to Prepare for Cold Weather",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/iowa-american-water-urges-customers-202400994.html",
-   "published_unix": 1795551840,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:21"
-  },
-  {
-   "uuid": "7f224c49-9f2b-3770-99b5-ab6d7394cc3d",
-   "tickers": [
-    "FIVE"
-   ],
-   "company": "Five Below",
-   "title": "Five Below's Growth Becoming Less Reliant on Viral Products, UBS Says",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-apos-growth-becoming-195232261.html",
-   "published_unix": 1795549952,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:19"
-  },
-  {
-   "uuid": "c7523dc3-05ec-37e2-bed0-cbaddc2df9c7",
-   "tickers": [
-    "FIVE"
-   ],
-   "company": "Five Below",
-   "title": "Five Below\u2019s repeat shoppers strengthen UBS\u2019s earnings case",
-   "publisher": "Proactive",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-repeat-shoppers-strengthen-192600911.html",
-   "published_unix": 1795548360,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:19"
-  },
-  {
-   "uuid": "7beb5b22-7ff2-3f90-b6b0-a824ef263fac",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers at Cavasson is Now Selling in Scottsdale, Arizona",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-cavasson-now-selling-174900668.html",
-   "published_unix": 1795542540,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:27"
-  },
-  {
-   "uuid": "a6a77c6a-237f-3e0f-b41c-1150cf47bf95",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Kentucky American Water Proudly Recognizes American Water Charitable Foundation State Strategic Impact Grantee",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/kentucky-american-water-proudly-recognizes-174500485.html",
-   "published_unix": 1795542300,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:21"
-  },
-  {
-   "uuid": "61313764-3213-31bd-bf2b-e2d954b680f0",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Buffington Homes by Toll Brothers Announces Ellis Estates Community Coming Soon to East Fayetteville, Arkansas",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/buffington-homes-toll-brothers-announces-174300024.html",
-   "published_unix": 1795542180,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:27"
   }
  ]
 }
