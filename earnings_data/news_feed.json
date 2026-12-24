@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-24T05:55:20",
+ "generated_at": "2026-12-24T17:42:19",
  "items": [
+  {
+   "uuid": "e35e8aff-6f16-3f50-95a9-8e7fd1f60735",
+   "tickers": [
+    "COR"
+   ],
+   "company": "Cencora",
+   "title": "Argus Adjusts Price Target on Cencora to $410 From $380",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/argus-adjusts-price-target-cencora-144000837.html",
+   "published_unix": 1798123200,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-24T17:42:07"
+  },
   {
    "uuid": "b36e14ca-f1fa-32ab-8285-375ed4aec7e9",
    "tickers": [
@@ -2553,123 +2566,6 @@
    "published_unix": 1795542180,
    "source_type": "yahoo",
    "captured_at": "2026-11-24T21:09:27"
-  },
-  {
-   "uuid": "337929a6-bc03-3868-b6b6-1d79a6307e44",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast customers face unexpected change to their monthly bills",
-   "publisher": "TheStreet",
-   "link": "https://finance.yahoo.com/media-advertising/articles/comcast-customers-face-unexpected-change-173700492.html",
-   "published_unix": 1795541820,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:17"
-  },
-  {
-   "uuid": "a93743d5-5cf9-3744-9c14-236e9c3f8dc7",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Ridgecrest Estates by Toll Brothers Now Open in Pittsboro, North Carolina",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/ridgecrest-estates-toll-brothers-now-173400023.html",
-   "published_unix": 1795541640,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:27"
-  },
-  {
-   "uuid": "d235b182-39dc-30bf-a1b8-4053ef466607",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Did Comcast's Dividends Make Up For Its Stock Drop?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/did-comcasts-dividends-stock-drop-172027431.html",
-   "published_unix": 1795540827,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:17"
-  },
-  {
-   "uuid": "c649dac4-d71d-3033-91f5-3b104ed2ef11",
-   "tickers": [
-    "BURL"
-   ],
-   "company": "Burlington Stores",
-   "title": "Why Is Burlington Stores Stock Rising 6.4% Today?",
-   "publisher": "InvestorsHub",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-burlington-stores-stock-rising-134508937.html",
-   "published_unix": 1795527908,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:21"
-  },
-  {
-   "uuid": "ee049e69-17a3-3f82-8031-feeccbb208e2",
-   "tickers": [
-    "BURL"
-   ],
-   "company": "Burlington Stores",
-   "title": "Burlington Stores Cuts Outlook as Quarterly Sales Underwhelm",
-   "publisher": "The Wall Street Journal",
-   "link": "https://finance.yahoo.com/m/ee049e69-17a3-3f82-8031-feeccbb208e2/burlington-stores-cuts.html",
-   "published_unix": 1795523760,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:21"
-  },
-  {
-   "uuid": "3873f325-2b33-3d75-aec5-26d087349fe3",
-   "tickers": [
-    "ARMK"
-   ],
-   "company": "Aramark",
-   "title": "Aramark to Participate in Upcoming Rothschild & Co. Investor Conference",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-participate-upcoming-rothschild-co-123000643.html",
-   "published_unix": 1795523400,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:18"
-  },
-  {
-   "uuid": "a149481e-1d2c-3237-8df3-658d54123103",
-   "tickers": [
-    "BURL"
-   ],
-   "company": "Burlington Stores",
-   "title": "Burlington Stores Fiscal Q3 Adjusted Earnings Fall, Revenue Increases; 2026 Outlook Updated",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/burlington-stores-fiscal-q3-adjusted-121620859.html",
-   "published_unix": 1795522580,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:21"
-  },
-  {
-   "uuid": "3d3b841f-48ff-3a04-a4f6-e43b0aeedbeb",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Iowa American Water Wants Customers to Pause and Think Before Pouring Fats, Oils and Grease Down the Kitchen Sink",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/iowa-american-water-wants-customers-120000371.html",
-   "published_unix": 1795521600,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:21"
-  },
-  {
-   "uuid": "cd449186-3b2c-3cbd-b3fe-a4561deb0fad",
-   "tickers": [
-    "BURL"
-   ],
-   "company": "Burlington Stores",
-   "title": "BURLINGTON STORES REPORTS THIRD QUARTER 2026 EARNINGS",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/burlington-stores-reports-third-quarter-114500309.html",
-   "published_unix": 1795520700,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-24T21:09:21"
   }
  ]
 }
