@@ -6877,3 +6877,8 @@
 [2026-12-25 02:48:27]   IPSC: pending_10q_since=2026-12-17 is 8d old — clearing stale flag
 [2026-12-25 02:48:27]   ISSC: pending_10q_since=2026-12-17 is 8d old — clearing stale flag
 [2026-12-25 02:48:28] === CHECK-10Q complete. Checked 6, found 0, cleared 2 stale. ===
+[2026-12-25 17:37:03] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-25 17:37:03]   firehose: 8-K feed — 100 entries parsed
+[2026-12-25 17:37:03]   firehose: 10-Q feed — 19 entries parsed
+[2026-12-25 17:37:03]   firehose: 100 watched CIKs, 119 total feed entries
+[2026-12-25 17:37:03] === EDGAR FIREHOSE complete. 0 new detections. ===
