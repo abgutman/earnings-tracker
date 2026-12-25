@@ -1425,8 +1425,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1850119/000110465926138072/tm2632085d1_8k.htm",
   "last_detected_at": "2026-12-17T17:09:48.815761+00:00",
   "last_8k_detected_at": "2026-12-17T17:09:48.815761+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-17"
+  "last_10q_url": null
  },
  "PKBK": {
   "ticker": "PKBK",
@@ -1472,8 +1471,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/tm2632106d1_8k.htm",
   "last_detected_at": "2026-12-17T17:09:48.815761+00:00",
   "last_8k_detected_at": "2026-12-17T17:09:48.815761+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-17"
+  "last_10q_url": null
  },
  "CNTX": {
   "ticker": "CNTX",
