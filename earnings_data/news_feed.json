@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:48:35",
+ "generated_at": "2026-12-25T17:42:40",
  "items": [
   {
    "uuid": "e35e8aff-6f16-3f50-95a9-8e7fd1f60735",
@@ -2410,71 +2410,6 @@
    "published_unix": 1795655220,
    "source_type": "yahoo",
    "captured_at": "2026-11-26T03:32:05"
-  },
-  {
-   "uuid": "5c172aa3-7414-30d3-badb-92600e69554b",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Do Comcast's Dividends Make Up For A Lagging Stock?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/comcasts-dividends-lagging-stock-155818651.html",
-   "published_unix": 1795622298,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-25T20:27:32"
-  },
-  {
-   "uuid": "275c4798-34e4-3cd6-9273-d343f96503b6",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers Announces Final Opportunity at Hawthorn in Alpharetta, Georgia",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-announces-final-opportunity-144000662.html",
-   "published_unix": 1795617600,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-25T20:27:45"
-  },
-  {
-   "uuid": "8b6d398b-69b2-3991-9832-9aad84448421",
-   "tickers": [
-    "COR"
-   ],
-   "company": "Cencora",
-   "title": "Global Biopharmaceutical Cold Chain Logistics Market Report 2026 | Capitalize on 9.5% CAGR Through 2030 as DHL, UPS, FedEx, Cencora, and Maersk Scale AI and IoT Logistics",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/global-biopharmaceutical-cold-chain-logistics-141500913.html",
-   "published_unix": 1795616100,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-25T20:27:34"
-  },
-  {
-   "uuid": "33922251-2a70-31f2-a3af-e54d1eec7d0d",
-   "tickers": [
-    "CPB"
-   ],
-   "company": "Campbell's",
-   "title": "Deutsche Bank Raises Price Target on Campbell's to $20 From $19, Keeps Hold Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-raises-price-target-125245245.html",
-   "published_unix": 1795611165,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-25T20:27:36"
-  },
-  {
-   "uuid": "6820fdd9-171b-3d90-a4aa-1a6ba06ec357",
-   "tickers": [
-    "BURL"
-   ],
-   "company": "Burlington Stores",
-   "title": "Truist Adjusts Price Target on Burlington Stores to $285 From $310, Maintains Hold Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/truist-adjusts-price-target-burlington-104900535.html",
-   "published_unix": 1795603740,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-25T20:27:36"
   }
  ]
 }
