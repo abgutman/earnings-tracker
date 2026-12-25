@@ -6884,3 +6884,8 @@
 [2026-12-25 17:37:03] === EDGAR FIREHOSE complete. 0 new detections. ===
 [2026-12-25 19:22:24] === EDGAR POLL: scanning for new earnings filings (live=True) ===
 [2026-12-25 19:22:52] === EDGAR POLL complete. Fetched 100 companies, 0 new filings. ===
+[2026-12-25 19:43:30] === EDGAR FIREHOSE: scanning Atom feeds (live=True) ===
+[2026-12-25 19:43:31]   firehose: 8-K feed — 100 entries parsed
+[2026-12-25 19:43:31]   firehose: 10-Q feed — 19 entries parsed
+[2026-12-25 19:43:31]   firehose: 100 watched CIKs, 119 total feed entries
+[2026-12-25 19:43:31] === EDGAR FIREHOSE complete. 0 new detections. ===
