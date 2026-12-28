@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-26T05:42:01",
+ "generated_at": "2026-12-28T21:29:20",
  "items": [
+  {
+   "uuid": "baf57628-55d2-30ee-bdf6-2126ceedc5ee",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "How Many Shares of Watermark Utilities, American Water Works or American States Water Pay $1,000 a Month in Dividends?",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-watermark-utilities-american-193230054.html",
+   "published_unix": 1798313550,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-28T21:29:16"
+  },
+  {
+   "uuid": "fb92c82f-8b77-3780-bc08-6045729103a1",
+   "tickers": [
+    "CPB"
+   ],
+   "company": "Campbell's",
+   "title": "Campbell\u2019s Is Down 25.6% in 2026. Is It Time to Sell, or Load Up?",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-down-25-6-2026-073039849.html",
+   "published_unix": 1798270239,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-28T21:29:14"
+  },
   {
    "uuid": "e35e8aff-6f16-3f50-95a9-8e7fd1f60735",
    "tickers": [
@@ -2371,32 +2397,6 @@
    "published_unix": 1796045913,
    "source_type": "yahoo",
    "captured_at": "2026-12-01T00:02:23"
-  },
-  {
-   "uuid": "2511aba8-0244-3366-a179-626dd0701ad2",
-   "tickers": [
-    "BURL"
-   ],
-   "company": "Burlington Stores",
-   "title": "Deutsche Bank Lowers Price Target on Burlington Stores to $288 From $319, Keeps Hold Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-lowers-price-target-121842746.html",
-   "published_unix": 1795781922,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-27T19:55:48"
-  },
-  {
-   "uuid": "0b715424-b49c-322f-a749-a17cda8fcf5c",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "A 72-Year-Old With $1,000,000 in Comcast, Noble and First Interstate BancSystem Collects $4,323 a Month in Dividends. How Safe Is Each Check?",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/72-old-1-000-000-192032572.html",
-   "published_unix": 1795720832,
-   "source_type": "yahoo",
-   "captured_at": "2026-11-26T20:09:10"
   }
  ]
 }
