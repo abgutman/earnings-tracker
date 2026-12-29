@@ -1,6 +1,45 @@
 {
- "generated_at": "2026-12-28T21:29:20",
+ "generated_at": "2026-12-29T04:12:50",
  "items": [
+  {
+   "uuid": "a479092d-e382-358f-b940-01ff9875b70f",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Comcast's Broadband Losses Weigh On A High-Cash Business",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/comcasts-broadband-losses-weigh-high-231543719.html",
+   "published_unix": 1798499743,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-29T04:12:39"
+  },
+  {
+   "uuid": "35e997dc-e9fb-3252-90c4-62ea375f531d",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Charitable Foundation Announces Final Wave of 2026 State Strategic Impact Grants in Maryland Totaling $50,000",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/small-business/articles/american-water-charitable-foundation-announces-215500517.html",
+   "published_unix": 1798494900,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-29T04:12:43"
+  },
+  {
+   "uuid": "7c6be833-4c32-3254-99e2-5636e6d42afd",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water Charitable Foundation Announces Final Wave of 2026 State Strategic Impact Grants in Virginia Totaling $28,000",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/small-business/articles/american-water-charitable-foundation-announces-215500645.html",
+   "published_unix": 1798494900,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-29T04:12:43"
+  },
   {
    "uuid": "baf57628-55d2-30ee-bdf6-2126ceedc5ee",
    "tickers": [
