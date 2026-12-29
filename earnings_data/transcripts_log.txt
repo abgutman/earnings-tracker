@@ -9152,3 +9152,24 @@
 [2026-12-26 03:21:06] No new transcripts found; transcripts.json unchanged
 [2026-12-26 03:21:06] === Done. 0 new transcript links found. ===
 
+[2026-12-29 00:17:42] === Fool transcript harvest start (dry_run=False) ===
+[2026-12-29 00:17:42] Loaded 122 tickers from expanded_companies.json
+[2026-12-29 00:17:42] Recent tickers (last filing within 14d): ['AVTR', 'BTCS', 'FMC', 'HRMY', 'IPSC', 'ISSC', 'MLYS', 'NXGL', 'TRAW', 'VPG']
+[2026-12-29 00:17:42] Seed backfill: all seeds already in state
+[2026-12-29 00:17:42] Fetching Fool transcript index: https://www.fool.com/earnings-call-transcripts/
+[2026-12-29 00:17:43]   Found 20 transcript links on index page
+[2026-12-29 00:17:43]   Fool index matched tickers: []
+[2026-12-29 00:17:43] Yahoo secondary search for 10 tickers: ['AVTR', 'BTCS', 'FMC', 'HRMY', 'IPSC', 'ISSC', 'MLYS', 'NXGL', 'TRAW', 'VPG']
+[2026-12-29 00:17:44]   MISS [Yahoo] AVTR: no transcript items in feed
+[2026-12-29 00:17:44]   MISS [Yahoo] BTCS: no transcript items in feed
+[2026-12-29 00:17:45]   MISS [Yahoo] FMC: no transcript items in feed
+[2026-12-29 00:17:46]   MISS [Yahoo] HRMY: no transcript items in feed
+[2026-12-29 00:17:46]   MISS [Yahoo] IPSC: no transcript items in feed
+[2026-12-29 00:17:47]   MISS [Yahoo] ISSC: no transcript items in feed
+[2026-12-29 00:17:47]   MISS [Yahoo] MLYS: no transcript items in feed
+[2026-12-29 00:17:48]   MISS [Yahoo] NXGL: no transcript items in feed
+[2026-12-29 00:17:48]   MISS [Yahoo] TRAW: no transcript items in feed
+[2026-12-29 00:17:49]   MISS [Yahoo] VPG: no transcript items in feed
+[2026-12-29 00:17:49] No new transcripts found; transcripts.json unchanged
+[2026-12-29 00:17:49] === Done. 0 new transcript links found. ===
+
