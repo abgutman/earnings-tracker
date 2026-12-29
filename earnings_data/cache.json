@@ -991,8 +991,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys-20261217.htm",
   "last_detected_at": "2026-12-21T20:09:27.030515+00:00",
   "last_8k_detected_at": "2026-12-21T20:09:27.030515+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-21"
+  "last_10q_url": null
  },
  "VERX": {
   "ticker": "VERX",
@@ -1771,8 +1770,7 @@
   "last_detected_url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226057585/form8-k.htm",
   "last_detected_at": "2026-12-21T20:09:27.030515+00:00",
   "last_8k_detected_at": "2026-12-21T20:09:27.030515+00:00",
-  "last_10q_url": null,
-  "pending_10q_since": "2026-12-21"
+  "last_10q_url": null
  },
  "QNTO": {
   "ticker": "QNTO",
