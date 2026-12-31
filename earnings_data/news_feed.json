@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-31T06:03:25",
+ "generated_at": "2026-12-31T18:42:14",
  "items": [
+  {
+   "uuid": "5193fa4d-06c0-35d3-9fa7-3807fc7a2a77",
+   "tickers": [
+    "CMCSA"
+   ],
+   "company": "Comcast",
+   "title": "Is Comcast Stock Still Worth Holding?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-stock-still-worth-holding-113528231.html",
+   "published_unix": 1798716928,
+   "source_type": "yahoo",
+   "captured_at": "2026-12-31T18:42:00"
+  },
   {
    "uuid": "f78339eae4960b511335f6d053faf5f2e413d34c",
    "tickers": [],
@@ -2254,95 +2267,6 @@
    "published_unix": 1796151600,
    "source_type": "yahoo",
    "captured_at": "2026-12-02T08:58:04"
-  },
-  {
-   "uuid": "ff93c623e62b9768a75b08c7207509234544a18f",
-   "tickers": [],
-   "company": "GEMMA Biotherapeutics",
-   "title": "GEMMABio Announces Completion of First Patient Cohort in CHARISMA Trial of GB221, Investigational Next\u2011Generation Gene Therapy for Spinal Muscular Atrophy Type 1 (SMA1)",
-   "publisher": "PR Newswire",
-   "link": "https://www.prnewswire.com/news-releases/gemmabio-announces-completion-of-first-patient-cohort-in-charisma-trial-of-gb221-investigational-nextgeneration-gene-therapy-for-spinal-muscular-atrophy-type-1-sma1-302954136.html",
-   "published_unix": 1796141100,
-   "source_type": "wire",
-   "captured_at": "2026-12-02T21:25:35"
-  },
-  {
-   "uuid": "61b8f8c6-a0b9-3d34-bc38-955735daf4a3",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "West Virginia American Water Begins Emergency Wastewater Repairs in Cannelton Hollow",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/healthcare/articles/west-virginia-american-water-begins-151900043.html",
-   "published_unix": 1796138340,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-01T15:54:43"
-  },
-  {
-   "uuid": "8f751e6f-278b-3af0-b2a9-464f1117b625",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "YouTube Tops Disney, Amazon, Peacock and Paramount Combined in TV Time. Google Is \u201cQuietly Winning,\u201d per Charlie Bilello",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/media-advertising/articles/youtube-tops-disney-amazon-peacock-151421037.html",
-   "published_unix": 1796138061,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-02T08:58:00"
-  },
-  {
-   "uuid": "1aee9b22-9b54-31cc-8051-12c79c558842",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast Business Small Business Readiness Report: As Small Retailers Enter Their Busiest Season, the Risks They Plan for Least Could Cost Them the Most",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/small-business/articles/comcast-business-small-business-readiness-150000914.html",
-   "published_unix": 1796137200,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-01T15:54:39"
-  },
-  {
-   "uuid": "e7ea5500-411f-3f2e-845f-cbf50f4234d2",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Reliable, High-Speed Internet from Xfinity Coming to Strafford, New Hampshire",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/technology/articles/reliable-high-speed-internet-xfinity-150000218.html",
-   "published_unix": 1796137200,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-01T15:54:39"
-  },
-  {
-   "uuid": "bdcf6f48-819e-3ff8-a57d-9b0d4a6af867",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Missouri American Water Urges Customers to Prepare for Cold Weather",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/missouri-american-water-urges-customers-143800311.html",
-   "published_unix": 1796135880,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-01T15:54:43"
-  },
-  {
-   "uuid": "38c8aaf5-fed9-37f9-9cba-e74949929e3d",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "What Will Decide Comcast Stock Over The Next Six Months?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/decide-comcast-stock-over-next-132239005.html",
-   "published_unix": 1796131359,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-01T15:54:39"
   }
  ]
 }
