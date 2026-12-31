@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:25:48",
+ "generated_at": "2026-12-31T00:27:17",
  "items": [
   {
    "uuid": "a2af24d2-a829-331f-af70-82cbeb512b9d",
@@ -2332,32 +2332,6 @@
    "published_unix": 1796131359,
    "source_type": "yahoo",
    "captured_at": "2026-12-01T15:54:39"
-  },
-  {
-   "uuid": "0ad9db31-5602-346a-84c2-33b1d8ba1e4c",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Illinois American Water Encourages Customers to Learn About New Rates and Available Bill Assistance Programs",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/economy/policy/articles/illinois-american-water-encourages-customers-211500108.html",
-   "published_unix": 1796073300,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-01T00:02:27"
-  },
-  {
-   "uuid": "6e642d5f-388a-309d-a742-6aa05f296421",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Indiana American Water Completes $60 Million Seymour Water Treatment Plant",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/energy/articles/indiana-american-water-completes-60-201700497.html",
-   "published_unix": 1796069820,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-01T00:02:27"
   }
  ]
 }
