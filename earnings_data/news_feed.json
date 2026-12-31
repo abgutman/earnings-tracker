@@ -1,6 +1,17 @@
 {
- "generated_at": "2026-12-31T00:27:17",
+ "generated_at": "2026-12-31T06:03:25",
  "items": [
+  {
+   "uuid": "f78339eae4960b511335f6d053faf5f2e413d34c",
+   "tickers": [],
+   "company": "Independence Blue Cross",
+   "title": "Independence Blue Cross Announces New Agreement with Jefferson Health, Preserving Members' Access to Care",
+   "publisher": "PR Newswire",
+   "link": "https://www.prnewswire.com/news-releases/independence-blue-cross-announces-new-agreement-with-jefferson-health-preserving-members-access-to-care-302976500.html",
+   "published_unix": 1798650000,
+   "source_type": "wire",
+   "captured_at": "2026-12-31T06:03:20"
+  },
   {
    "uuid": "a2af24d2-a829-331f-af70-82cbeb512b9d",
    "tickers": [
