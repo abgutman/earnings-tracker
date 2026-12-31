@@ -6962,3 +6962,8 @@
 [2026-12-31 00:58:40] === EDGAR FIREHOSE complete. 0 new detections. ===
 [2026-12-31 01:45:53] === EDGAR POLL: scanning for new earnings filings (live=True) ===
 [2026-12-31 01:46:12] === EDGAR POLL complete. Fetched 100 companies, 0 new filings. ===
+[2026-12-31 03:09:37] === CHECK-10Q: scanning for pending 10-Q filings ===
+[2026-12-31 03:09:37]   AVTR: pending_10q_since=2026-12-23 is 8d old — clearing stale flag
+[2026-12-31 03:09:37]   VPG: pending_10q_since=2026-12-23 is 8d old — clearing stale flag
+[2026-12-31 03:09:37]   TRAW: pending_10q_since=2026-12-23 is 8d old — clearing stale flag
+[2026-12-31 03:09:37] === CHECK-10Q complete. Checked 0, found 0, cleared 3 stale. ===
