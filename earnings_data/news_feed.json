@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-31T18:42:14",
+ "generated_at": "2027-01-01T00:29:49",
  "items": [
+  {
+   "uuid": "c4e501d7-c142-32c1-80a0-d6697e0b13c4",
+   "tickers": [
+    "AWK"
+   ],
+   "company": "American Water",
+   "title": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the North Carolina Utilities Commission",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/economy/policy/articles/american-water-essential-utilities-proposed-211500332.html",
+   "published_unix": 1798751700,
+   "source_type": "yahoo",
+   "captured_at": "2027-01-01T00:29:41"
+  },
   {
    "uuid": "5193fa4d-06c0-35d3-9fa7-3807fc7a2a77",
    "tickers": [
@@ -2202,71 +2215,6 @@
    "published_unix": 1796214600,
    "source_type": "yahoo",
    "captured_at": "2026-12-02T21:25:24"
-  },
-  {
-   "uuid": "a5411e09-47ae-38dc-9ecb-ac58a1f41bc6",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "American Water Works Completes Acquisition of Rock Spring Water",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/real-estate/articles/american-water-works-completes-acquisition-223010126.html",
-   "published_unix": 1796164210,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-02T08:58:04"
-  },
-  {
-   "uuid": "cb25b14b-c1f2-36a1-a0a6-6b955ee8d7e1",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "Pennsylvania American Water Acquires Rock Spring Water Company",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/pennsylvania-american-water-acquires-rock-214800385.html",
-   "published_unix": 1796161680,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-02T08:58:04"
-  },
-  {
-   "uuid": "3d5c7d17-7a44-3ba0-b663-0121652ed23e",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Better High-Yield Dividend Stock: Comcast vs. Kraft Heinz",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/better-high-yield-dividend-stock-211051254.html",
-   "published_unix": 1796159451,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-02T08:58:00"
-  },
-  {
-   "uuid": "f53cefd3-d5e4-30d9-b6a0-d6efd810b33c",
-   "tickers": [
-    "TOL"
-   ],
-   "company": "Toll Brothers",
-   "title": "Toll Brothers City Living Announces Construction is Complete at Vista Pointe at Port Imperial as Closings Commence and First Residents Move In",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/real-estate/articles/toll-brothers-city-living-announces-191700972.html",
-   "published_unix": 1796152620,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-02T08:58:08"
-  },
-  {
-   "uuid": "689afaf5-17fb-3108-bb90-c56e603fde26",
-   "tickers": [
-    "AWK"
-   ],
-   "company": "American Water",
-   "title": "New Jersey American Water and American Water Charitable Foundation Donate $30,000 and Over 410 Pounds of Food to New Jersey Food Banks",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/small-business/articles/jersey-american-water-american-water-190000806.html",
-   "published_unix": 1796151600,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-02T08:58:04"
   }
  ]
 }
