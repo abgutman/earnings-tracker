@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:38:51",
+ "generated_at": "2027-01-01T18:50:46",
  "items": [
   {
    "uuid": "c4e501d7-c142-32c1-80a0-d6697e0b13c4",
@@ -2189,32 +2189,6 @@
    "published_unix": 1796241587,
    "source_type": "yahoo",
    "captured_at": "2026-12-02T21:25:26"
-  },
-  {
-   "uuid": "2e4c40a2-540f-33a8-a0fb-bb9c942eaa21",
-   "tickers": [
-    "CMCSA"
-   ],
-   "company": "Comcast",
-   "title": "Comcast Completes Network Expansion in Colusa County, Connecting Previously Unserved and Underserved Homes and Businesses",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/technology/articles/comcast-completes-network-expansion-colusa-170000457.html",
-   "published_unix": 1796230800,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-02T21:25:23"
-  },
-  {
-   "uuid": "ef42780c-27ec-3b5d-b983-482a4f20ec9e",
-   "tickers": [
-    "ARMK"
-   ],
-   "company": "Aramark",
-   "title": "Aramark Receives Top Honors in Extel\u2019s Institutional Investor Rankings",
-   "publisher": "Business Wire",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-receives-top-honors-extel-123000214.html",
-   "published_unix": 1796214600,
-   "source_type": "yahoo",
-   "captured_at": "2026-12-02T21:25:24"
   }
  ]
 }
